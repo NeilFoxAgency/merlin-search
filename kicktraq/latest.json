@@ -1,7 +1,43 @@
 {
-  "fetched_at": "2026-11-30T01:25:36.598006Z",
-  "count": 86,
+  "fetched_at": "2026-11-30T10:21:54.624042Z",
+  "count": 87,
   "campaigns": [
+    {
+      "source_id": "http://www.kicktraq.com/projects/sev4s3d/sevix-3d-print-quotes-in-one-minute/",
+      "title": "SEVIX: 3D print quotes in one minute",
+      "kicktraq_url": "http://www.kicktraq.com/projects/sev4s3d/sevix-3d-print-quotes-in-one-minute/",
+      "campaign_category": "Technology",
+      "campaign_subcategory": null,
+      "description_text": "Real cost, your price and a PDF quote in one minute. From STL, STEP or 3MF, or straight from Bambu Studio with no export. - [currently \u20ac0 (0%) of \u20ac2,500 goal]",
+      "percent_funded": 0.0
+    },
+    {
+      "source_id": "http://www.kicktraq.com/projects/linartlabs/mini-display-hub-talking-co2-monitor-that-works-offline/",
+      "title": "Mini Display Hub: Talking CO2 Monitor That Works Offline",
+      "kicktraq_url": "http://www.kicktraq.com/projects/linartlabs/mini-display-hub-talking-co2-monitor-that-works-offline/",
+      "campaign_category": "Technology",
+      "campaign_subcategory": null,
+      "description_text": "Hand-built in Bavaria with your name and No. 001-300 in the case. Live CO2, humidity and temperature on a touch screen. Now it talks. - [currently \u20ac115 (12%) of \u20ac1,000 goal]",
+      "percent_funded": 12.0
+    },
+    {
+      "source_id": "http://www.kicktraq.com/projects/marketon3d/hi-holo/",
+      "title": "Hi-Holo: Holographic projection you can actually touch!",
+      "kicktraq_url": "http://www.kicktraq.com/projects/marketon3d/hi-holo/",
+      "campaign_category": "Technology",
+      "campaign_subcategory": null,
+      "description_text": "Experience a true 3D projection that lets you swipe, tap, and interact with your AI companion entirely in mid-air. - [currently $1,798 (180%) of $1,000 goal]",
+      "percent_funded": 180.0
+    },
+    {
+      "source_id": "http://www.kicktraq.com/projects/1990612683/heartwave-theory-studio/",
+      "title": "Heartwave Theory Studio",
+      "kicktraq_url": "http://www.kicktraq.com/projects/1990612683/heartwave-theory-studio/",
+      "campaign_category": "Technology",
+      "campaign_subcategory": null,
+      "description_text": "A self-hosted workspace for solo devs or game teams. Organize Missions, review sketches, and share playable builds. - [currently $50 (0%) of $25,000 goal]",
+      "percent_funded": 0.0
+    },
     {
       "source_id": "http://www.kicktraq.com/projects/1226791179/nuka-social-good-ideas-good-company/",
       "title": "Nuka Social: Good Ideas. Good Company.",
@@ -62,8 +98,8 @@
       "kicktraq_url": "http://www.kicktraq.com/projects/luminara/luminara-discover-a-world-beyond-what-you-see/",
       "campaign_category": "Technology",
       "campaign_subcategory": null,
-      "description_text": "1\u00d7\u2013800\u00d7 Magnification | Detachable 2-in-1 Design | Wireless Wi-Fi | 8 LED Lights | Photo & Video Capture | 1500mAh Battery - [currently $4,228 (423%) of $1,000 goal]",
-      "percent_funded": 423.0
+      "description_text": "1\u00d7\u2013800\u00d7 Magnification | Detachable 2-in-1 Design | Wireless Wi-Fi | 8 LED Lights | Photo & Video Capture | 1500mAh Battery - [currently $4,396 (440%) of $1,000 goal]",
+      "percent_funded": 440.0
     },
     {
       "source_id": "http://www.kicktraq.com/projects/408748865/vortix-the-four-fold-pen-screwdriver-kit-with-74-bits/",
@@ -100,42 +136,6 @@
       "campaign_subcategory": null,
       "description_text": "Replace cluttered browser tabs with one unified Windows + Chrome workspace for calling, Calendar, Chat, CRM, and local AI. - [currently $0 (0%) of $10,000 goal]",
       "percent_funded": 0.0
-    },
-    {
-      "source_id": "http://www.kicktraq.com/projects/thorntreelearning/thorntree-training-center-big-learning-small-budget/",
-      "title": "Thorntree Training Center: Big Learning. Small Budget.",
-      "kicktraq_url": "http://www.kicktraq.com/projects/thorntreelearning/thorntree-training-center-big-learning-small-budget/",
-      "campaign_category": "Technology",
-      "campaign_subcategory": null,
-      "description_text": "Making professional training technology affordable and accessible to small businesses, nonprofits, associations and growing teams. - [currently $0 (0%) of $10,000 goal]",
-      "percent_funded": 0.0
-    },
-    {
-      "source_id": "http://www.kicktraq.com/projects/1576108117/raydino-a-programmable-desktop-bipedal-robot/",
-      "title": "RayDino: A Programmable Desktop Bipedal Robot",
-      "kicktraq_url": "http://www.kicktraq.com/projects/1576108117/raydino-a-programmable-desktop-bipedal-robot/",
-      "campaign_category": "Technology",
-      "campaign_subcategory": null,
-      "description_text": "Small in Size. Big on Motion. Open to Possibilities. - [currently $0 (0%) of $3,990 goal]",
-      "percent_funded": 0.0
-    },
-    {
-      "source_id": "http://www.kicktraq.com/projects/evviro/evviro-understand-your-biology/",
-      "title": "evviro: Understand your biology",
-      "kicktraq_url": "http://www.kicktraq.com/projects/evviro/evviro-understand-your-biology/",
-      "campaign_category": "Technology",
-      "campaign_subcategory": null,
-      "description_text": "The movement connecting personal health, scientific understanding and our future wearable technology. - [currently $0 (0%) of $400,000 goal]",
-      "percent_funded": 0.0
-    },
-    {
-      "source_id": "http://www.kicktraq.com/projects/714009770/track-stocks-without-your-phone-80w-smart-iot-power-bank/",
-      "title": "Live Stock Ticker Display \u00e2\u0080\u0094 No App Needed, Real-Time Updates",
-      "kicktraq_url": "http://www.kicktraq.com/projects/714009770/track-stocks-without-your-phone-80w-smart-iot-power-bank/",
-      "campaign_category": "Technology",
-      "campaign_subcategory": null,
-      "description_text": "Beyond a power bank \u2014 it\u2019s an all-in-one display with live stock data, weather, world clock, desktop frame, and voltage/current statu - [currently $177 (9%) of $2,000 goal]",
-      "percent_funded": 9.0
     },
     {
       "source_id": "http://www.kicktraq.com/projects/reactivetees/group-t-shirts-that-link-to-your-event-and-fundraiser/",
@@ -246,6 +246,24 @@
       "percent_funded": 0.0
     },
     {
+      "source_id": "http://www.kicktraq.com/projects/thorntreelearning/thorntree-training-center-big-learning-small-budget/",
+      "title": "Thorntree Training Center: Big Learning. Small Budget.",
+      "kicktraq_url": "http://www.kicktraq.com/projects/thorntreelearning/thorntree-training-center-big-learning-small-budget/",
+      "campaign_category": "Technology",
+      "campaign_subcategory": "Software",
+      "description_text": "Making professional training technology affordable and accessible to small businesses, nonprofits, associations and growing teams. - [currently $0 (0%) of $10,000 goal]",
+      "percent_funded": 0.0
+    },
+    {
+      "source_id": "http://www.kicktraq.com/projects/evviro/evviro-understand-your-biology/",
+      "title": "evviro: Understand your biology",
+      "kicktraq_url": "http://www.kicktraq.com/projects/evviro/evviro-understand-your-biology/",
+      "campaign_category": "Technology",
+      "campaign_subcategory": "Software",
+      "description_text": "The movement connecting personal health, scientific understanding and our future wearable technology. - [currently $0 (0%) of $400,000 goal]",
+      "percent_funded": 0.0
+    },
+    {
       "source_id": "http://www.kicktraq.com/projects/1961170000/jobmaster360-the-operations-platform-for-trade-shops/",
       "title": "JobMaster360: The Operations Platform for Trade Shops",
       "kicktraq_url": "http://www.kicktraq.com/projects/1961170000/jobmaster360-the-operations-platform-for-trade-shops/",
@@ -325,15 +343,6 @@
       "campaign_subcategory": "Software",
       "description_text": "Help create guided setup, five practical guides and five short videos to make starting with NuviaMy easier for therapists. - [currently \u20ac0 (0%) of \u20ac5,000 goal]",
       "percent_funded": 0.0
-    },
-    {
-      "source_id": "http://www.kicktraq.com/projects/holoforgecad/holo-forge-parametric-cad-inside-the-godot-editor/",
-      "title": "Holo Forge: Parametric CAD Inside the Godot Editor",
-      "kicktraq_url": "http://www.kicktraq.com/projects/holoforgecad/holo-forge-parametric-cad-inside-the-godot-editor/",
-      "campaign_category": "Technology",
-      "campaign_subcategory": "Software",
-      "description_text": "Sketch, model, sculpt and assemble 3D parts right in Godot, then bake them straight into your game. Free and open source. - [currently $35 (1%) of $2,500 goal]",
-      "percent_funded": 1.0
     },
     {
       "source_id": "http://www.kicktraq.com/projects/youriginal/youriginal-the-video-platform-for-human-made-work-only/",
@@ -422,7 +431,7 @@
       "kicktraq_url": "http://www.kicktraq.com/projects/varbanostudio/wonnly-the-global-creator-performance-index/",
       "campaign_category": "Technology",
       "campaign_subcategory": "Web",
-      "description_text": "An independent global performance index for LIVE creators. Already in Alpha. Help us take WONNLY from Alpha to 1.0. - [currently \u00a30 (0%) of \u00a375,000 goal]",
+      "description_text": "An independent global performance index for LIVE creators. Already in Alpha. Help us take WONNLY from Alpha to 1.0. - [currently \u00a310 (0%) of \u00a375,000 goal]",
       "percent_funded": 0.0
     },
     {
@@ -471,6 +480,15 @@
       "percent_funded": 0.0
     },
     {
+      "source_id": "http://www.kicktraq.com/projects/714009770/track-stocks-without-your-phone-80w-smart-iot-power-bank/",
+      "title": "Live Stock Ticker Display \u00e2\u0080\u0094 No App Needed, Real-Time Updates",
+      "kicktraq_url": "http://www.kicktraq.com/projects/714009770/track-stocks-without-your-phone-80w-smart-iot-power-bank/",
+      "campaign_category": "Technology",
+      "campaign_subcategory": "Hardware",
+      "description_text": "Beyond a power bank \u2014 it\u2019s an all-in-one display with live stock data, weather, world clock, desktop frame, and voltage/current statu - [currently $177 (9%) of $2,000 goal]",
+      "percent_funded": 9.0
+    },
+    {
       "source_id": "http://www.kicktraq.com/projects/roadvision-camera/roadvision-rear-facing-vehicle-awareness/",
       "title": "RoadVision: Rear-Facing Vehicle Awareness",
       "kicktraq_url": "http://www.kicktraq.com/projects/roadvision-camera/roadvision-rear-facing-vehicle-awareness/",
@@ -485,8 +503,8 @@
       "kicktraq_url": "http://www.kicktraq.com/projects/angrymiao/cyberboard-ai-ai-mechanical-keyboard-with-voice-control/",
       "campaign_category": "Technology",
       "campaign_subcategory": "Hardware",
-      "description_text": "A flagship 75% mechanical keyboard that lets you type, speak and control supported hardware from one interface. - [currently HK$466,006 (2330%) of HK$20,000 goal]",
-      "percent_funded": 2330.0
+      "description_text": "A flagship 75% mechanical keyboard that lets you type, speak and control supported hardware from one interface. - [currently HK$473,484 (2367%) of HK$20,000 goal]",
+      "percent_funded": 2367.0
     },
     {
       "source_id": "http://www.kicktraq.com/projects/333458100/bsconn-your-keyboard-your-second-screen/",
@@ -494,8 +512,8 @@
       "kicktraq_url": "http://www.kicktraq.com/projects/333458100/bsconn-your-keyboard-your-second-screen/",
       "campaign_category": "Technology",
       "campaign_subcategory": "Hardware",
-      "description_text": "A mechanical keyboard with a 4K touchscreen, DisplayLink technology, and seamless dual-screen productivity for Mac and Windows. - [currently $11,175 (373%) of $3,000 goal]",
-      "percent_funded": 373.0
+      "description_text": "A mechanical keyboard with a 4K touchscreen, DisplayLink technology, and seamless dual-screen productivity for Mac and Windows. - [currently $11,973 (399%) of $3,000 goal]",
+      "percent_funded": 399.0
     },
     {
       "source_id": "http://www.kicktraq.com/projects/tanis226/not-so-classic-cluster-the-e30-cluster-reimagined/",
@@ -530,8 +548,8 @@
       "kicktraq_url": "http://www.kicktraq.com/projects/jerry23/rfreaper/",
       "campaign_category": "Technology",
       "campaign_subcategory": "Hardware",
-      "description_text": "An open-source, standalone wireless research platform combining Wi-Fi, 2.4 GHz RF and infrared experimentation in one compact device. - [currently \u20ac5,927 (237%) of \u20ac2,500 goal]",
-      "percent_funded": 237.0
+      "description_text": "An open-source, standalone wireless research platform combining Wi-Fi, 2.4 GHz RF and infrared experimentation in one compact device. - [currently \u20ac6,091 (244%) of \u20ac2,500 goal]",
+      "percent_funded": 244.0
     },
     {
       "source_id": "http://www.kicktraq.com/projects/1288952947/campray-the-all-in-one-light-for-camping-and-work/",
@@ -570,13 +588,13 @@
       "percent_funded": 770.0
     },
     {
-      "source_id": "http://www.kicktraq.com/projects/835357413/flui-the-smart-fully-automated-waterdispenser/",
-      "title": "Flui, the smart fully automated waterdispenser",
-      "kicktraq_url": "http://www.kicktraq.com/projects/835357413/flui-the-smart-fully-automated-waterdispenser/",
-      "campaign_category": "Technology",
-      "campaign_subcategory": "Hardware",
-      "description_text": "Flui \u2013 Smart automatic water dispenser with accurate hands-free flow. Easy to install, rechargeable, and time-saving. - [currently \u20ac4,028 (40%) of \u20ac10,000 goal]",
-      "percent_funded": 40.0
+      "source_id": "http://www.kicktraq.com/projects/sarana/barefoot-earthing-at-home-on-natural-volcanic-mineral-balls/",
+      "title": "Barefoot Earthing at Home on Natural Volcanic Mineral Balls",
+      "kicktraq_url": "http://www.kicktraq.com/projects/sarana/barefoot-earthing-at-home-on-natural-volcanic-mineral-balls/",
+      "campaign_category": "Design",
+      "campaign_subcategory": "Product Design",
+      "description_text": "Nature at your feet, rain or snow. Enjoy a barefoot wellness ritual with natural minerals\u2014no chemical additives or electricity. - [currently $1,135 (76%) of $1,500 goal]",
+      "percent_funded": 76.0
     },
     {
       "source_id": "http://www.kicktraq.com/projects/luckyharveywatch/a-classic-vintage-hourly-chime-watch-with-character/",
@@ -593,8 +611,8 @@
       "kicktraq_url": "http://www.kicktraq.com/projects/4799814/podoo-folding-electric-utility-wagon-with-swappable-battery/",
       "campaign_category": "Design",
       "campaign_subcategory": "Product Design",
-      "description_text": "Versatile electric wagon featuring IPX4 battery, auto-brake, 3-sec quick fold & off-road wheels. Haul more, adventure further. - [currently HK$38,663 (967%) of HK$4,000 goal]",
-      "percent_funded": 967.0
+      "description_text": "Versatile electric wagon featuring IPX4 battery, auto-brake, 3-sec quick fold & off-road wheels. Haul more, adventure further. - [currently HK$41,396 (1035%) of HK$4,000 goal]",
+      "percent_funded": 1035.0
     },
     {
       "source_id": "http://www.kicktraq.com/projects/237472594/s2-43-the-43-4k-all-in-one-home-entertainment-screen/",
@@ -629,8 +647,8 @@
       "kicktraq_url": "http://www.kicktraq.com/projects/costinswatches/costins-arcadia-jumping-hour-mechanical-watch/",
       "campaign_category": "Design",
       "campaign_subcategory": "Product Design",
-      "description_text": "A modern jumping-hour watch, powered by Miyota 9015, born from the idea that time is not simply measured, but experienced. - [currently \u00a310,116 (145%) of \u00a37,000 goal]",
-      "percent_funded": 145.0
+      "description_text": "A modern jumping-hour watch, powered by Miyota 9015, born from the idea that time is not simply measured, but experienced. - [currently \u00a39,757 (139%) of \u00a37,000 goal]",
+      "percent_funded": 139.0
     },
     {
       "source_id": "http://www.kicktraq.com/projects/pindripp/pindripp-llc/",
@@ -683,8 +701,8 @@
       "kicktraq_url": "http://www.kicktraq.com/projects/1270459222/palmpulse-smart-hand-massage-with-heat-and-air-pressure/",
       "campaign_category": "Design",
       "campaign_subcategory": "Product Design",
-      "description_text": "14 air cushions deliver rhythmic compression, while 3 heat settings and 5 pressure levels let you tailor every session. - [currently $2,497 (250%) of $1,000 goal]",
-      "percent_funded": 250.0
+      "description_text": "14 air cushions deliver rhythmic compression, while 3 heat settings and 5 pressure levels let you tailor every session. - [currently $2,613 (261%) of $1,000 goal]",
+      "percent_funded": 261.0
     },
     {
       "source_id": "http://www.kicktraq.com/projects/1915394535/the-folding-cargo-bike-that-thinks-small/",
@@ -692,8 +710,8 @@
       "kicktraq_url": "http://www.kicktraq.com/projects/1915394535/the-folding-cargo-bike-that-thinks-small/",
       "campaign_category": "Design",
       "campaign_subcategory": "Product Design",
-      "description_text": "250W E-Assist with No-Drag Clutch \u00b7 36V 7Ah Battery \u00b7 55 lb Cargo Capacity \u00b7 Folding Cargo Bike \u00b7 Foldable Front Basket - [currently $2,118 (21%) of $10,000 goal]",
-      "percent_funded": 21.0
+      "description_text": "250W E-Assist with No-Drag Clutch \u00b7 36V 7Ah Battery \u00b7 55 lb Cargo Capacity \u00b7 Folding Cargo Bike \u00b7 Foldable Front Basket - [currently $5,816 (58%) of $10,000 goal]",
+      "percent_funded": 58.0
     },
     {
       "source_id": "http://www.kicktraq.com/projects/t-h/high-loft-side-sleeper-pillow-for-fitness-professionals/",
@@ -705,22 +723,13 @@
       "percent_funded": 12.0
     },
     {
-      "source_id": "http://www.kicktraq.com/projects/aska/aska-24l-everyday-backpack/",
-      "title": "ASKA 24L Everyday Backpack",
-      "kicktraq_url": "http://www.kicktraq.com/projects/aska/aska-24l-everyday-backpack/",
-      "campaign_category": "Design",
-      "campaign_subcategory": "Product Design",
-      "description_text": "From weekday commutes to family hikes. A 24L backpack with quick access to the included removable first-aid organizer. - [currently $7,499 (19%) of $40,000 goal]",
-      "percent_funded": 19.0
-    },
-    {
       "source_id": "http://www.kicktraq.com/projects/koenighibiya/resident-evil-enamel-pins/",
       "title": "Resident Evil - Enamel Pins",
       "kicktraq_url": "http://www.kicktraq.com/projects/koenighibiya/resident-evil-enamel-pins/",
       "campaign_category": "Design",
       "campaign_subcategory": "Graphic Design",
-      "description_text": "4 Enamel Pin designs - Leon, Ada, Wesker and Jill - [currently \u20ac819 (137%) of \u20ac600 goal]",
-      "percent_funded": 137.0
+      "description_text": "4 Enamel Pin designs - Leon, Ada, Wesker and Jill - [currently \u20ac886 (148%) of \u20ac600 goal]",
+      "percent_funded": 148.0
     },
     {
       "source_id": "http://www.kicktraq.com/projects/mikewofsey/pro-graphic-design-tools-to-help-you-work-fast-and-smart/",
@@ -737,8 +746,8 @@
       "kicktraq_url": "http://www.kicktraq.com/projects/superdot-studio/modular-information-design/",
       "campaign_category": "Design",
       "campaign_subcategory": "Graphic Design",
-      "description_text": "Make sense of any data, big or small, without statistics. A system, a clear path and a mindset to turn complexity into understanding. - [currently CHF14,704 (294%) of CHF5,000 goal]",
-      "percent_funded": 294.0
+      "description_text": "Make sense of any data, big or small, without statistics. A system, a clear path and a mindset to turn complexity into understanding. - [currently CHF14,769 (295%) of CHF5,000 goal]",
+      "percent_funded": 295.0
     },
     {
       "source_id": "http://www.kicktraq.com/projects/studioviska/tropical-by-studio-viska-ten-places-ten-organic-tees/",
@@ -755,8 +764,8 @@
       "kicktraq_url": "http://www.kicktraq.com/projects/wollny/polish-publishing-marks-and-logos-19441989/",
       "campaign_category": "Design",
       "campaign_subcategory": "Graphic Design",
-      "description_text": "Compendium of marks, logos of Polish publishing houses and book series, from post-war era to the transformation. - [currently $45,810 (102%) of $45,000 goal]",
-      "percent_funded": 102.0
+      "description_text": "Compendium of marks, logos of Polish publishing houses and book series, from post-war era to the transformation. - [currently $46,580 (104%) of $45,000 goal]",
+      "percent_funded": 104.0
     },
     {
       "source_id": "http://www.kicktraq.com/projects/firiczky/the-minimalists-wall-calendar-visualize-your-2027/",
@@ -764,8 +773,8 @@
       "kicktraq_url": "http://www.kicktraq.com/projects/firiczky/the-minimalists-wall-calendar-visualize-your-2027/",
       "campaign_category": "Design",
       "campaign_subcategory": "Graphic Design",
-      "description_text": "Minimalist, forgiving, and beautiful. A wall calendar designed to make 2027 feel like a breath of fresh air. - [currently $9,655 (644%) of $1,500 goal]",
-      "percent_funded": 644.0
+      "description_text": "Minimalist, forgiving, and beautiful. A wall calendar designed to make 2027 feel like a breath of fresh air. - [currently $9,549 (637%) of $1,500 goal]",
+      "percent_funded": 637.0
     },
     {
       "source_id": "http://www.kicktraq.com/projects/cosmicshards/stargazing-flashcards-105-solar-system-objects-and-events/",
@@ -773,8 +782,8 @@
       "kicktraq_url": "http://www.kicktraq.com/projects/cosmicshards/stargazing-flashcards-105-solar-system-objects-and-events/",
       "campaign_category": "Design",
       "campaign_subcategory": "Graphic Design",
-      "description_text": "Explore the ever-changing day and night sky: planets, comets, eclipses, meteor showers, and much more \u2013 all in one beautiful set. - [currently $22,819 (456%) of $5,000 goal]",
-      "percent_funded": 456.0
+      "description_text": "Explore the ever-changing day and night sky: planets, comets, eclipses, meteor showers, and much more \u2013 all in one beautiful set. - [currently $22,854 (457%) of $5,000 goal]",
+      "percent_funded": 457.0
     }
   ]
 }
