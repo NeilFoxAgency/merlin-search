@@ -1,41 +1,176 @@
 {
-  "fetched_at": "2026-12-01T12:15:32.742623Z",
-  "count": 89,
+  "fetched_at": "2026-12-02T11:05:37.955632Z",
+  "count": 94,
   "campaigns": [
     {
-      "source_id": "http://www.kicktraq.com/projects/kachistarfour/first-nonintrusive-pet-health-monitoring-sleep-pad/",
-      "title": "Tempopaw: The First Wear-Free Pet Health Mat",
-      "kicktraq_url": "http://www.kicktraq.com/projects/kachistarfour/first-nonintrusive-pet-health-monitoring-sleep-pad/",
+      "source_id": "http://www.kicktraq.com/projects/239195354/a-7-in-1-power-strip-has-its-own-mini-electric-meter/",
+      "title": "A Smarter 7-in-1 Power Strip with a Built-In Power Meter",
+      "kicktraq_url": "http://www.kicktraq.com/projects/239195354/a-7-in-1-power-strip-has-its-own-mini-electric-meter/",
       "campaign_category": "Technology",
       "campaign_subcategory": null,
-      "description_text": "No collar, no patch, no shaving \u2014 just a mat that reads their vitals. Heart rate, breathing and sleep, read while they simply rest. - [currently $0 (0%) of $5,000 goal]",
+      "description_text": "Monitor voltage (V), current (A), and power (W) in real time. Track energy use (kWh), with alerts and automatic shutoff for overload. - [currently $0 (0%) of $2,000 goal]",
       "percent_funded": 0.0
     },
     {
-      "source_id": "http://www.kicktraq.com/projects/traksify/traksify-pack-the-gps-tracker-for-active-dogs/",
-      "title": "TRAKSIFY PACK: The GPS Tracker for Active Dogs",
-      "kicktraq_url": "http://www.kicktraq.com/projects/traksify/traksify-pack-the-gps-tracker-for-active-dogs/",
+      "source_id": "http://www.kicktraq.com/projects/1759146047/pocket-monsters-at-work/",
+      "title": "Pocket Monsters at Work",
+      "kicktraq_url": "http://www.kicktraq.com/projects/1759146047/pocket-monsters-at-work/",
       "campaign_category": "Technology",
       "campaign_subcategory": null,
-      "description_text": "Live GPS, Safe Zone alerts and a QR tag that stays on the collar, even while charging. IP68. No subscription. - [currently HK$3,906 (6%) of HK$70,470 goal]",
-      "percent_funded": 6.0
-    },
-    {
-      "source_id": "http://www.kicktraq.com/projects/honeyedge/honeyedge-a-cybersecurity-decoy-for-your-network/",
-      "title": "HoneyEdge: A Smart Network Decoy & Security Monitor",
-      "kicktraq_url": "http://www.kicktraq.com/projects/honeyedge/honeyedge-a-cybersecurity-decoy-for-your-network/",
-      "campaign_category": "Technology",
-      "campaign_subcategory": null,
-      "description_text": "A small plug-and-play device that quietly watches your local network, detects suspicious activity through passive monitoring and alerts - [currently $0 (0%) of $80,000 goal]",
+      "description_text": "Five cute 3D-printable desk companions for your phone, glasses, pens, keys and little treasures. Digital STL files only. - [currently \u20ac0 (0%) of \u20ac45 goal]",
       "percent_funded": 0.0
     },
     {
-      "source_id": "http://www.kicktraq.com/projects/lightdancepro/ldp-system-create-and-control-led-performances/",
-      "title": "LDP System: Create and Control LED Performances",
-      "kicktraq_url": "http://www.kicktraq.com/projects/lightdancepro/ldp-system-create-and-control-led-performances/",
+      "source_id": "http://www.kicktraq.com/projects/badform/bad-form-eclipse-01-a-reversible-band-for-whoop/",
+      "title": "Bad Form ECLIPSE 01 \u00e2\u0080\u0094 A Reversible Band for WHOOP",
+      "kicktraq_url": "http://www.kicktraq.com/projects/badform/bad-form-eclipse-01-a-reversible-band-for-whoop/",
       "campaign_category": "Technology",
       "campaign_subcategory": null,
-      "description_text": "Design your light effects, prepare your show and explore new creative possibilities with the LDP System. - [currently HK$0 (0%) of HK$78,000 goal]",
+      "description_text": "Two textile faces. One continuous form. Charcoal waves, blue chevrons and a planned glow detail. ECLIPSE 01 is in development. - [currently MX$23,005 (58%) of MX$39,392 goal]",
+      "percent_funded": 58.0
+    },
+    {
+      "source_id": "http://www.kicktraq.com/projects/gofixlive/gofixlive/",
+      "title": "GOFIXLIVE",
+      "kicktraq_url": "http://www.kicktraq.com/projects/gofixlive/gofixlive/",
+      "campaign_category": "Technology",
+      "campaign_subcategory": null,
+      "description_text": "Connect homeowners with trusted local professionals through live video, real-time bidding, and transparent pricing. - [currently $50 (0%) of $25,000 goal]",
+      "percent_funded": 0.0
+    },
+    {
+      "source_id": "http://www.kicktraq.com/projects/lynkedband/lynked-0/",
+      "title": "Lynked",
+      "kicktraq_url": "http://www.kicktraq.com/projects/lynkedband/lynked-0/",
+      "campaign_category": "Technology",
+      "campaign_subcategory": null,
+      "description_text": "A screenless band in development for kids, bringing location, payments and contact sharing into one app. - [currently $304 (5%) of $6,000 goal]",
+      "percent_funded": 5.0
+    },
+    {
+      "source_id": "http://www.kicktraq.com/projects/travglasses/ai-travel-smart-glasses/",
+      "title": "TravGlasses : AI + AR Travel Smart Glasses",
+      "kicktraq_url": "http://www.kicktraq.com/projects/travglasses/ai-travel-smart-glasses/",
+      "campaign_category": "Technology",
+      "campaign_subcategory": null,
+      "description_text": "AI-powered smart glasses with real-time translation, navigation, teleprompter, hands-free camera, and your personal travel assistant. - [currently $1,730 (35%) of $5,000 goal]",
+      "percent_funded": 35.0
+    },
+    {
+      "source_id": "http://www.kicktraq.com/projects/nocatch/building-nocatch-self-charging-lights-for-fishing-nets/",
+      "title": "NoCatch: Save Turtles with Self-Charging Lights",
+      "kicktraq_url": "http://www.kicktraq.com/projects/nocatch/building-nocatch-self-charging-lights-for-fishing-nets/",
+      "campaign_category": "Technology",
+      "campaign_subcategory": null,
+      "description_text": "A 10 cm light that clips onto gillnets so turtles and sharks can see them in time. It can charge itself from the motion of the waves. - [currently MX$20,490 (44%) of MX$46,500 goal]",
+      "percent_funded": 44.0
+    },
+    {
+      "source_id": "http://www.kicktraq.com/projects/mylittlemailbox/my-little-mailbox-send-love-you-can-hold/",
+      "title": "My Little Mailbox | Send Love You Can Hold",
+      "kicktraq_url": "http://www.kicktraq.com/projects/mylittlemailbox/my-little-mailbox-send-love-you-can-hold/",
+      "campaign_category": "Technology",
+      "campaign_subcategory": null,
+      "description_text": "My Little Mailbox prints physical messages and photos from loved ones instantly, from anywhere in the world. - [currently $2,951 (295%) of $1,000 goal]",
+      "percent_funded": 295.0
+    },
+    {
+      "source_id": "http://www.kicktraq.com/projects/orikateam/orika-the-laptop-stand-that-folds-flat-like-a-laptop/",
+      "title": "ORIKA: The Laptop Stand That Folds Flat Like a Laptop",
+      "kicktraq_url": "http://www.kicktraq.com/projects/orikateam/orika-the-laptop-stand-that-folds-flat-like-a-laptop/",
+      "campaign_category": "Technology",
+      "campaign_subcategory": null,
+      "description_text": "A lightweight 3D-printed laptop stand that lifts your screen, keeps air moving underneath, and folds flat to slide into your bag. - [currently $911 (91%) of $1,000 goal]",
+      "percent_funded": 91.0
+    },
+    {
+      "source_id": "http://www.kicktraq.com/projects/light-it/light-it-0/",
+      "title": "LIGHT-IT",
+      "kicktraq_url": "http://www.kicktraq.com/projects/light-it/light-it-0/",
+      "campaign_category": "Technology",
+      "campaign_subcategory": null,
+      "description_text": "Light and fire in one compact keychain tool. Clip it on, grab it when you need it, and keep your nights outdoors covered. - [currently \u20ac2,472 (124%) of \u20ac2,000 goal]",
+      "percent_funded": 124.0
+    },
+    {
+      "source_id": "http://www.kicktraq.com/projects/tomicube/tomi-cube-your-physical-ai-productivity-companion/",
+      "title": "TOMI Cube: Your Physical AI Productivity Companion",
+      "kicktraq_url": "http://www.kicktraq.com/projects/tomicube/tomi-cube-your-physical-ai-productivity-companion/",
+      "campaign_category": "Technology",
+      "campaign_subcategory": null,
+      "description_text": "A squishable desk companion designed to help you focus, organise tasks and manage distractions. - [currently \u00a3120 (3%) of \u00a33,831 goal]",
+      "percent_funded": 3.0
+    },
+    {
+      "source_id": "http://www.kicktraq.com/projects/projectblackcathq/project-black-cat-from-founders-preview-to-paid-pilot/",
+      "title": "Project Black Cat: From Founder\u00e2\u0080\u0099s Preview to Paid Pilot",
+      "kicktraq_url": "http://www.kicktraq.com/projects/projectblackcathq/project-black-cat-from-founders-preview-to-paid-pilot/",
+      "campaign_category": "Technology",
+      "campaign_subcategory": null,
+      "description_text": "A calmer way for small business owners to manage the work behind the work. - [currently $300 (5%) of $6,500 goal]",
+      "percent_funded": 5.0
+    },
+    {
+      "source_id": "http://www.kicktraq.com/projects/filterbuzz/filterbuzz-arts-and-culture-city-based-event-guide/",
+      "title": "FILTERBUZZ, ARTS & CULTURE CITY-BASED EVENT GUIDE",
+      "kicktraq_url": "http://www.kicktraq.com/projects/filterbuzz/filterbuzz-arts-and-culture-city-based-event-guide/",
+      "campaign_category": "Technology",
+      "campaign_subcategory": null,
+      "description_text": "Explore the arts and culture of Atlanta and Savannah with lists, calendars, maps and weekly emails. - [currently $0 (0%) of $5,000 goal]",
+      "percent_funded": 0.0
+    },
+    {
+      "source_id": "http://www.kicktraq.com/projects/cuneflow/cuneflow-ai-notebook-listen-sketch-think/",
+      "title": "Cuneflow: The AI Notebook That Brings Notes into the Summary",
+      "kicktraq_url": "http://www.kicktraq.com/projects/cuneflow/cuneflow-ai-notebook-listen-sketch-think/",
+      "campaign_category": "Technology",
+      "campaign_subcategory": null,
+      "description_text": "Write by hand on E Ink. Get live AI help and a summary shaped by your notes and the conversation. Connect to ChatGPT & Claude. - [currently $4,787 (479%) of $1,000 goal]",
+      "percent_funded": 479.0
+    },
+    {
+      "source_id": "http://www.kicktraq.com/projects/playprotean/protean-space-pc-gaming-desk-space-management/",
+      "title": "Protean Space: PC gaming desk space management",
+      "kicktraq_url": "http://www.kicktraq.com/projects/playprotean/protean-space-pc-gaming-desk-space-management/",
+      "campaign_category": "Technology",
+      "campaign_subcategory": null,
+      "description_text": "From keyboard and mouse to flight controls in seconds - [currently $21,966 (33%) of $67,150 goal]",
+      "percent_funded": 33.0
+    },
+    {
+      "source_id": "http://www.kicktraq.com/projects/timothyyip/quadrant/",
+      "title": "Quadrant",
+      "kicktraq_url": "http://www.kicktraq.com/projects/timothyyip/quadrant/",
+      "campaign_category": "Technology",
+      "campaign_subcategory": "Apps",
+      "description_text": "Help us raise \u20ac100 to join the Apple Developer Program and bring Quadrant to the App Store, free for ESCP students. - [currently \u20ac5 (4%) of \u20ac118 goal]",
+      "percent_funded": 4.0
+    },
+    {
+      "source_id": "http://www.kicktraq.com/projects/1124340796/priceback-your-receipts-are-hiding-money-we-find-it/",
+      "title": "PriceBack: Your receipts are hiding money. We find it.",
+      "kicktraq_url": "http://www.kicktraq.com/projects/1124340796/priceback-your-receipts-are-hiding-money-we-find-it/",
+      "campaign_category": "Technology",
+      "campaign_subcategory": "Apps",
+      "description_text": "Prices drop after you buy. PriceBack watches your receipts and alerts you to claim the difference wherever price adjustment applies. - [currently $0 (0%) of $5,000 goal]",
+      "percent_funded": 0.0
+    },
+    {
+      "source_id": "http://www.kicktraq.com/projects/lifedraftapp/lifedraft-fantasy-sports-for-your-real-life/",
+      "title": "LifeDraft: Fantasy Sports for Your Real Life",
+      "kicktraq_url": "http://www.kicktraq.com/projects/lifedraftapp/lifedraft-fantasy-sports-for-your-real-life/",
+      "campaign_category": "Technology",
+      "campaign_subcategory": "Apps",
+      "description_text": "Fantasy sports for your real life. Draft goals with your friends, play a season, and the loser buys dinner. - [currently $65 (0%) of $25,000 goal]",
+      "percent_funded": 0.0
+    },
+    {
+      "source_id": "http://www.kicktraq.com/projects/fidovet/fidovet-your-pets-health-always-in-your-pocket/",
+      "title": "FidoVet: your pet's health, always in your pocket",
+      "kicktraq_url": "http://www.kicktraq.com/projects/fidovet/fidovet-your-pets-health-always-in-your-pocket/",
+      "campaign_category": "Technology",
+      "campaign_subcategory": "Apps",
+      "description_text": "Vaccines, medicines, vet records and lost-pet alerts in one friendly app. Snap the booklet, AI does the rest. Now coming to iPhone. - [currently \u20ac0 (0%) of \u20ac4,000 goal]",
       "percent_funded": 0.0
     },
     {
@@ -43,52 +178,16 @@
       "title": "Tide: Free, private help to stop gambling urges",
       "kicktraq_url": "http://www.kicktraq.com/projects/tideapp/tide-free-private-help-to-stop-gambling-urges/",
       "campaign_category": "Technology",
-      "campaign_subcategory": null,
+      "campaign_subcategory": "Apps",
       "description_text": "A free iPhone app for the moment an urge hits: guided breathing, progress that never resets, and a real person one tap away. - [currently $0 (0%) of $45,000 goal]",
       "percent_funded": 0.0
-    },
-    {
-      "source_id": "http://www.kicktraq.com/projects/1528442751/bring-your-own-brain/",
-      "title": "Bring Your Own Brain",
-      "kicktraq_url": "http://www.kicktraq.com/projects/1528442751/bring-your-own-brain/",
-      "campaign_category": "Technology",
-      "campaign_subcategory": null,
-      "description_text": "A 15\" x 15\" waterproof ABS drone frame and landing gear, made in Florida. Build your own waterproof drone with the parts you trust. - [currently $209 (1%) of $40,000 goal]",
-      "percent_funded": 1.0
-    },
-    {
-      "source_id": "http://www.kicktraq.com/projects/spellbin/the-powder-oracle/",
-      "title": "The Powder Oracle",
-      "kicktraq_url": "http://www.kicktraq.com/projects/spellbin/the-powder-oracle/",
-      "campaign_category": "Technology",
-      "campaign_subcategory": null,
-      "description_text": "Never miss a powder day. A glowing orb shows fresh snow at your favourite hills, and the alarm only wakes you when it's worth it. - [currently $150 (3%) of $5,000 goal]",
-      "percent_funded": 3.0
-    },
-    {
-      "source_id": "http://www.kicktraq.com/projects/quayneenterprises/proximity-point-know-whos-near-before-you-see-them/",
-      "title": "Proximity Point: Pocket Cell Phone Counter & Alarm",
-      "kicktraq_url": "http://www.kicktraq.com/projects/quayneenterprises/proximity-point-know-whos-near-before-you-see-them/",
-      "campaign_category": "Technology",
-      "campaign_subcategory": null,
-      "description_text": "A pocket-sized handheld that counts nearby cell phones live, with alarm. Built for land, trails, camp, hunting, and search teams. - [currently $210 (1%) of $25,000 goal]",
-      "percent_funded": 1.0
-    },
-    {
-      "source_id": "http://www.kicktraq.com/projects/antonellifrancisco/cosplay-smith/",
-      "title": "Cosplay Smith: 3D Models to EVA Foam Patterns That Fit You",
-      "kicktraq_url": "http://www.kicktraq.com/projects/antonellifrancisco/cosplay-smith/",
-      "campaign_category": "Technology",
-      "campaign_subcategory": null,
-      "description_text": "Turn your STL files into flat EVA foam patterns, printed on A4 at true scale. Check the fit, on a 3D body of your measurements. - [currently $58 (2%) of $3,000 goal]",
-      "percent_funded": 2.0
     },
     {
       "source_id": "http://www.kicktraq.com/projects/rovespier/experience-rovespier-exclusive-creator-tools-and-media/",
       "title": "Rovespier: A New Home for Creators & Media",
       "kicktraq_url": "http://www.kicktraq.com/projects/rovespier/experience-rovespier-exclusive-creator-tools-and-media/",
       "campaign_category": "Technology",
-      "campaign_subcategory": null,
+      "campaign_subcategory": "Apps",
       "description_text": "Join the early community supporting new creator tools and a media-centered platform. Early access and supporter rewards for backers. - [currently \u20ac0 (0%) of \u20ac7,000 goal]",
       "percent_funded": 0.0
     },
@@ -97,45 +196,9 @@
       "title": "Kuapet: Find Help for Your Pet, Fast",
       "kicktraq_url": "http://www.kicktraq.com/projects/kuapet/kuapet-find-help-for-your-pet-fast/",
       "campaign_category": "Technology",
-      "campaign_subcategory": null,
+      "campaign_subcategory": "Apps",
       "description_text": "Vets, 24/7 hospitals, groomers, walkers and trainers near you, plus your pet's whole health record in one app. Free for pet owners. - [currently MX$0 (0%) of MX$70,000 goal]",
       "percent_funded": 0.0
-    },
-    {
-      "source_id": "http://www.kicktraq.com/projects/magpietech/cube-the-4-in-1-splittable-lantern/",
-      "title": "CUBE: The 4-in-1 Splittable Lantern, ZERO DARK CORNERS",
-      "kicktraq_url": "http://www.kicktraq.com/projects/magpietech/cube-the-4-in-1-splittable-lantern/",
-      "campaign_category": "Technology",
-      "campaign_subcategory": null,
-      "description_text": "Splits Into 4 Lights|2K Lumens|Flashlight+Lantern|Shadowless Light|0.09lb Per Cube|3 Color Temps|IP54 Cradle|12H Runtime|Tripod Mount - [currently $109,316 (3644%) of $3,000 goal]",
-      "percent_funded": 3644.0
-    },
-    {
-      "source_id": "http://www.kicktraq.com/projects/625080645/wherezit-ai-memory-for-the-little-things-at-home/",
-      "title": "Wherezit: AI Memory for the Little Things at Home",
-      "kicktraq_url": "http://www.kicktraq.com/projects/625080645/wherezit-ai-memory-for-the-little-things-at-home/",
-      "campaign_category": "Technology",
-      "campaign_subcategory": null,
-      "description_text": "An e-paper photo display with a memory. Save everyday details by voice. Ask for them when you need them. - [currently $20 (2%) of $1,000 goal]",
-      "percent_funded": 2.0
-    },
-    {
-      "source_id": "http://www.kicktraq.com/projects/beatglow/autoregia-la-regia-automatica-per-podcast-e-dirette/",
-      "title": "Autoregia: la regia automatica per podcast e dirette",
-      "kicktraq_url": "http://www.kicktraq.com/projects/beatglow/autoregia-la-regia-automatica-per-podcast-e-dirette/",
-      "campaign_category": "Technology",
-      "campaign_subcategory": null,
-      "description_text": "Podcast e talk con camere e microfoni su Mac o Windows: Autoregia inquadra chi parla, mixa l'audio, registra e va in diretta. - [currently \u20ac0 (0%) of \u20ac10,000 goal]",
-      "percent_funded": 0.0
-    },
-    {
-      "source_id": "http://www.kicktraq.com/projects/trozk/trozk-chargewave-hub-power-strip/",
-      "title": "TROZK ChargeWave Hub Power Strip",
-      "kicktraq_url": "http://www.kicktraq.com/projects/trozk/trozk-chargewave-hub-power-strip/",
-      "campaign_category": "Technology",
-      "campaign_subcategory": null,
-      "description_text": "A retro-futuristic desktop power strip with 140W GaN charging, a built-in Wi-Fi extender, and lever-controlled RGB lighting. - [currently HK$14,758 (295%) of HK$5,000 goal]",
-      "percent_funded": 295.0
     },
     {
       "source_id": "http://www.kicktraq.com/projects/karaiman/karaiman-every-orthodox-church-in-europe-on-one-map/",
@@ -201,49 +264,13 @@
       "percent_funded": 0.0
     },
     {
-      "source_id": "http://www.kicktraq.com/projects/clockgearsengine/clockgears-engine/",
-      "title": "ClockGears Engine",
-      "kicktraq_url": "http://www.kicktraq.com/projects/clockgearsengine/clockgears-engine/",
+      "source_id": "http://www.kicktraq.com/projects/beatglow/autoregia-la-regia-automatica-per-podcast-e-dirette/",
+      "title": "Autoregia: la regia automatica per podcast e dirette",
+      "kicktraq_url": "http://www.kicktraq.com/projects/beatglow/autoregia-la-regia-automatica-per-podcast-e-dirette/",
       "campaign_category": "Technology",
-      "campaign_subcategory": "Apps",
-      "description_text": "Un motor de videojuegos enfocado en la creaci\u00f3n de juegos en 2D - [currently MX$0 (0%) of MX$4,900 goal]",
+      "campaign_subcategory": "Software",
+      "description_text": "Podcast e talk con camere e microfoni su Mac o Windows: Autoregia inquadra chi parla, mixa l'audio, registra e va in diretta. - [currently \u20ac0 (0%) of \u20ac10,000 goal]",
       "percent_funded": 0.0
-    },
-    {
-      "source_id": "http://www.kicktraq.com/projects/theherpproject/the-herp-project-reptile-and-amphibian-care-app/",
-      "title": "The Herp Project: Reptile & Amphibian Care App",
-      "kicktraq_url": "http://www.kicktraq.com/projects/theherpproject/the-herp-project-reptile-and-amphibian-care-app/",
-      "campaign_category": "Technology",
-      "campaign_subcategory": "Apps",
-      "description_text": "Built for keepers. Shaped by keepers. Log care, see what\u2019s due and manage enclosures, health records and breeding in one app. - [currently \u00a30 (0%) of \u00a3500 goal]",
-      "percent_funded": 0.0
-    },
-    {
-      "source_id": "http://www.kicktraq.com/projects/601586839/sportix-your-training-all-in-one-place/",
-      "title": "SportiX: Your training, all in one place",
-      "kicktraq_url": "http://www.kicktraq.com/projects/601586839/sportix-your-training-all-in-one-place/",
-      "campaign_category": "Technology",
-      "campaign_subcategory": "Apps",
-      "description_text": "Build workouts and programs, use timers, keep score and save sports notes in one app coming to iPhone, iPad and Android. - [currently \u20ac0 (0%) of \u20ac1,000 goal]",
-      "percent_funded": 0.0
-    },
-    {
-      "source_id": "http://www.kicktraq.com/projects/vetsnetcall/vets-net-call/",
-      "title": "Vets Net Call",
-      "kicktraq_url": "http://www.kicktraq.com/projects/vetsnetcall/vets-net-call/",
-      "campaign_category": "Technology",
-      "campaign_subcategory": "Apps",
-      "description_text": "Vets Net Call is a network made exclusively for Veterans to stay connected through secure messaging and optional location sharing. - [currently $1,331 (13%) of $10,000 goal]",
-      "percent_funded": 13.0
-    },
-    {
-      "source_id": "http://www.kicktraq.com/projects/reside-anywhere/reside-anywhere-the-operating-system-for-global-living/",
-      "title": "Reside Anywhere: The Operating System for Global Living",
-      "kicktraq_url": "http://www.kicktraq.com/projects/reside-anywhere/reside-anywhere-the-operating-system-for-global-living/",
-      "campaign_category": "Technology",
-      "campaign_subcategory": "Apps",
-      "description_text": "Match verified visas, find curated monthly homes with fast WiFi and organize your entire relocation in one calm dashboard. - [currently \u00a380 (5%) of \u00a31,500 goal]",
-      "percent_funded": 5.0
     },
     {
       "source_id": "http://www.kicktraq.com/projects/aprosperingmage/saturn-and-omni-platform/",
@@ -252,15 +279,6 @@
       "campaign_category": "Technology",
       "campaign_subcategory": "Software",
       "description_text": "The Universal systems language running on the Universal Computer - [currently $0 (0%) of $1,200 goal]",
-      "percent_funded": 0.0
-    },
-    {
-      "source_id": "http://www.kicktraq.com/projects/1990612683/heartwave-theory-studio/",
-      "title": "Heartwave Theory Studio",
-      "kicktraq_url": "http://www.kicktraq.com/projects/1990612683/heartwave-theory-studio/",
-      "campaign_category": "Technology",
-      "campaign_subcategory": "Software",
-      "description_text": "A self-hosted workspace for solo devs or game teams. Organize Missions, review sketches, and share playable builds. - [currently $50 (0%) of $25,000 goal]",
       "percent_funded": 0.0
     },
     {
@@ -341,8 +359,8 @@
       "kicktraq_url": "http://www.kicktraq.com/projects/eduardomoraton/antennaut/",
       "campaign_category": "Technology",
       "campaign_subcategory": "Software",
-      "description_text": "Plug in your SDR, open a web page, and you have a whole radio shack: receiver, scanner, decoders, map, logbook and propagation. - [currently \u20ac214 (9%) of \u20ac2,500 goal]",
-      "percent_funded": 9.0
+      "description_text": "Plug in your SDR, open a web page, and you have a whole radio shack: receiver, scanner, decoders, map, logbook and propagation. - [currently \u20ac244 (10%) of \u20ac2,500 goal]",
+      "percent_funded": 10.0
     },
     {
       "source_id": "http://www.kicktraq.com/projects/1484233280/central-orbit-smarter-it-helpdesk-and-asset-management/",
@@ -404,7 +422,7 @@
       "kicktraq_url": "http://www.kicktraq.com/projects/pinionvote/civic-engagement/",
       "campaign_category": "Technology",
       "campaign_subcategory": "Web",
-      "description_text": "PINION is a NONPARTISAN platform that allows you to find, vote on, and track legislation that matters. GET ENGAGED! - [currently $3,485 (12%) of $30,000 goal]",
+      "description_text": "PINION is a NONPARTISAN platform that allows you to find, vote on, and track legislation that matters. GET ENGAGED! - [currently $3,535 (12%) of $30,000 goal]",
       "percent_funded": 12.0
     },
     {
@@ -458,7 +476,7 @@
       "kicktraq_url": "http://www.kicktraq.com/projects/remember-with-us/remember-an-interactive-memorial/",
       "campaign_category": "Technology",
       "campaign_subcategory": "Web",
-      "description_text": "Invite the people who remember your loved one. Weave their memories into a memorial that lasts. - [currently $0 (0%) of $15,500 goal]",
+      "description_text": "Invite the people who remember your loved one. Weave their memories into a memorial that lasts. - [currently $34 (0%) of $15,500 goal]",
       "percent_funded": 0.0
     },
     {
@@ -498,13 +516,85 @@
       "percent_funded": 0.0
     },
     {
-      "source_id": "http://www.kicktraq.com/projects/vardelo/vardelo-the-next-generation-of-video-sharing/",
-      "title": "Vardelo \u00e2\u0080\u0093 The Next Generation of Video Sharing",
-      "kicktraq_url": "http://www.kicktraq.com/projects/vardelo/vardelo-the-next-generation-of-video-sharing/",
+      "source_id": "http://www.kicktraq.com/projects/brickboy/brickstation/",
+      "title": "BrickStation - Bring your LEGO\u00c2\u00ae PlayStation\u00e2\u0084\u00a2 to life",
+      "kicktraq_url": "http://www.kicktraq.com/projects/brickboy/brickstation/",
       "campaign_category": "Technology",
-      "campaign_subcategory": "Web",
-      "description_text": "A more interactive video platform designed to bring creators and viewers closer together, with fewer distractions and a stronger sense. - [currently \u20ac0 (0%) of \u20ac53,000 goal]",
-      "percent_funded": 0.0
+      "campaign_subcategory": "Hardware",
+      "description_text": "The kit that turns your LEGO\u00ae PlayStation\u2122 into a playable console \u00c3\u00b0\u00c2\u009f\u00c2\u008e\u00c2\u00ae - [currently \u20ac107,594 (108%) of \u20ac100,000 goal]",
+      "percent_funded": 108.0
+    },
+    {
+      "source_id": "http://www.kicktraq.com/projects/patricksherwin/gosun-array-portable-solar-power-station/",
+      "title": "GoSun Array: Portable Solar Power Station",
+      "kicktraq_url": "http://www.kicktraq.com/projects/patricksherwin/gosun-array-portable-solar-power-station/",
+      "campaign_category": "Technology",
+      "campaign_subcategory": "Hardware",
+      "description_text": "Unfold 1,100 watts of solar PV to keep your batteries charged and adventures going. - [currently $3,807 (15%) of $26,000 goal]",
+      "percent_funded": 15.0
+    },
+    {
+      "source_id": "http://www.kicktraq.com/projects/unisky/unisky-sirius10-pro-your-first-3-in-1-al-smart-dog-collar/",
+      "title": "Unisky: World\u00e2\u0080\u0099s First 3-in-1 Smart Dog Collar, $0 GPS Fees",
+      "kicktraq_url": "http://www.kicktraq.com/projects/unisky/unisky-sirius10-pro-your-first-3-in-1-al-smart-dog-collar/",
+      "campaign_category": "Technology",
+      "campaign_subcategory": "Hardware",
+      "description_text": "Why juggle three devices? Track your dog, guide training, and spot changes in daily activity\u2014all with ONE smart collar. - [currently HK$69,837 (1397%) of HK$5,000 goal]",
+      "percent_funded": 1397.0
+    },
+    {
+      "source_id": "http://www.kicktraq.com/projects/sevvs/sevvs-trio-the-3-in-1-home-beverage-system/",
+      "title": "SEVVS Trio The 3-in-1 Home Beverage System",
+      "kicktraq_url": "http://www.kicktraq.com/projects/sevvs/sevvs-trio-the-3-in-1-home-beverage-system/",
+      "campaign_category": "Technology",
+      "campaign_subcategory": "Hardware",
+      "description_text": "Enjoy fresh craft drinks at home. Brew beer, cider, hard seltzer, and more \u2014 all from one easy-to-use countertop system. - [currently $9,958 (996%) of $1,000 goal]",
+      "percent_funded": 996.0
+    },
+    {
+      "source_id": "http://www.kicktraq.com/projects/kachistarfour/first-nonintrusive-pet-health-monitoring-sleep-pad/",
+      "title": "Tempopaw: The First Wear-Free Pet Health Mat",
+      "kicktraq_url": "http://www.kicktraq.com/projects/kachistarfour/first-nonintrusive-pet-health-monitoring-sleep-pad/",
+      "campaign_category": "Technology",
+      "campaign_subcategory": "Hardware",
+      "description_text": "No collar, no patch, no shaving \u2014 just a mat that reads their vitals. Heart rate, breathing and sleep, read while they simply rest. - [currently $3,197 (64%) of $5,000 goal]",
+      "percent_funded": 64.0
+    },
+    {
+      "source_id": "http://www.kicktraq.com/projects/honeyedge/honeyedge-a-cybersecurity-decoy-for-your-network/",
+      "title": "HoneyEdge: A Smart Network Decoy & Security Monitor",
+      "kicktraq_url": "http://www.kicktraq.com/projects/honeyedge/honeyedge-a-cybersecurity-decoy-for-your-network/",
+      "campaign_category": "Technology",
+      "campaign_subcategory": "Hardware",
+      "description_text": "A small plug-and-play device that quietly watches your local network, detects suspicious activity through passive monitoring and alerts - [currently $441 (1%) of $80,000 goal]",
+      "percent_funded": 1.0
+    },
+    {
+      "source_id": "http://www.kicktraq.com/projects/lightdancepro/ldp-system-create-and-control-led-performances/",
+      "title": "LDP System: Create and Control LED Performances",
+      "kicktraq_url": "http://www.kicktraq.com/projects/lightdancepro/ldp-system-create-and-control-led-performances/",
+      "campaign_category": "Technology",
+      "campaign_subcategory": "Hardware",
+      "description_text": "Design your light effects, prepare your show and explore new creative possibilities with the LDP System. - [currently HK$21,497 (28%) of HK$78,000 goal]",
+      "percent_funded": 28.0
+    },
+    {
+      "source_id": "http://www.kicktraq.com/projects/magpietech/cube-the-4-in-1-splittable-lantern/",
+      "title": "CUBE: The 4-in-1 Splittable Lantern, ZERO DARK CORNERS",
+      "kicktraq_url": "http://www.kicktraq.com/projects/magpietech/cube-the-4-in-1-splittable-lantern/",
+      "campaign_category": "Technology",
+      "campaign_subcategory": "Hardware",
+      "description_text": "Splits Into 4 Lights|2K Lumens|Flashlight+Lantern|Shadowless Light|0.09lb Per Cube|3 Color Temps|IP54 Cradle|12H Runtime|Tripod Mount - [currently $123,436 (4115%) of $3,000 goal]",
+      "percent_funded": 4115.0
+    },
+    {
+      "source_id": "http://www.kicktraq.com/projects/625080645/wherezit-ai-memory-for-the-little-things-at-home/",
+      "title": "Wherezit: AI Memory for the Little Things at Home",
+      "kicktraq_url": "http://www.kicktraq.com/projects/625080645/wherezit-ai-memory-for-the-little-things-at-home/",
+      "campaign_category": "Technology",
+      "campaign_subcategory": "Hardware",
+      "description_text": "An e-paper photo display with a memory. Save everyday details by voice. Ask for them when you need them. - [currently $20 (2%) of $1,000 goal]",
+      "percent_funded": 2.0
     },
     {
       "source_id": "http://www.kicktraq.com/projects/mirabox/mirabox-cc1-a-customizable-dial-with-haptic-feedback/",
@@ -512,8 +602,8 @@
       "kicktraq_url": "http://www.kicktraq.com/projects/mirabox/mirabox-cc1-a-customizable-dial-with-haptic-feedback/",
       "campaign_category": "Technology",
       "campaign_subcategory": "Hardware",
-      "description_text": "Hall-effect dial with haptics, Custom steps, Action Ring, Web UI, Onboard memory & MiraBox Space, for work, creativity and control. - [currently HK$20,332 (678%) of HK$3,000 goal]",
-      "percent_funded": 678.0
+      "description_text": "Hall-effect dial with haptics, Custom steps, Action Ring, Web UI, Onboard memory & MiraBox Space, for work, creativity and control. - [currently HK$23,596 (787%) of HK$3,000 goal]",
+      "percent_funded": 787.0
     },
     {
       "source_id": "http://www.kicktraq.com/projects/marketon3d/hi-holo/",
@@ -521,8 +611,8 @@
       "kicktraq_url": "http://www.kicktraq.com/projects/marketon3d/hi-holo/",
       "campaign_category": "Technology",
       "campaign_subcategory": "Hardware",
-      "description_text": "Experience a true 3D projection that lets you swipe, tap, and interact with your AI companion entirely in mid-air. - [currently $1,798 (180%) of $1,000 goal]",
-      "percent_funded": 180.0
+      "description_text": "Experience a true 3D projection that lets you swipe, tap, and interact with your AI companion entirely in mid-air. - [currently $4,495 (450%) of $1,000 goal]",
+      "percent_funded": 450.0
     },
     {
       "source_id": "http://www.kicktraq.com/projects/luckystarrocketclub/sylph-predictive-rocket-flight-computer/",
@@ -539,8 +629,8 @@
       "kicktraq_url": "http://www.kicktraq.com/projects/408748865/vortix-the-four-fold-pen-screwdriver-kit-with-74-bits/",
       "campaign_category": "Technology",
       "campaign_subcategory": "Hardware",
-      "description_text": "A 49 g pen driver, a manual handle for feel, 74 S2 steel bits and a pry tool, in a case that folds out into your work surface. - [currently $2,835 (284%) of $1,000 goal]",
-      "percent_funded": 284.0
+      "description_text": "A 49 g pen driver, a manual handle for feel, 74 S2 steel bits and a pry tool, in a case that folds out into your work surface. - [currently $3,066 (307%) of $1,000 goal]",
+      "percent_funded": 307.0
     },
     {
       "source_id": "http://www.kicktraq.com/projects/714009770/track-stocks-without-your-phone-80w-smart-iot-power-bank/",
@@ -552,184 +642,139 @@
       "percent_funded": 9.0
     },
     {
-      "source_id": "http://www.kicktraq.com/projects/roadvision-camera/roadvision-rear-facing-vehicle-awareness/",
-      "title": "RoadVision: Rear-Facing Vehicle Awareness",
-      "kicktraq_url": "http://www.kicktraq.com/projects/roadvision-camera/roadvision-rear-facing-vehicle-awareness/",
-      "campaign_category": "Technology",
-      "campaign_subcategory": "Hardware",
-      "description_text": "Daylight rear-facing camera with audible cues for motorcycles and possible law-enforcement vehicles. False alerts and misses possible. - [currently $0 (0%) of $38,800 goal]",
+      "source_id": "http://www.kicktraq.com/projects/sp19/pacshape/",
+      "title": "Pacshape",
+      "kicktraq_url": "http://www.kicktraq.com/projects/sp19/pacshape/",
+      "campaign_category": "Design",
+      "campaign_subcategory": "Product Design",
+      "description_text": "A one-of-one lighter cover. The shape is generated at random, never reprinted. You see it when you open the pack. - [currently \u20ac0 (0%) of \u20ac10,000 goal]",
       "percent_funded": 0.0
     },
     {
-      "source_id": "http://www.kicktraq.com/projects/angrymiao/cyberboard-ai-ai-mechanical-keyboard-with-voice-control/",
-      "title": "CYBERBOARD AI: AI Mechanical Keyboard with Voice Control",
-      "kicktraq_url": "http://www.kicktraq.com/projects/angrymiao/cyberboard-ai-ai-mechanical-keyboard-with-voice-control/",
-      "campaign_category": "Technology",
-      "campaign_subcategory": "Hardware",
-      "description_text": "A flagship 75% mechanical keyboard that lets you type, speak and control supported hardware from one interface. - [currently HK$473,484 (2367%) of HK$20,000 goal]",
-      "percent_funded": 2367.0
+      "source_id": "http://www.kicktraq.com/projects/spinn-design/swift-lock-go-camera-carry-perfected/",
+      "title": "SWIFT-LOCK GO | Camera Carry. Perfected.",
+      "kicktraq_url": "http://www.kicktraq.com/projects/spinn-design/swift-lock-go-camera-carry-perfected/",
+      "campaign_category": "Design",
+      "campaign_subcategory": "Product Design",
+      "description_text": "From holstered to shooting in less than a second! Enjoy unrivaled camera handling. Arca & Peak Design\u00ae compatible. - [currently \u20ac2,543 (92%) of \u20ac2,750 goal]",
+      "percent_funded": 92.0
     },
     {
-      "source_id": "http://www.kicktraq.com/projects/333458100/bsconn-your-keyboard-your-second-screen/",
-      "title": "BSCONN: Where Mechanical Keys Meet a 4K Display",
-      "kicktraq_url": "http://www.kicktraq.com/projects/333458100/bsconn-your-keyboard-your-second-screen/",
-      "campaign_category": "Technology",
-      "campaign_subcategory": "Hardware",
-      "description_text": "A mechanical keyboard with a 4K touchscreen, DisplayLink technology, and seamless dual-screen productivity for Mac and Windows. - [currently $13,170 (439%) of $3,000 goal]",
-      "percent_funded": 439.0
+      "source_id": "http://www.kicktraq.com/projects/771986406/tbk-versatile-foldable-repair-desk-with-tool-storage/",
+      "title": "TBK T1:Versatile Foldable Repair Desk for Multiple Workspace",
+      "kicktraq_url": "http://www.kicktraq.com/projects/771986406/tbk-versatile-foldable-repair-desk-with-tool-storage/",
+      "campaign_category": "Design",
+      "campaign_subcategory": "Product Design",
+      "description_text": "Folding Design, Quick Setup, Pegboard Storage, LED Lighting, Integrated Drawer, Dedicated Work Surface, Flexible Workspace & More. - [currently HK$8,849 (88%) of HK$10,000 goal]",
+      "percent_funded": 88.0
     },
     {
-      "source_id": "http://www.kicktraq.com/projects/tanis226/not-so-classic-cluster-the-e30-cluster-reimagined/",
-      "title": "Not So Classic Cluster: The E30 Cluster, Reimagined",
-      "kicktraq_url": "http://www.kicktraq.com/projects/tanis226/not-so-classic-cluster-the-e30-cluster-reimagined/",
-      "campaign_category": "Technology",
-      "campaign_subcategory": "Hardware",
-      "description_text": "A plug-and-play digital instrument cluster for the classic BMW E30. - [currently $69,108 (69%) of $100,000 goal]",
-      "percent_funded": 69.0
+      "source_id": "http://www.kicktraq.com/projects/434876833/moody-first-edition-give-your-mood-a-place/",
+      "title": "MOODY \u00e2\u009c\u00a8 First Edition: Give your mood a place",
+      "kicktraq_url": "http://www.kicktraq.com/projects/434876833/moody-first-edition-give-your-mood-a-place/",
+      "campaign_category": "Design",
+      "campaign_subcategory": "Product Design",
+      "description_text": "4 colorful desk companions, 32 mood cards (16 designs, twice). Choose your collection, share your mood, change the vibe. - [currently \u20ac35 (3%) of \u20ac1,275 goal]",
+      "percent_funded": 3.0
     },
     {
-      "source_id": "http://www.kicktraq.com/projects/origin3d/orbit-a-6-dof-controller-for-cad/",
-      "title": "Orbit: A 6-DOF Controller for CAD",
-      "kicktraq_url": "http://www.kicktraq.com/projects/origin3d/orbit-a-6-dof-controller-for-cad/",
-      "campaign_category": "Technology",
-      "campaign_subcategory": "Hardware",
-      "description_text": "3D navigation for engineers and designers. Pan, orbit, and zoom with one hand while the other stays on your work. - [currently $1,665 (4%) of $44,000 goal]",
+      "source_id": "http://www.kicktraq.com/projects/uncap/uncap-titanium-tumbler-light-insulated-ready-to-go/",
+      "title": "Uncap Titanium Tumbler: Light, Insulated, Ready to go",
+      "kicktraq_url": "http://www.kicktraq.com/projects/uncap/uncap-titanium-tumbler-light-insulated-ready-to-go/",
+      "campaign_category": "Design",
+      "campaign_subcategory": "Product Design",
+      "description_text": "A double-wall vacuum titanium tumbler with a magnetic cap and removable tea strainer, made for coffee, water, protein and tea all day. - [currently $2,394 (80%) of $2,990 goal]",
+      "percent_funded": 80.0
+    },
+    {
+      "source_id": "http://www.kicktraq.com/projects/484601619/rizzo-the-tough-hedgehog-treat-toy-for-busy-happy-dogs/",
+      "title": "Rizzo: The Tough Hedgehog Treat Toy for Busy, Happy Dogs",
+      "kicktraq_url": "http://www.kicktraq.com/projects/484601619/rizzo-the-tough-hedgehog-treat-toy-for-busy-happy-dogs/",
+      "campaign_category": "Design",
+      "campaign_subcategory": "Product Design",
+      "description_text": "A hedgehog treat toy that keeps your dog entertained and helps clean their teeth while they play - [currently MX$14,219 (24%) of MX$59,035 goal]",
+      "percent_funded": 24.0
+    },
+    {
+      "source_id": "http://www.kicktraq.com/projects/nakamazlab/amateraz-wearable-sunscreen-bands-for-every-adventure/",
+      "title": "AMATERAZ: Wearable Sunscreen Bands for Every Adventure",
+      "kicktraq_url": "http://www.kicktraq.com/projects/nakamazlab/amateraz-wearable-sunscreen-bands-for-every-adventure/",
+      "campaign_category": "Design",
+      "campaign_subcategory": "Product Design",
+      "description_text": "A wearable sunscreen dispenser for hikers, runners and outdoor enjoyers. Reapply in seconds, no bag or bulky bottle needed. - [currently MX$18,331 (31%) of MX$59,000 goal]",
+      "percent_funded": 31.0
+    },
+    {
+      "source_id": "http://www.kicktraq.com/projects/thesweatbag/the-sweat-bag-your-gym-bag-shouldnt-smell-like-your-socks/",
+      "title": "The Sweat Bag: Your Gym Bag Shouldn\u00e2\u0080\u0099t Smell Like Your Socks",
+      "kicktraq_url": "http://www.kicktraq.com/projects/thesweatbag/the-sweat-bag-your-gym-bag-shouldnt-smell-like-your-socks/",
+      "campaign_category": "Design",
+      "campaign_subcategory": "Product Design",
+      "description_text": "A waterproof bag for your sweaty gym clothes, so your laptop, books and everything else don\u2019t come out wet and stinky. - [currently \u20ac215 (1%) of \u20ac15,000 goal]",
+      "percent_funded": 1.0
+    },
+    {
+      "source_id": "http://www.kicktraq.com/projects/1260764203/ora-backpack-comfort-in-motion/",
+      "title": "ORA Backpack - Comfort in Motion",
+      "kicktraq_url": "http://www.kicktraq.com/projects/1260764203/ora-backpack-comfort-in-motion/",
+      "campaign_category": "Design",
+      "campaign_subcategory": "Product Design",
+      "description_text": "A versatile backpack with a built-in inflatable pillow system, designed to bring comfort, organization and ease to everyday commutes. - [currently \u20ac2,065 (116%) of \u20ac1,787 goal]",
+      "percent_funded": 116.0
+    },
+    {
+      "source_id": "http://www.kicktraq.com/projects/novair-folio/novair-travel-folio/",
+      "title": "NOVAIR: The Travel Folio That Keeps Every Paper in Order",
+      "kicktraq_url": "http://www.kicktraq.com/projects/novair-folio/novair-travel-folio/",
+      "campaign_category": "Design",
+      "campaign_subcategory": "Product Design",
+      "description_text": "Your visa, tickets, bookings and receipts, kept flat and sorted in one slim folio that opens to A4 and closes to A5. - [currently MX$278,604 (567%) of MX$49,136 goal]",
+      "percent_funded": 567.0
+    },
+    {
+      "source_id": "http://www.kicktraq.com/projects/1922022444/the-infinity-mirror-storage-bench-table/",
+      "title": "THE INFINITY-MIRROR STORAGE BENCH/TABLE",
+      "kicktraq_url": "http://www.kicktraq.com/projects/1922022444/the-infinity-mirror-storage-bench-table/",
+      "campaign_category": "Design",
+      "campaign_subcategory": "Product Design",
+      "description_text": "Flatpack-able storage bench with removable infinity-mirror lid and multicoloured LED lighting - [currently \u00a3100 (0%) of \u00a3100,000 goal]",
+      "percent_funded": 0.0
+    },
+    {
+      "source_id": "http://www.kicktraq.com/projects/843795488/imemento-let-every-headstone-tell-a-story/",
+      "title": "iMemento: Let Every Headstone Tell a Story",
+      "kicktraq_url": "http://www.kicktraq.com/projects/843795488/imemento-let-every-headstone-tell-a-story/",
+      "campaign_category": "Design",
+      "campaign_subcategory": "Product Design",
+      "description_text": "Photos, videos, music, and life stories \u2014 all preserved in a small, elegant QR code on a headstone. - [currently $20 (0%) of $7,500 goal]",
+      "percent_funded": 0.0
+    },
+    {
+      "source_id": "http://www.kicktraq.com/projects/sweetnsavourystudio/through-everything-clip-and-go-eyewear/",
+      "title": "THROUGH EVERYTHING: Clip And Go Eyewear",
+      "kicktraq_url": "http://www.kicktraq.com/projects/sweetnsavourystudio/through-everything-clip-and-go-eyewear/",
+      "campaign_category": "Design",
+      "campaign_subcategory": "Product Design",
+      "description_text": "Seamless one-piece sunglasses that clip like a carabiner. Magnetic, durable, and always within reach \u2014 made for people on the move. - [currently \u20ac1,597 (29%) of \u20ac5,500 goal]",
+      "percent_funded": 29.0
+    },
+    {
+      "source_id": "http://www.kicktraq.com/projects/alienhead/alienhead-signal-s-e9-asymmetric-two-core-pickleball-paddle/",
+      "title": "AlienHead Signal S-e9: Asymmetric Two-Core Pickleball Paddle",
+      "kicktraq_url": "http://www.kicktraq.com/projects/alienhead/alienhead-signal-s-e9-asymmetric-two-core-pickleball-paddle/",
+      "campaign_category": "Design",
+      "campaign_subcategory": "Product Design",
+      "description_text": "AlienHead's Innovated Bubble Core\u2122 + Enhanced MEPP foam and with Ceramic Grit. Designed, engineered and 100% built in the US - [currently $810 (5%) of $14,900 goal]",
+      "percent_funded": 5.0
+    },
+    {
+      "source_id": "http://www.kicktraq.com/projects/murray-icupping/cuvia-hybrid-massage-cupping-made-easier/",
+      "title": "CUVIA: Hybrid Massage Cupping, Made Easier",
+      "kicktraq_url": "http://www.kicktraq.com/projects/murray-icupping/cuvia-hybrid-massage-cupping-made-easier/",
+      "campaign_category": "Design",
+      "campaign_subcategory": "Product Design",
+      "description_text": "Flexible silicone contact meets adjustable vacuum suction for easier self-use and everyday massage. - [currently HK$1,610 (4%) of HK$40,000 goal]",
       "percent_funded": 4.0
-    },
-    {
-      "source_id": "http://www.kicktraq.com/projects/694536910/optic-grading-pre-grade-tool/",
-      "title": "Optic Grading Pre-Grade Tool",
-      "kicktraq_url": "http://www.kicktraq.com/projects/694536910/optic-grading-pre-grade-tool/",
-      "campaign_category": "Design",
-      "campaign_subcategory": "Product Design",
-      "description_text": "Folding card-inspection station with LED cradle & app pre-grade reports \u2014 see the details, trust the grade. - [currently $0 (0%) of $150,000 goal]",
-      "percent_funded": 0.0
-    },
-    {
-      "source_id": "http://www.kicktraq.com/projects/aerohart/miniloupe/",
-      "title": "Mini Rotary Loupe \u00e2\u0080\u0094 Eagle Eyes in Your Pocket",
-      "kicktraq_url": "http://www.kicktraq.com/projects/aerohart/miniloupe/",
-      "campaign_category": "Design",
-      "campaign_subcategory": "Product Design",
-      "description_text": "10x Magnification | 36% Smaller | Built From Your Feedback. The Precision-Machined Aluminum Pocket Loupe. Aeronautical Engineering. - [currently $2,705 (108%) of $2,500 goal]",
-      "percent_funded": 108.0
-    },
-    {
-      "source_id": "http://www.kicktraq.com/projects/musterwatches/muster-stealth-an-automatic-divers-watch-built-from-service/",
-      "title": "Muster Stealth: An Automatic Divers Watch Built from Service",
-      "kicktraq_url": "http://www.kicktraq.com/projects/musterwatches/muster-stealth-an-automatic-divers-watch-built-from-service/",
-      "campaign_category": "Design",
-      "campaign_subcategory": "Product Design",
-      "description_text": "Stealth-aircraft design. Miyota 9015. Sapphire. 200m water resistance. Veteran-owned, with 10% of profits for veteran support. - [currently $664 (1%) of $65,000 goal]",
-      "percent_funded": 1.0
-    },
-    {
-      "source_id": "http://www.kicktraq.com/projects/prototyperlab/autobowl/",
-      "title": "AutoBowl 2.0: The Singing Bowl That Rings Itself",
-      "kicktraq_url": "http://www.kicktraq.com/projects/prototyperlab/autobowl/",
-      "campaign_category": "Design",
-      "campaign_subcategory": "Product Design",
-      "description_text": "A hand-hammered Nepali brass bowl on a screen-free wooden base that strikes itself on your timer, for meditation, focus and calm. - [currently $990 (990%) of $100 goal]",
-      "percent_funded": 990.0
-    },
-    {
-      "source_id": "http://www.kicktraq.com/projects/galosom/galosom-6-0-a-smarter-brushless-watch-winder/",
-      "title": "GALOSOM 6+0: A Smarter Brushless Watch Winder",
-      "kicktraq_url": "http://www.kicktraq.com/projects/galosom/galosom-6-0-a-smarter-brushless-watch-winder/",
-      "campaign_category": "Design",
-      "campaign_subcategory": "Product Design",
-      "description_text": "A premium automatic watch winder with a quiet brushless motor, modular replaceable units, and interchangeable front panels. - [currently $0 (0%) of $53,200 goal]",
-      "percent_funded": 0.0
-    },
-    {
-      "source_id": "http://www.kicktraq.com/projects/seatstix/seatstix-walking-poles-that-lock-into-a-seat/",
-      "title": "SeatStix: Trekking Poles That Lock Into a Seat",
-      "kicktraq_url": "http://www.kicktraq.com/projects/seatstix/seatstix-walking-poles-that-lock-into-a-seat/",
-      "campaign_category": "Design",
-      "campaign_subcategory": "Product Design",
-      "description_text": "Hiking poles that click into a stable seat in about 3 seconds. 1.6 lbs per pair, fully prototyped and ready for production. - [currently $2,983 (60%) of $5,000 goal]",
-      "percent_funded": 60.0
-    },
-    {
-      "source_id": "http://www.kicktraq.com/projects/1169803977/glowix-retro-nixie-style-rgb-clock-with-dynamic-lights/",
-      "title": "GLOWIX: Retro Nixie-Style RGB Clock with Dynamic Lights",
-      "kicktraq_url": "http://www.kicktraq.com/projects/1169803977/glowix-retro-nixie-style-rgb-clock-with-dynamic-lights/",
-      "campaign_category": "Design",
-      "campaign_subcategory": "Product Design",
-      "description_text": "Retro Nixie-Style\u00e4\u00b8\u00a8Dynamic RGB Lighting\u00e4\u00b8\u00a8App Customization\u00e4\u00b8\u00a8Music Sync\u00e4\u00b8\u00a8Ambient Light Mode\u00e4\u00b8\u00a8Smart Time Sync\u00e4\u00b8\u00a8Aluminum Alloy Body\u00e4\u00b8\u00a8Plug & Play - [currently $1,042 (104%) of $1,000 goal]",
-      "percent_funded": 104.0
-    },
-    {
-      "source_id": "http://www.kicktraq.com/projects/sarana/barefoot-earthing-at-home-on-natural-volcanic-mineral-balls/",
-      "title": "Barefoot Earthing at Home on Natural Volcanic Mineral Balls",
-      "kicktraq_url": "http://www.kicktraq.com/projects/sarana/barefoot-earthing-at-home-on-natural-volcanic-mineral-balls/",
-      "campaign_category": "Design",
-      "campaign_subcategory": "Product Design",
-      "description_text": "Nature at your feet, rain or snow. Enjoy a barefoot wellness ritual with natural minerals\u2014no chemical additives or electricity. - [currently $3,605 (240%) of $1,500 goal]",
-      "percent_funded": 240.0
-    },
-    {
-      "source_id": "http://www.kicktraq.com/projects/luckyharveywatch/a-classic-vintage-hourly-chime-watch-with-character/",
-      "title": "A Classic Vintage Hourly Chime Watch with Character",
-      "kicktraq_url": "http://www.kicktraq.com/projects/luckyharveywatch/a-classic-vintage-hourly-chime-watch-with-character/",
-      "campaign_category": "Design",
-      "campaign_subcategory": "Product Design",
-      "description_text": "Chimes on the hour\u00c3\u00a3\u00c2\u0080\u00c2\u008139.5mm Case\u00c3\u00a3\u00c2\u0080\u00c2\u0081Mechanical Watch\u00c3\u00a3\u00c2\u0080\u00c2\u0081Automatic movement\u00c3\u00a3\u00c2\u0080\u00c2\u0081Light flows along the dial\u2019s spiral pattern. - [currently HK$286,815 (717%) of HK$40,000 goal]",
-      "percent_funded": 717.0
-    },
-    {
-      "source_id": "http://www.kicktraq.com/projects/4799814/podoo-folding-electric-utility-wagon-with-swappable-battery/",
-      "title": "PODOO: Folding Electric Utility Wagon with Swappable Battery",
-      "kicktraq_url": "http://www.kicktraq.com/projects/4799814/podoo-folding-electric-utility-wagon-with-swappable-battery/",
-      "campaign_category": "Design",
-      "campaign_subcategory": "Product Design",
-      "description_text": "Versatile electric wagon featuring IPX4 battery, auto-brake, 3-sec quick fold & off-road wheels. Haul more, adventure further. - [currently HK$41,396 (1035%) of HK$4,000 goal]",
-      "percent_funded": 1035.0
-    },
-    {
-      "source_id": "http://www.kicktraq.com/projects/237472594/s2-43-the-43-4k-all-in-one-home-entertainment-screen/",
-      "title": "S2-43: Your All-in-One 43\" 4K Smart Touchscreen",
-      "kicktraq_url": "http://www.kicktraq.com/projects/237472594/s2-43-the-43-4k-all-in-one-home-entertainment-screen/",
-      "campaign_category": "Design",
-      "campaign_subcategory": "Product Design",
-      "description_text": "43\" 4K Android 15 Smart Display with Google Play, wireless casting, interactive whiteboard, gaming & a wheeled stand. - [currently $12,472 (249%) of $5,000 goal]",
-      "percent_funded": 249.0
-    },
-    {
-      "source_id": "http://www.kicktraq.com/projects/136574930/starlight-crown-aromatherapy-sleep-mask/",
-      "title": "Starlight Crown Aromatherapy Sleep Mask",
-      "kicktraq_url": "http://www.kicktraq.com/projects/136574930/starlight-crown-aromatherapy-sleep-mask/",
-      "campaign_category": "Design",
-      "campaign_subcategory": "Product Design",
-      "description_text": "Turn your bedtime routine into a quiet starlit retreat with soothing natural fragrance and total light blocking. - [currently HK$0 (0%) of HK$12,000 goal]",
-      "percent_funded": 0.0
-    },
-    {
-      "source_id": "http://www.kicktraq.com/projects/jeffreyhan/ufo-pill-organizer/",
-      "title": "UFO Pill Organizer",
-      "kicktraq_url": "http://www.kicktraq.com/projects/jeffreyhan/ufo-pill-organizer/",
-      "campaign_category": "Design",
-      "campaign_subcategory": "Product Design",
-      "description_text": "Give your daily medication a flying saucer, complete with a rotating dispenser and a cute senior citizen alien. - [currently $70 (1%) of $9,850 goal]",
-      "percent_funded": 1.0
-    },
-    {
-      "source_id": "http://www.kicktraq.com/projects/costinswatches/costins-arcadia-jumping-hour-mechanical-watch/",
-      "title": "COSTINS ARCADIA \u00e2\u0080\u0094 JUMPING-HOUR MECHANICAL WATCH",
-      "kicktraq_url": "http://www.kicktraq.com/projects/costinswatches/costins-arcadia-jumping-hour-mechanical-watch/",
-      "campaign_category": "Design",
-      "campaign_subcategory": "Product Design",
-      "description_text": "A modern jumping-hour watch, powered by Miyota 9015, born from the idea that time is not simply measured, but experienced. - [currently \u00a310,116 (145%) of \u00a37,000 goal]",
-      "percent_funded": 145.0
-    },
-    {
-      "source_id": "http://www.kicktraq.com/projects/pindripp/pindripp-llc/",
-      "title": "PinDripp LLC",
-      "kicktraq_url": "http://www.kicktraq.com/projects/pindripp/pindripp-llc/",
-      "campaign_category": "Design",
-      "campaign_subcategory": "Product Design",
-      "description_text": "From Collectible Pins to a Universe. Help Bring PinDripp to Life. - [currently $0 (0%) of $35,000 goal]",
-      "percent_funded": 0.0
     },
     {
       "source_id": "http://www.kicktraq.com/projects/1591648033/ancient-relics-tarot/",
@@ -737,8 +782,8 @@
       "kicktraq_url": "http://www.kicktraq.com/projects/1591648033/ancient-relics-tarot/",
       "campaign_category": "Design",
       "campaign_subcategory": "Graphic Design",
-      "description_text": "Bringing 78 Ancient Chinese Artifacts to Life Through Original Personified Illustrations and the Timeless Art of Tarot. - [currently HK$33,378 (111%) of HK$30,000 goal]",
-      "percent_funded": 111.0
+      "description_text": "Bringing 78 Ancient Chinese Artifacts to Life Through Original Personified Illustrations and the Timeless Art of Tarot. - [currently HK$38,522 (128%) of HK$30,000 goal]",
+      "percent_funded": 128.0
     },
     {
       "source_id": "http://www.kicktraq.com/projects/koenighibiya/resident-evil-enamel-pins/",
@@ -746,8 +791,8 @@
       "kicktraq_url": "http://www.kicktraq.com/projects/koenighibiya/resident-evil-enamel-pins/",
       "campaign_category": "Design",
       "campaign_subcategory": "Graphic Design",
-      "description_text": "4 Enamel Pin designs - Leon, Ada, Wesker and Jill - [currently \u20ac886 (148%) of \u20ac600 goal]",
-      "percent_funded": 148.0
+      "description_text": "4 Enamel Pin designs - Leon, Ada, Wesker and Jill - [currently \u20ac1,008 (168%) of \u20ac600 goal]",
+      "percent_funded": 168.0
     },
     {
       "source_id": "http://www.kicktraq.com/projects/mikewofsey/pro-graphic-design-tools-to-help-you-work-fast-and-smart/",
@@ -764,8 +809,8 @@
       "kicktraq_url": "http://www.kicktraq.com/projects/superdot-studio/modular-information-design/",
       "campaign_category": "Design",
       "campaign_subcategory": "Graphic Design",
-      "description_text": "Make sense of any data, big or small, without statistics. A system, a clear path and a mindset to turn complexity into understanding. - [currently CHF15,259 (305%) of CHF5,000 goal]",
-      "percent_funded": 305.0
+      "description_text": "Make sense of any data, big or small, without statistics. A system, a clear path and a mindset to turn complexity into understanding. - [currently CHF15,830 (317%) of CHF5,000 goal]",
+      "percent_funded": 317.0
     },
     {
       "source_id": "http://www.kicktraq.com/projects/studioviska/tropical-by-studio-viska-ten-places-ten-organic-tees/",
@@ -782,8 +827,8 @@
       "kicktraq_url": "http://www.kicktraq.com/projects/wollny/polish-publishing-marks-and-logos-19441989/",
       "campaign_category": "Design",
       "campaign_subcategory": "Graphic Design",
-      "description_text": "Compendium of marks, logos of Polish publishing houses and book series, from post-war era to the transformation. - [currently $50,357 (112%) of $45,000 goal]",
-      "percent_funded": 112.0
+      "description_text": "Compendium of marks, logos of Polish publishing houses and book series, from post-war era to the transformation. - [currently $52,020 (116%) of $45,000 goal]",
+      "percent_funded": 116.0
     },
     {
       "source_id": "http://www.kicktraq.com/projects/firiczky/the-minimalists-wall-calendar-visualize-your-2027/",
@@ -791,8 +836,8 @@
       "kicktraq_url": "http://www.kicktraq.com/projects/firiczky/the-minimalists-wall-calendar-visualize-your-2027/",
       "campaign_category": "Design",
       "campaign_subcategory": "Graphic Design",
-      "description_text": "Minimalist, forgiving, and beautiful. A wall calendar designed to make 2027 feel like a breath of fresh air. - [currently $9,696 (646%) of $1,500 goal]",
-      "percent_funded": 646.0
+      "description_text": "Minimalist, forgiving, and beautiful. A wall calendar designed to make 2027 feel like a breath of fresh air. - [currently $9,755 (650%) of $1,500 goal]",
+      "percent_funded": 650.0
     },
     {
       "source_id": "http://www.kicktraq.com/projects/cosmicshards/stargazing-flashcards-105-solar-system-objects-and-events/",
@@ -800,8 +845,8 @@
       "kicktraq_url": "http://www.kicktraq.com/projects/cosmicshards/stargazing-flashcards-105-solar-system-objects-and-events/",
       "campaign_category": "Design",
       "campaign_subcategory": "Graphic Design",
-      "description_text": "Explore the ever-changing day and night sky: planets, comets, eclipses, meteor showers, and much more \u2013 all in one beautiful set. - [currently $23,087 (462%) of $5,000 goal]",
-      "percent_funded": 462.0
+      "description_text": "Explore the ever-changing day and night sky: planets, comets, eclipses, meteor showers, and much more \u2013 all in one beautiful set. - [currently $23,260 (465%) of $5,000 goal]",
+      "percent_funded": 465.0
     }
   ]
 }
