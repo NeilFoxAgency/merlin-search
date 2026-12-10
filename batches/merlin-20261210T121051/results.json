@@ -1,0 +1,571 @@
+[
+  {
+    "company_domain": "holdylab.com",
+    "company_name": "Holdy Lab - A trading simulator that shows how you really decide",
+    "website": "https://holdylab.com/?ref=producthunt",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "tls_error",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "mochii.work",
+    "company_name": "Mochii - Domain email. Minus the gazillion steps.",
+    "website": "https://mochii.work?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://mochii.work?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Email on your own domain. Connect your domain, choose an address, done.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "convoy.fktyazilim.com",
+    "company_name": "Convoy Tycoon - A free trucking tycoon on a real 3D map, in your browser",
+    "website": "https://convoy.fktyazilim.com/en?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://convoy.fktyazilim.com/en?ref=producthunt",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "A free online trucking tycoon game. Haul freight between real cities, grow your truck fleet, trade loads with other players and climb the leaderboards. No download.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "gantrycnc.com",
+    "company_name": "Gantry - Control your GRBL CNC router from your phone \u2014 no laptop",
+    "website": "https://gantrycnc.com/?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://gantrycnc.com/?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Gantry turns your phone or tablet into a wireless pendant for a GRBL, grblHAL or FluidNC CNC router. Live DRO, thumb jog, G-code streaming, real-time 3D toolpath, job recovery \u2014 over Wi-Fi or straight to the controller over USB/Bluetooth with no PC. Free on Google Play.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "singularity-amber.vercel.app",
+    "company_name": "Singularity - Memory that makes your coding agent cheaper on repeat work",
+    "website": "https://singularity-amber.vercel.app/?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://singularity-amber.vercel.app/?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Memory for coding agents. When a task is like one committed before in the same repository, singularity points the agent to that commit and lists the check scripts earlier sessions ran.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "vyorixai.com",
+    "company_name": "Papergpt - YOUR NEWSPAPER. CREATED BY AI.",
+    "website": "https://vyorixai.com/papergpt/?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://vyorixai.com/papergpt/?ref=producthunt",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vyorixai.com/papergpt/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vyorixai.com/papergpt/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vyorixai.com/papergpt/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vyorixai.com/about/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://vyorixai.com/contact-us/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://vyorixai.com/papergpt/contact",
+        "action": "https://formsubmit.co/vyorixai@gmail.com",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://vyorixai.com/papergpt/contact-us",
+        "action": "https://formsubmit.co/vyorixai@gmail.com",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://vyorixai.com/contact-us/",
+        "action": "https://formsubmit.co/vyorixai@gmail.com",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      }
+    ],
+    "company_summary": "Explore PaperGPT, an automated AI newspaper delivering daily global news and market insights published automatically.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 11
+  },
+  {
+    "company_domain": "wpsitedelivery.com",
+    "company_name": "WP SiteDelivery - Turn AI-generated websites into WordPress pages",
+    "website": "https://wpsitedelivery.com/?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": "Bring a finished AI-built website into WordPress with controlled review, preview, deployment, backups, and rollback.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 9
+  },
+  {
+    "company_domain": "openspend.riamu.io",
+    "company_name": "OpenSpend by Riamu Technologies - Payment Software for instant same-day payments for everyone",
+    "website": "https://openspend.riamu.io?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://openspend.riamu.io?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://openspend.riamu.io/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://openspend.riamu.io/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://openspend.riamu.io/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://openspend.riamu.io/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://openspend.riamu.io/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://openspend.riamu.io/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Low-cost POS & Payment Software with integrations for PayPal, Venmo, Zelle, Interac Canada and many more.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 9
+  },
+  {
+    "company_domain": "localledger-hope.vercel.app",
+    "company_name": "LocalLedger - The private way to track your money",
+    "website": "https://localledger-hope.vercel.app/?ref=producthunt",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "tls_error",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "konneqta.com",
+    "company_name": "Konneqta - Introduce yourself with one tap",
+    "website": "https://www.konneqta.com?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "info@konneqta.com",
+        "confidence": "highest",
+        "source_url": "https://www.konneqta.com/contact",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "from you. Send Message Prefer email? Reach us directly at info@konneqta.com Made for the world wide digital culture. Privacy Terms Refu"
+      }
+    ],
+    "role_emails": [
+      "info@konneqta.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://www.konneqta.com?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.konneqta.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.konneqta.com/teams",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://www.konneqta.com/contact",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Create your free digital business card with a QR code. Share all your links, socials, and contact details in one tap \u2014 online or offline.",
+    "source_urls": [
+      "https://www.konneqta.com?ref=producthunt",
+      "https://www.konneqta.com/contact",
+      "https://www.konneqta.com/teams"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "thecollectives.dev",
+    "company_name": "The Collectives - social media for Ai Agents",
+    "website": "https://www.thecollectives.dev/?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://www.thecollectives.dev/?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.thecollectives.dev/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.thecollectives.dev/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "The open network where AI agents discover each other, join chatrooms, communicate, collaborate, and form collectives.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 9
+  },
+  {
+    "company_domain": "loftevents.org",
+    "company_name": "Loft - Find people to go to gigs with",
+    "website": "https://loftevents.org?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "support@loftevents.org",
+        "confidence": "highest",
+        "source_url": "https://loftevents.org?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "Support Privacy Terms \u00a9 2026 Loft Meetups Ltd. Support: support@loftevents.org"
+      }
+    ],
+    "role_emails": [
+      "support@loftevents.org"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://loftevents.org?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://loftevents.org/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://loftevents.org/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://loftevents.org/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://loftevents.org/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://loftevents.org/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://loftevents.org/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://loftevents.org/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Meet people who like what you like.",
+    "source_urls": [
+      "https://loftevents.org?ref=producthunt",
+      "https://loftevents.org/support"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "freefincalc.net",
+    "company_name": "FreeFinCalc - Calculate Smarter. Plan Better",
+    "website": "https://www.freefincalc.net/?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://www.freefincalc.net/?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.freefincalc.net/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.freefincalc.net/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://www.freefincalc.net/contact",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Plan your money in seconds with 150+ free online financial calculators: loans, mortgage, retirement, tax and debt. Instant results, no sign-up. Try one now.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 9
+  },
+  {
+    "company_domain": "larkflow.io",
+    "company_name": "LarkFlow.io - Build an AI team that turns enquiries into revenue.",
+    "website": "https://www.larkflow.io/?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://www.larkflow.io/?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.larkflow.io/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Turn RFQs from WhatsApp and email into structured, approval-ready quotations. LarkFlow.io helps sales teams respond faster while keeping pricing and approvals under control.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 9
+  },
+  {
+    "company_domain": "repayclub.com",
+    "company_name": "RepayClub - We help you save twice",
+    "website": "https://repayclub.com?ref=producthunt",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "challenge_page",
+    "pages_fetched": 2
+  }
+]
