@@ -1,0 +1,1003 @@
+[
+  {
+    "company_domain": "claribot.ai",
+    "company_name": "ClariBot.AI - AI-Powered Website Chatbot for Businesses",
+    "website": "https://claribot.ai/?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://claribot.ai/?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://claribot.ai/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://claribot.ai/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://claribot.ai/contact",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Turn your website into an AI-powered support assistant with Claribot.ai. Build custom chatbots, automate support, engage visitors, and increase conversions.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 9
+  },
+  {
+    "company_domain": "eservers.uk",
+    "company_name": "eServers UK - powering your Digital Backbone",
+    "website": "https://www.eservers.uk/bare-metal-servers/?ref=producthunt",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "challenge_page",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "contomatix.com",
+    "company_name": "Contomatix SEO Proposal Generator - Build a client-ready SEO proposal in minutes, free",
+    "website": "https://contomatix.com/tools/seo-proposal-generator?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "contact@contomatix.com",
+        "confidence": "highest",
+        "source_url": "https://contomatix.com/tools/seo-proposal-generator?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "contact@contomatix.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "a.siddiqui@contomatix.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abdul Wahab Siddiqui",
+        "person_title": "Founder",
+        "source_url": "https://contomatix.com/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "a.wahab@contomatix.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abdul Wahab",
+        "person_title": "Founder",
+        "source_url": "https://contomatix.com/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "abdul.siddiqui@contomatix.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abdul Wahab Siddiqui",
+        "person_title": "Founder",
+        "source_url": "https://contomatix.com/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "abdul.wahab@contomatix.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abdul Wahab",
+        "person_title": "Founder",
+        "source_url": "https://contomatix.com/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "abdul@contomatix.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abdul Wahab Siddiqui",
+        "person_title": "Founder",
+        "source_url": "https://contomatix.com/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "abdul_siddiqui@contomatix.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abdul Wahab Siddiqui",
+        "person_title": "Founder",
+        "source_url": "https://contomatix.com/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "abdul_wahab@contomatix.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abdul Wahab",
+        "person_title": "Founder",
+        "source_url": "https://contomatix.com/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "abduls@contomatix.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abdul Wahab Siddiqui",
+        "person_title": "Founder",
+        "source_url": "https://contomatix.com/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "abdulw@contomatix.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abdul Wahab",
+        "person_title": "Founder",
+        "source_url": "https://contomatix.com/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "h.siddiqui@contomatix.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Hamza Siddiqui",
+        "person_title": null,
+        "source_url": "https://contomatix.com/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "hamza.siddiqui@contomatix.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Hamza Siddiqui",
+        "person_title": null,
+        "source_url": "https://contomatix.com/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "hamza@contomatix.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Hamza Siddiqui",
+        "person_title": null,
+        "source_url": "https://contomatix.com/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "hamza_siddiqui@contomatix.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Hamza Siddiqui",
+        "person_title": null,
+        "source_url": "https://contomatix.com/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "hamzas@contomatix.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Hamza Siddiqui",
+        "person_title": null,
+        "source_url": "https://contomatix.com/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "liaquat@contomatix.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Umaira Liaquat",
+        "person_title": "Co-Founder",
+        "source_url": "https://contomatix.com/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "m.nizami@contomatix.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Muhammad Reyan Nizami",
+        "person_title": null,
+        "source_url": "https://contomatix.com/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "muhammad.nizami@contomatix.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Muhammad Reyan Nizami",
+        "person_title": null,
+        "source_url": "https://contomatix.com/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "muhammad@contomatix.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Muhammad Reyan Nizami",
+        "person_title": null,
+        "source_url": "https://contomatix.com/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "muhammad_nizami@contomatix.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Muhammad Reyan Nizami",
+        "person_title": null,
+        "source_url": "https://contomatix.com/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "muhammadn@contomatix.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Muhammad Reyan Nizami",
+        "person_title": null,
+        "source_url": "https://contomatix.com/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "nizami@contomatix.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Muhammad Reyan Nizami",
+        "person_title": null,
+        "source_url": "https://contomatix.com/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "siddiqui@contomatix.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abdul Wahab Siddiqui",
+        "person_title": "Founder",
+        "source_url": "https://contomatix.com/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "u.liaquat@contomatix.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Umaira Liaquat",
+        "person_title": "Co-Founder",
+        "source_url": "https://contomatix.com/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "umaira.liaquat@contomatix.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Umaira Liaquat",
+        "person_title": "Co-Founder",
+        "source_url": "https://contomatix.com/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "umaira@contomatix.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Umaira Liaquat",
+        "person_title": "Co-Founder",
+        "source_url": "https://contomatix.com/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "umaira_liaquat@contomatix.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Umaira Liaquat",
+        "person_title": "Co-Founder",
+        "source_url": "https://contomatix.com/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "umairal@contomatix.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Umaira Liaquat",
+        "person_title": "Co-Founder",
+        "source_url": "https://contomatix.com/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "wahab@contomatix.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abdul Wahab",
+        "person_title": "Founder",
+        "source_url": "https://contomatix.com/team",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://contomatix.com/tools/seo-proposal-generator?ref=producthunt",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://contomatix.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://contomatix.com/tools/link-building-management-tool",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://contomatix.com/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://contomatix.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://contomatix.com/blog/search-console-impressions-explained",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://contomatix.com/contact",
+        "action": "/contact",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Build a structured SEO proposal with scope, timeline, reporting and terms. Uses only the fee and dates you enter. Copy, download or print. Free.",
+    "source_urls": [
+      "https://contomatix.com/tools/seo-proposal-generator?ref=producthunt",
+      "https://contomatix.com/contact",
+      "https://contomatix.com/tools/link-building-management-tool",
+      "https://contomatix.com/team",
+      "https://contomatix.com/about",
+      "https://contomatix.com/blog/search-console-impressions-explained"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 12
+  },
+  {
+    "company_domain": "openvgal.com",
+    "company_name": "OpenVGal - Opensource 3D galleries with ease",
+    "website": "https://openvgal.com?ref=producthunt",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "challenge_page",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "calenoo.ch",
+    "company_name": "Calenoo - Free Swiss scheduling polls and booking pages, no ads",
+    "website": "https://www.calenoo.ch/fr?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "contact@calenoo.ch",
+        "confidence": "highest",
+        "source_url": "https://www.calenoo.ch/fr/contact",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "il Vous pr\u00e9f\u00e9rez votre messagerie ? \u00c9crivez directement \u00e0 contact@calenoo.ch \u00c9diteur du site \u00c9diteur : Ekylibr SA (Calenoo), Avenue du M"
+      }
+    ],
+    "role_emails": [
+      "contact@calenoo.ch"
+    ],
+    "email_candidates": [
+      {
+        "address": "dusong@calenoo.ch",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Michael Dusong",
+        "person_title": "Founder",
+        "source_url": "https://www.calenoo.ch/fr?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "m.dusong@calenoo.ch",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Michael Dusong",
+        "person_title": "Founder",
+        "source_url": "https://www.calenoo.ch/fr?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "michael.dusong@calenoo.ch",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Michael Dusong",
+        "person_title": "Founder",
+        "source_url": "https://www.calenoo.ch/fr?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "michael@calenoo.ch",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Michael Dusong",
+        "person_title": "Founder",
+        "source_url": "https://www.calenoo.ch/fr?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "michael_dusong@calenoo.ch",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Michael Dusong",
+        "person_title": "Founder",
+        "source_url": "https://www.calenoo.ch/fr?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "michaeld@calenoo.ch",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Michael Dusong",
+        "person_title": "Founder",
+        "source_url": "https://www.calenoo.ch/fr?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://www.calenoo.ch/fr?ref=producthunt",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.calenoo.ch/fr/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.calenoo.ch/fr/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://www.calenoo.ch/fr/contact",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      }
+    ],
+    "company_summary": "Trouvez le meilleur cr\u00e9neau pour votre r\u00e9union : sondage de disponibilit\u00e9 gratuit, calendrier visuel et prise de rendez-vous. Multilingue, con\u00e7u en Suisse.",
+    "source_urls": [
+      "https://www.calenoo.ch/fr/contact"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 9
+  },
+  {
+    "company_domain": "altinodeai.netlify.app",
+    "company_name": "Altinode AI - Connect to Every AI Tool in One Place",
+    "website": "https://altinodeai.netlify.app?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://altinodeai.netlify.app?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://altinodeai.netlify.app/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://altinodeai.netlify.app/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://altinodeai.netlify.app/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://altinodeai.netlify.app/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://altinodeai.netlify.app/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://altinodeai.netlify.app/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://altinodeai.netlify.app/teamily-ai",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Explore 368 verified AI tools across 14 categories on Altinode AI. Updated daily with free, freemium, and paid AI apps, ratings, and alternatives.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 10
+  },
+  {
+    "company_domain": "me.boad.in",
+    "company_name": "Boad Me - Build an AI clone to answer questions for you 24/7.",
+    "website": "https://me.boad.in/?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://me.boad.in/?ref=producthunt",
+        "page_type": "home",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-08"
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Boad Me is your public AI identity at me.boad.in/yourname. Create a digital twin that knows you, speaks for you, and answers questions on your behalf \u2014 24/7.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "temprl.org",
+    "company_name": "Simo - The judgment layer for software that acts",
+    "website": "https://www.temprl.org/?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "hello@temprl.org",
+        "confidence": "highest",
+        "source_url": "https://www.temprl.org/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "ftware that acts. Terms \u00b7 Privacy \u00b7 Cookie settings \u00b7 hello@temprl.org Get started free Published latency. Measured on one request"
+      }
+    ],
+    "role_emails": [
+      "hello@temprl.org"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://www.temprl.org/?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.temprl.org/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.temprl.org/about/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Simo by Temprl Labs reads text, screenshots and video and returns the exact values your software needs: typed, always valid, each with a calibrated check, plus calibrated decisions, in milliseconds.",
+    "source_urls": [
+      "https://www.temprl.org/?ref=producthunt"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "ohmybug.ai",
+    "company_name": "OhMyBug - Catch bugs your AI coding agent missed",
+    "website": "https://ohmybug.ai?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://ohmybug.ai?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "#1 on ReviewBench (review-bench.ai): 6\u00d7 more real bugs than Cursor on ReviewBench. Catch them before merge from $1, $4 for the fast review ($0 if clean). First bug-finding review free.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "lawgichub.com",
+    "company_name": "LawgicHub - Legal AI built for Indian lawyers, not just big firms",
+    "website": "https://lawgichub.com/?ref=producthunt",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "challenge_page",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "da-mo.lovable.app",
+    "company_name": "Broadsheet - im not good with taglines",
+    "website": "https://da-mo.lovable.app?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://da-mo.lovable.app?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Live editorials, short stories, and comics competing for attention in the Broadsheet Catalog.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "metapodcast.ai",
+    "company_name": "Metapodcast - Your AI podcast companion. Discover, ask, listen.",
+    "website": "https://metapodcast.ai?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://metapodcast.ai?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://metapodcast.ai/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "A free podcast app for iOS and Android. Listen to full episodes or concise briefs, search what was actually said, ask a question and get an answer that points back to the moment \u2014 plus takeaways and alerts for the topics you follow. Search also works on the web.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 9
+  },
+  {
+    "company_domain": "stackcutify.vercel.app",
+    "company_name": "Stackcutify - Stop paying for AI tools you forgot 100% local.",
+    "website": "https://stackcutify.vercel.app/?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://stackcutify.vercel.app/?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://stackcutify.vercel.app/book-demo?session=Support%20session",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://stackcutify.vercel.app/book-demo?session=Support%20session",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      }
+    ],
+    "company_summary": "Find subscriptions worth reviewing, understand annual software costs, and keep upcoming renewals visible. Start with a free 12-entry browser calculator; no bank connection required.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 9
+  },
+  {
+    "company_domain": "hourglass.remotely.life",
+    "company_name": "Hourglass | Find a Time That Works - The Simple Way to Schedule Meeting Across Timezones",
+    "website": "https://hourglass.remotely.life?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://hourglass.remotely.life?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Share your availability, see it overlap with everyone else's, and find a meeting time in seconds. No account required.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "skuclear.co",
+    "company_name": "SKU Clear - Multi-channel margin & retail compliance engine for CPG.",
+    "website": "https://www.skuclear.co?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [
+      {
+        "address": "a.janssen@skuclear.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Aunesty Janssen",
+        "person_title": "Founder",
+        "source_url": "https://www.skuclear.co/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "aunesty.janssen@skuclear.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Aunesty Janssen",
+        "person_title": "Founder",
+        "source_url": "https://www.skuclear.co/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "aunesty@skuclear.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Aunesty Janssen",
+        "person_title": "Founder",
+        "source_url": "https://www.skuclear.co/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "aunesty_janssen@skuclear.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Aunesty Janssen",
+        "person_title": "Founder",
+        "source_url": "https://www.skuclear.co/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "aunestyj@skuclear.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Aunesty Janssen",
+        "person_title": "Founder",
+        "source_url": "https://www.skuclear.co/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "janssen@skuclear.co",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Aunesty Janssen",
+        "person_title": "Founder",
+        "source_url": "https://www.skuclear.co/about",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://www.skuclear.co?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.skuclear.co/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.skuclear.co/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.skuclear.co/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.skuclear.co/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://www.skuclear.co/contact",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://www.skuclear.co/contact-us",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Prepare your CPG products for RangeMe, Faire, distributors, and buyer requests. Import data, fix gaps, download reviewed packages, and compare buyer offers.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 9
+  }
+]
