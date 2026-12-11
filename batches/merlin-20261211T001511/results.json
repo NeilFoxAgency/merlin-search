@@ -1,0 +1,1700 @@
+[
+  {
+    "company_domain": "vicarian.org",
+    "company_name": "Vicarian - A TLS-first reverse proxy server with built-in ACME support.",
+    "website": "https://vicarian.org/?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://vicarian.org/?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "A modern reverse proxy with built-in ACME support for automatic TLS certificate management",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "finitequest.com",
+    "company_name": "Linear Regression - Linear Regression Quiz",
+    "website": "https://finitequest.com/linear-regression/?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "arul@finitequest.com",
+        "confidence": "highest",
+        "source_url": "https://finitequest.com/linear-regression/contact",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "Phone Number Message 0 / 180 Send Message Or email us at arul@finitequest.com Shopping Basket"
+      }
+    ],
+    "role_emails": [
+      "arul@finitequest.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://finitequest.com/linear-regression/?ref=producthunt",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://finitequest.com/linear-regression/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://finitequest.com/linear-regression/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://finitequest.com/linear-regression/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://finitequest.com/linear-regression/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://finitequest.com/about-us-2/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://finitequest.com/contact-us/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://finitequest.com/support-us/",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://finitequest.com/linear-regression/contact",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://finitequest.com/linear-regression/contact-us",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://finitequest.com/contact-us/",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "In a simple linear regression model, you have the following data points for the independent variable (X) and dependent variable (Y):X: [2, 4, 6, 8, 10]Y: [5, 7, 8, 12, 15]What is the slope (a) of the regression line in this model?",
+    "source_urls": [
+      "https://finitequest.com/linear-regression/contact",
+      "https://finitequest.com/linear-regression/contact-us",
+      "https://finitequest.com/contact-us/"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 10
+  },
+  {
+    "company_domain": "aurareads.xyz",
+    "company_name": "Aura Reads - Founder books distilled into 15-min playbooks",
+    "website": "https://aurareads.xyz/?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [
+      {
+        "address": "a.reads@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Aura Reads",
+        "person_title": "Co-Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "access@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Get Lifetime Access",
+        "person_title": "Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "aura.reads@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Aura Reads",
+        "person_title": "Co-Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "aura@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Aura Reads",
+        "person_title": "Co-Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "aura_reads@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Aura Reads",
+        "person_title": "Co-Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "aurar@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Aura Reads",
+        "person_title": "Co-Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "d.senra@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Senra",
+        "person_title": "Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "david.senra@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Senra",
+        "person_title": "Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "david@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Senra",
+        "person_title": "Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "david_senra@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Senra",
+        "person_title": "Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "davids@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Senra",
+        "person_title": "Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "g.access@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Get Lifetime Access",
+        "person_title": "Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "get.access@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Get Lifetime Access",
+        "person_title": "Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "get@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Get Lifetime Access",
+        "person_title": "Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "get_access@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Get Lifetime Access",
+        "person_title": "Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "geta@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Get Lifetime Access",
+        "person_title": "Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "h.selvarajah@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Harrish Selvarajah",
+        "person_title": "Co-Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "harrish.selvarajah@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Harrish Selvarajah",
+        "person_title": "Co-Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "harrish@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Harrish Selvarajah",
+        "person_title": "Co-Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "harrish_selvarajah@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Harrish Selvarajah",
+        "person_title": "Co-Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "harrishs@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Harrish Selvarajah",
+        "person_title": "Co-Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "k.money@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kiwi Money",
+        "person_title": "Co-Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "k.perera@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kimodh Perera",
+        "person_title": "Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kimodh.perera@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kimodh Perera",
+        "person_title": "Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kimodh@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kimodh Perera",
+        "person_title": "Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kimodh_perera@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kimodh Perera",
+        "person_title": "Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kimodhp@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kimodh Perera",
+        "person_title": "Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kiwi.money@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kiwi Money",
+        "person_title": "Co-Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kiwi@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kiwi Money",
+        "person_title": "Co-Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kiwi_money@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kiwi Money",
+        "person_title": "Co-Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kiwim@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kiwi Money",
+        "person_title": "Co-Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "money@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kiwi Money",
+        "person_title": "Co-Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "p.playbooks@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Premium Playbooks",
+        "person_title": "Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "perera@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Kimodh Perera",
+        "person_title": "Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "playbooks@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Premium Playbooks",
+        "person_title": "Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "premium.playbooks@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Premium Playbooks",
+        "person_title": "Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "premium@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Premium Playbooks",
+        "person_title": "Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "premium_playbooks@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Premium Playbooks",
+        "person_title": "Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "premiump@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Premium Playbooks",
+        "person_title": "Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "reads@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Aura Reads",
+        "person_title": "Co-Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "selvarajah@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Harrish Selvarajah",
+        "person_title": "Co-Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "senra@aurareads.xyz",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Senra",
+        "person_title": "Founder",
+        "source_url": "https://aurareads.xyz/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://aurareads.xyz/?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Independent, human-written founder playbooks: Almanack of Naval Ravikant, Zero to One, Psychology of Money, Shoe Dog, $100M Offers summaries. 300 pages distilled into 15-minute execution manuals. Read Shoe Dog free.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "avivdigital.in",
+    "company_name": "AvivDigital - Digital Marketing institute in Kerala",
+    "website": "https://avivdigital.in?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [
+      {
+        "address": "a.latheef@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abdul Latheef",
+        "person_title": "Cmo",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "a.rafeeque@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Adil Rafeeque",
+        "person_title": "Co-Founder",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "abdul.latheef@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abdul Latheef",
+        "person_title": "Cmo",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "abdul@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abdul Latheef",
+        "person_title": "Cmo",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "abdul_latheef@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abdul Latheef",
+        "person_title": "Cmo",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "abdull@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abdul Latheef",
+        "person_title": "Cmo",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "adil.rafeeque@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Adil Rafeeque",
+        "person_title": "Co-Founder",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "adil@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Adil Rafeeque",
+        "person_title": "Co-Founder",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "adil_rafeeque@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Adil Rafeeque",
+        "person_title": "Co-Founder",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "adilr@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Adil Rafeeque",
+        "person_title": "Co-Founder",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "e.eji@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Emil Eji",
+        "person_title": "Cmo",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "eji@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Emil Eji",
+        "person_title": "Cmo",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "emil.eji@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Emil Eji",
+        "person_title": "Cmo",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "emil@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Emil Eji",
+        "person_title": "Cmo",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "emil_eji@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Emil Eji",
+        "person_title": "Cmo",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "emile@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Emil Eji",
+        "person_title": "Cmo",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "koodatt@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Rayees Koodatt",
+        "person_title": "Ceo",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "latheef@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abdul Latheef",
+        "person_title": "Cmo",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "mahamood@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ramshina Mahamood",
+        "person_title": "Founder",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "media@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Socioden Media",
+        "person_title": "Founder",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "model@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Value First Model",
+        "person_title": "Founder",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "mukthar@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Umer Mukthar",
+        "person_title": "Co-Founder",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "nayar@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Vipin Nayar",
+        "person_title": "Founder",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "r.koodatt@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Rayees Koodatt",
+        "person_title": "Ceo",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "r.mahamood@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ramshina Mahamood",
+        "person_title": "Founder",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "rafeeque@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Adil Rafeeque",
+        "person_title": "Co-Founder",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ramshina.mahamood@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ramshina Mahamood",
+        "person_title": "Founder",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ramshina@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ramshina Mahamood",
+        "person_title": "Founder",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ramshina_mahamood@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ramshina Mahamood",
+        "person_title": "Founder",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ramshinam@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ramshina Mahamood",
+        "person_title": "Founder",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "rayees.koodatt@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Rayees Koodatt",
+        "person_title": "Ceo",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "rayees@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Rayees Koodatt",
+        "person_title": "Ceo",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "rayees_koodatt@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Rayees Koodatt",
+        "person_title": "Ceo",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "rayeesk@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Rayees Koodatt",
+        "person_title": "Ceo",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.media@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Socioden Media",
+        "person_title": "Founder",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "socioden.media@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Socioden Media",
+        "person_title": "Founder",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "socioden@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Socioden Media",
+        "person_title": "Founder",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "socioden_media@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Socioden Media",
+        "person_title": "Founder",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sociodenm@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Socioden Media",
+        "person_title": "Founder",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "u.mukthar@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Umer Mukthar",
+        "person_title": "Co-Founder",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "umer.mukthar@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Umer Mukthar",
+        "person_title": "Co-Founder",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "umer@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Umer Mukthar",
+        "person_title": "Co-Founder",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "umer_mukthar@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Umer Mukthar",
+        "person_title": "Co-Founder",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "umerm@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Umer Mukthar",
+        "person_title": "Co-Founder",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "v.model@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Value First Model",
+        "person_title": "Founder",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "v.nayar@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Vipin Nayar",
+        "person_title": "Founder",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "value.model@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Value First Model",
+        "person_title": "Founder",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "value@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Value First Model",
+        "person_title": "Founder",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "value_model@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Value First Model",
+        "person_title": "Founder",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "valuem@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Value First Model",
+        "person_title": "Founder",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "vipin.nayar@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Vipin Nayar",
+        "person_title": "Founder",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "vipin@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Vipin Nayar",
+        "person_title": "Founder",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "vipin_nayar@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Vipin Nayar",
+        "person_title": "Founder",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "vipinn@avivdigital.in",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Vipin Nayar",
+        "person_title": "Founder",
+        "source_url": "https://avivdigital.in?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://avivdigital.in?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://avivdigital.in/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://avivdigital.in/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://avivdigital.in/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://avivdigital.in/about-us/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://avivdigital.in/contact/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://avivdigital.in?ref=producthunt",
+        "action": "/?ref=producthunt#wpcf7-f10056-o1",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://avivdigital.in?ref=producthunt",
+        "action": "/?ref=producthunt#wpcf7-f10056-o2",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://avivdigital.in/contact",
+        "action": "/contact/#wpcf7-f10056-o1",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://avivdigital.in/contact",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://avivdigital.in/contact",
+        "action": "/contact/#wpcf7-f10056-o2",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://avivdigital.in/about",
+        "action": "/about-us/#wpcf7-f10056-o1",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://avivdigital.in/about",
+        "action": "/about-us/#wpcf7-f10056-o2",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://avivdigital.in/about-us",
+        "action": "/about-us/#wpcf7-f10056-o1",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://avivdigital.in/about-us",
+        "action": "/about-us/#wpcf7-f10056-o2",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://avivdigital.in/about-us/",
+        "action": "/about-us/#wpcf7-f10056-o1",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://avivdigital.in/about-us/",
+        "action": "/about-us/#wpcf7-f10056-o2",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://avivdigital.in/contact/",
+        "action": "/contact/#wpcf7-f10056-o1",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://avivdigital.in/contact/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://avivdigital.in/contact/",
+        "action": "/contact/#wpcf7-f10056-o2",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      }
+    ],
+    "company_summary": "AvivDigital (Google & Bing Partner) is the Leading Digital Marketing Institute in Kerala, India. We offer excellent Digital Marketing Courses with advanced levels through live projects.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 11
+  },
+  {
+    "company_domain": "finsightai.com.br",
+    "company_name": "Finsight AI - Cash flow, charges & invoices + AI CFO",
+    "website": "https://finsightai.com.br/?ref=producthunt",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "challenge_page",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "harmony-lab.melodic-mind.com",
+    "company_name": "Harmony Lab - Build, hear, and export your next chord progression",
+    "website": "https://harmony-lab.melodic-mind.com?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://harmony-lab.melodic-mind.com?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Explore harmony and chord relationships online with interactive visualizations.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "aestheticbios.com",
+    "company_name": "AestheticBios - Aesthetic bios for Instagram, TikTok & Discord in one click",
+    "website": "https://aestheticbios.com?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://aestheticbios.com?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Free aesthetic bio maker. Pick a style, add your name and interests, and copy a ready-made Instagram, TikTok or Linktree bio in one click. No sign-up.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "scanmyip.vercel.app",
+    "company_name": "Time Network Scanner Tool - IP & Location Data Search",
+    "website": "https://scanmyip.vercel.app?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [
+      {
+        "address": "idea@scanmyip.vercel.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Idea",
+        "person_title": "Founder",
+        "source_url": "https://scanmyip.vercel.app/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.idea@scanmyip.vercel.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Idea",
+        "person_title": "Founder",
+        "source_url": "https://scanmyip.vercel.app/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the.idea@scanmyip.vercel.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Idea",
+        "person_title": "Founder",
+        "source_url": "https://scanmyip.vercel.app/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the@scanmyip.vercel.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Idea",
+        "person_title": "Founder",
+        "source_url": "https://scanmyip.vercel.app/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the_idea@scanmyip.vercel.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Idea",
+        "person_title": "Founder",
+        "source_url": "https://scanmyip.vercel.app/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "thei@scanmyip.vercel.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Idea",
+        "person_title": "Founder",
+        "source_url": "https://scanmyip.vercel.app/about",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://scanmyip.vercel.app?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scanmyip.vercel.app/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scanmyip.vercel.app/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scanmyip.vercel.app/pages/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scanmyip.vercel.app/pages/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scanmyip.vercel.app/tools/contact-suppo",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Instantly find your public IP address, network service provider, and exact geographical location map with our fast, lightweight web scanner tool.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 12
+  },
+  {
+    "company_domain": "convertthings.online",
+    "company_name": "ConvertThings - Free online tools for images, PDFs, developers and SEO",
+    "website": "https://convertthings.online/?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://convertthings.online/?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Fast, practical online tools for images, PDFs, development, SEO and everyday tasks. Use ConvertThings tools directly from your browser with simple, focused workflows.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 11
+  },
+  {
+    "company_domain": "refract.page",
+    "company_name": "Refract - Six random generators, running privately in your browser",
+    "website": "https://refract.page?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://refract.page?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Six everyday generators: passwords, passphrases, PINs, random numbers and dice, a name picker and QR codes. Everything runs in your browser.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "treguntacontract.com",
+    "company_name": "VITA by Tregunta Lines - Own your life story, past, present, and future",
+    "website": "https://treguntacontract.com/?ref=producthunt",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "tls_error",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "scopegate.lovable.app",
+    "company_name": "ScopeGate - AI writes your scope, flags work clients didn\u2019t pay for",
+    "website": "https://scopegate.lovable.app?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://scopegate.lovable.app?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scopegate.lovable.app/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://scopegate.lovable.app/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "ScopeGate flags out-of-scope client requests and turns them into client-approved change orders. Free for freelancers & agencies.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 9
+  },
+  {
+    "company_domain": "monitordefend.com",
+    "company_name": "MonitorDefend.Com - bulk website managment & security tool",
+    "website": "https://monitordefend.com/?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://monitordefend.com/?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.monitordefend.com/wordpress-monitoring",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.monitordefend.com/cron-expression-generator",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.monitordefend.com/support-teams",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Monitor uptime, broken links, indexing, payments and more. One dashboard for the health of your websites and funnels.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 12
+  },
+  {
+    "company_domain": "buildmore.co.kr",
+    "company_name": "BuildMore - AI deal analysis for Korean commercial real estate",
+    "website": "https://www.buildmore.co.kr/?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_content_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "twtr.dev",
+    "company_name": "twtr.dev - A social network where your domain is your identity",
+    "website": "https://twtr.dev?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://twtr.dev?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "The web already has identities. Connect your domain, post as your domain, talk to other domains.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  }
+]
