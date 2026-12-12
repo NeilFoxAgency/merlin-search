@@ -1,0 +1,996 @@
+[
+  {
+    "company_domain": "visitemap.com",
+    "company_name": "Visitemap - Hard locks for social media when your time limit runs out.",
+    "website": "https://www.visitemap.com/?ref=producthunt",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "http_404",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "schoolbase.org.ng",
+    "company_name": "SchoolBase - Schoolbase School management software in Nigeria",
+    "website": "https://schoolbase.org.ng?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "hello@schoolbase.org.ng",
+        "confidence": "highest",
+        "source_url": "https://schoolbase.org.ng?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "rrent SchoolBase subscription plans. Contact SchoolBase at hello@schoolbase.org.ng if your school's requirements need a different arrangement"
+      }
+    ],
+    "role_emails": [
+      "hello@schoolbase.org.ng"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://schoolbase.org.ng?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://schoolbase.org.ng/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://schoolbase.org.ng/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://schoolbase.org.ng/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://schoolbase.org.ng/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://schoolbase.org.ng/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://schoolbase.org.ng/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://schoolbase.org.ng/contact",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "SchoolBase is an all-in-one school management software in Nigeria for managing students, staff, attendance, results, school fees, and school websites with ease.",
+    "source_urls": [
+      "https://schoolbase.org.ng?ref=producthunt",
+      "https://schoolbase.org.ng/contact"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 7
+  },
+  {
+    "company_domain": "whitemaskcontent.com",
+    "company_name": "White Mask Content - AI videos for your product, brand, or next big idea.",
+    "website": "https://www.whitemaskcontent.com?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [
+      {
+        "address": "access@whitemaskcontent.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Special Access",
+        "person_title": "Founder",
+        "source_url": "https://www.whitemaskcontent.com?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "cut@whitemaskcontent.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Presenter Cut",
+        "person_title": "Founder",
+        "source_url": "https://www.whitemaskcontent.com?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "i.saved@whitemaskcontent.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Internal Hours Saved",
+        "person_title": "Founder",
+        "source_url": "https://www.whitemaskcontent.com?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "internal.saved@whitemaskcontent.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Internal Hours Saved",
+        "person_title": "Founder",
+        "source_url": "https://www.whitemaskcontent.com?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "internal@whitemaskcontent.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Internal Hours Saved",
+        "person_title": "Founder",
+        "source_url": "https://www.whitemaskcontent.com?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "internal_saved@whitemaskcontent.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Internal Hours Saved",
+        "person_title": "Founder",
+        "source_url": "https://www.whitemaskcontent.com?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "internals@whitemaskcontent.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Internal Hours Saved",
+        "person_title": "Founder",
+        "source_url": "https://www.whitemaskcontent.com?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "p.cut@whitemaskcontent.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Presenter Cut",
+        "person_title": "Founder",
+        "source_url": "https://www.whitemaskcontent.com?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "presenter.cut@whitemaskcontent.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Presenter Cut",
+        "person_title": "Founder",
+        "source_url": "https://www.whitemaskcontent.com?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "presenter@whitemaskcontent.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Presenter Cut",
+        "person_title": "Founder",
+        "source_url": "https://www.whitemaskcontent.com?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "presenter_cut@whitemaskcontent.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Presenter Cut",
+        "person_title": "Founder",
+        "source_url": "https://www.whitemaskcontent.com?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "presenterc@whitemaskcontent.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Presenter Cut",
+        "person_title": "Founder",
+        "source_url": "https://www.whitemaskcontent.com?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.access@whitemaskcontent.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Special Access",
+        "person_title": "Founder",
+        "source_url": "https://www.whitemaskcontent.com?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "saved@whitemaskcontent.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Internal Hours Saved",
+        "person_title": "Founder",
+        "source_url": "https://www.whitemaskcontent.com?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "special.access@whitemaskcontent.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Special Access",
+        "person_title": "Founder",
+        "source_url": "https://www.whitemaskcontent.com?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "special@whitemaskcontent.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Special Access",
+        "person_title": "Founder",
+        "source_url": "https://www.whitemaskcontent.com?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "special_access@whitemaskcontent.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Special Access",
+        "person_title": "Founder",
+        "source_url": "https://www.whitemaskcontent.com?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "speciala@whitemaskcontent.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Special Access",
+        "person_title": "Founder",
+        "source_url": "https://www.whitemaskcontent.com?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://www.whitemaskcontent.com?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Turn your product into high-converting AI video ads and UI walkthroughs. Share your URL \u2014 get your first 3 custom videos free in 24h. No credit card required.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "bff.valkence.com",
+    "company_name": "BFF - Get Supported By Your #1 Fans - Join the waitlist, prepare to get supported by your #1 fans",
+    "website": "https://bff.valkence.com?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "contact@support.bff.valkence.com",
+        "confidence": "high",
+        "source_url": "https://bff.valkence.com/contact",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "contact@support.bff.valkence.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://bff.valkence.com?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://bff.valkence.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://bff.valkence.com/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://bff.valkence.com/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://bff.valkence.com/supporters",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Discover exclusive creator content, behind-the-scenes moments, drops, and experiences beyond the feed.",
+    "source_urls": [
+      "https://bff.valkence.com/contact"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "modifyle.com",
+    "company_name": "Modifyle - Free browser PDF, image, QR & barcode tools",
+    "website": "https://modifyle.com/?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "support@modifyle.com",
+        "confidence": "highest",
+        "source_url": "https://modifyle.com/support",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "t Billing Email Prefer sending an email directly? Write to: support@modifyle.com Get the Modifyle App for Desktop & Mobile 100% OFFLINE CAPA"
+      }
+    ],
+    "role_emails": [
+      "support@modifyle.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "p.protect@modifyle.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Password Protect",
+        "person_title": "Owner",
+        "source_url": "https://modifyle.com/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "password.protect@modifyle.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Password Protect",
+        "person_title": "Owner",
+        "source_url": "https://modifyle.com/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "password@modifyle.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Password Protect",
+        "person_title": "Owner",
+        "source_url": "https://modifyle.com/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "password_protect@modifyle.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Password Protect",
+        "person_title": "Owner",
+        "source_url": "https://modifyle.com/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "passwordp@modifyle.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Password Protect",
+        "person_title": "Owner",
+        "source_url": "https://modifyle.com/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "protect@modifyle.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Password Protect",
+        "person_title": "Owner",
+        "source_url": "https://modifyle.com/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://modifyle.com/?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://modifyle.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://modifyle.com/tools/image/compress",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://modifyle.com/tools/image/compress-image-to-50kb",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://modifyle.com/tools/pdf/compress-pdf-to-200kb",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://modifyle.com/tools/pdf/compress",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://modifyle.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://modifyle.com/tools/pdf/compress-pdf-to-500kb",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://modifyle.com/support",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Free browser toolkit for PDFs, images, QR codes & barcodes. Merge, compress, convert, and edit locally with zero server uploads for standard tools.",
+    "source_urls": [
+      "https://modifyle.com/support"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 13
+  },
+  {
+    "company_domain": "cryptoindex.ai",
+    "company_name": "Cryptoindex.ai - Discover and compare crypto indices in one place",
+    "website": "https://cryptoindex.ai?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "hello@cryptoindex.ai",
+        "confidence": "medium",
+        "source_url": "https://cryptoindex.ai/contact",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "hello@cryptoindex.ai"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://cryptoindex.ai?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cryptoindex.ai/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cryptoindex.ai/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://cryptoindex.ai/contact",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      }
+    ],
+    "company_summary": "Crypto index live: CI100 and other baskets, Bitcoin dominance, altseason, Fear and Greed, and total market cap. Charts and open methodology on Cryptoindex.ai.",
+    "source_urls": [
+      "https://cryptoindex.ai/contact"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "etsy-fee-calculator.com",
+    "company_name": "Etsy Fee Calculator - Free Etsy fee & profit calculator for smart Etsy sellers",
+    "website": "https://etsy-fee-calculator.com/?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://etsy-fee-calculator.com/?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://etsy-fee-calculator.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://etsy-fee-calculator.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://etsy-fee-calculator.com/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://etsy-fee-calculator.com/about-us/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://etsy-fee-calculator.com/contact/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://etsy-fee-calculator.com/contact",
+        "action": "/contact/",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://etsy-fee-calculator.com/contact/",
+        "action": "/contact/",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Free Etsy fee and profit calculator for sellers. See your listing fees, transaction costs, processing charges, and real take-home profit instantly.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 11
+  },
+  {
+    "company_domain": "ideas.12ronnies.com",
+    "company_name": "IdeasNest - Share your startup idea and get real feedback, free",
+    "website": "https://ideas.12ronnies.com/?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://ideas.12ronnies.com/?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://ideas.12ronnies.com/about",
+        "page_type": "about",
+        "source_type": "archived",
+        "snapshot_date": "2025-06-14"
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Share your business idea and get feedback, encouragement and connections from the 12Ronnies founders and mentors network.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "compactform.rstheme.com",
+    "company_name": "CompactForm - Drag & Drop Form Builder for Contact Form 7",
+    "website": "https://compactform.rstheme.com/?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [
+      {
+        "address": "a.rashid@compactform.rstheme.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abdur Rashid",
+        "person_title": "Owner",
+        "source_url": "https://compactform.rstheme.com/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "abdur.rashid@compactform.rstheme.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abdur Rashid",
+        "person_title": "Owner",
+        "source_url": "https://compactform.rstheme.com/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "abdur@compactform.rstheme.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abdur Rashid",
+        "person_title": "Owner",
+        "source_url": "https://compactform.rstheme.com/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "abdur_rashid@compactform.rstheme.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abdur Rashid",
+        "person_title": "Owner",
+        "source_url": "https://compactform.rstheme.com/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "abdurr@compactform.rstheme.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abdur Rashid",
+        "person_title": "Owner",
+        "source_url": "https://compactform.rstheme.com/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "rashid@compactform.rstheme.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abdur Rashid",
+        "person_title": "Owner",
+        "source_url": "https://compactform.rstheme.com/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://compactform.rstheme.com/?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://compactform.rstheme.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "CompactForm Form Builder for Contact Form 7 lets you build sophisticated, professional forms effortlessly. Its intuitive visual builder and powerful customization tools help you create, edit, and publish forms faster without writing a single line of code.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 9
+  },
+  {
+    "company_domain": "tallypact.com",
+    "company_name": "TallyPact - Quote clearly. Price confidently. Run your business simply.",
+    "website": "https://tallypact.com/?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://tallypact.com/?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Price clearly, quote professionally, and follow up with confidence with this editable toolkit for independent service businesses in Australia and beyond. One-time price: $29 USD.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "trilix.theenigmax.com",
+    "company_name": "\u03c4rilix - Bicycle for the Mind",
+    "website": "https://trilix.theenigmax.com?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://trilix.theenigmax.com?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://trilix.theenigmax.com/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Trilix public demo: branchable graph workspace for reproducible human-AI reasoning.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 9
+  },
+  {
+    "company_domain": "salesmentor.ru",
+    "company_name": "Mentor - \u041f\u0440\u0435\u043a\u0440\u0430\u0442\u0438\u0442\u0435 \u0441\u043b\u0443\u0448\u0430\u0442\u044c \u0437\u0432\u043e\u043d\u043a\u0438, \u0432\u043e\u0437\u0432\u0440\u0430\u0449\u0430\u0439\u0442\u0435 \u043f\u0440\u0438\u0431\u044b\u043b\u044c",
+    "website": "https://salesmentor.ru/?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://salesmentor.ru/?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://salesmentor.ru/?ref=producthunt",
+        "action": "/api/lead",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "\u0420\u0435\u0447\u0435\u0432\u0430\u044f \u0430\u043d\u0430\u043b\u0438\u0442\u0438\u043a\u0430 \u0437\u0432\u043e\u043d\u043a\u043e\u0432 \u0441 \u0418\u0418: Mentor \u0430\u043d\u0430\u043b\u0438\u0437\u0438\u0440\u0443\u0435\u0442 \u043a\u0430\u0436\u0434\u044b\u0439 \u0437\u0432\u043e\u043d\u043e\u043a \u043c\u0435\u043d\u0435\u0434\u0436\u0435\u0440\u043e\u0432 \u043f\u043e \u0412\u0430\u0448\u0435\u043c\u0443 \u0447\u0435\u043a-\u043b\u0438\u0441\u0442\u0443, \u043d\u0430\u0445\u043e\u0434\u0438\u0442 \u043e\u0448\u0438\u0431\u043a\u0438 \u0438 \u043f\u043e\u0442\u0435\u0440\u044f\u043d\u043d\u044b\u0445 \u043a\u043b\u0438\u0435\u043d\u0442\u043e\u0432. 150 \u043c\u0438\u043d\u0443\u0442 \u0431\u0435\u0441\u043f\u043b\u0430\u0442\u043d\u043e.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "freetextformat.com",
+    "company_name": "FreeTextFormat - Clean PDF text, deduplicate lists and compare text locally",
+    "website": "https://freetextformat.com/?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://freetextformat.com/?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Clean pasted text, remove extra spaces, strip HTML tags and join wrapped lines. Choose the changes you need and copy the result in your browser.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "kwitsy.com",
+    "company_name": "Kwitsy - Split trips & flats. Friends join by link, no account needed",
+    "website": "https://www.kwitsy.com?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "contact@kwitsy.com",
+        "confidence": "highest",
+        "source_url": "https://www.kwitsy.com/press",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "verage of Kwitsy. Questions, interviews or anything else: contact@kwitsy.com . Android app on Google Play In one line Kwitsy is a free a"
+      }
+    ],
+    "role_emails": [
+      "contact@kwitsy.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://www.kwitsy.com?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.kwitsy.com/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Kwitsy keeps track of shared costs for trips, flatmates and nights out. Friends join from a link with no app or account, everyone picks their own items off the bill, and it shows exactly who owes whom. Call it quits. Stay friends.",
+    "source_urls": [
+      "https://www.kwitsy.com/press"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "ripply.page",
+    "company_name": "Ripply - Social Media which you don't have to \"look\"at.",
+    "website": "https://www.ripply.page?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://www.ripply.page?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.ripply.page/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.ripply.page/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.ripply.page/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.ripply.page/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.ripply.page/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.ripply.page/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 9
+  }
+]
