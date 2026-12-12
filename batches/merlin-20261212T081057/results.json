@@ -1,0 +1,510 @@
+[
+  {
+    "company_domain": "aivolut.com",
+    "company_name": "Flow by Aivolut - Turn your WordPress blog into an automated growth engine",
+    "website": "https://aivolut.com/flow?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://aivolut.com/flow?ref=producthunt",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://aivolut.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://aivolut.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://aivolut.com/contact",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Flow plans, writes, and publishes SEO-optimized WordPress posts automatically. Keep your blog active without manual content ops.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 9
+  },
+  {
+    "company_domain": "pdfmetadata.tools",
+    "company_name": "PDF Metadata Tools - Inspect, clean and manage your PDF files online",
+    "website": "https://pdfmetadata.tools/?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "soporte@pdfmetadata.tools",
+        "confidence": "high",
+        "source_url": "https://pdfmetadata.tools/?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "soporte@pdfmetadata.tools"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://pdfmetadata.tools/?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pdfmetadata.tools/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pdfmetadata.tools/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pdfmetadata.tools/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pdfmetadata.tools/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pdfmetadata.tools/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pdfmetadata.tools/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pdfmetadata.tools/contacto",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://pdfmetadata.tools/contacto",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Consulta los metadatos de tus archivos PDF, organ\u00edzalos, elimina p\u00e1ginas o reduce su tama\u00f1o antes de compartirlos. Procesamiento r\u00e1pido, seguro y 100% privado desde tu navegador.",
+    "source_urls": [
+      "https://pdfmetadata.tools/?ref=producthunt",
+      "https://pdfmetadata.tools/contact",
+      "https://pdfmetadata.tools/contact-us",
+      "https://pdfmetadata.tools/contactus",
+      "https://pdfmetadata.tools/about",
+      "https://pdfmetadata.tools/about-us",
+      "https://pdfmetadata.tools/team",
+      "https://pdfmetadata.tools/contacto"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "cntc.app",
+    "company_name": "CNTC - Shared contact lists that stay in sync",
+    "website": "https://cntc.app?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://cntc.app?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://cntc.app/help/share-contact-list-iphone",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Share contact lists on iPhone and iPad with CNTC. Invite family or teammates to view or edit, and keep shared details in sync through iCloud.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 10
+  },
+  {
+    "company_domain": "liburu.site",
+    "company_name": "Liburu - A private reading library for iPhone, iPad, and Mac",
+    "website": "https://liburu.site?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "hola@liburu.site",
+        "confidence": "medium",
+        "source_url": "https://liburu.site?ref=producthunt",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "hola@liburu.site"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://liburu.site?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Liburu turns your bookshelf into a living library. Scan a book by its barcode, track your reading, save quotes with the emotion you felt, and follow other readers. Private by design.",
+    "source_urls": [
+      "https://liburu.site?ref=producthunt"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 7
+  },
+  {
+    "company_domain": "moaliofficial.com",
+    "company_name": "MOALI Jobs - Find UN, NGO, humanitarian and development jobs",
+    "website": "https://moaliofficial.com/jobs/?ref=producthunt",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "challenge_page",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "yuvyn.com",
+    "company_name": "YUVYN - Free English BaZi calculator with optional AI readings",
+    "website": "https://yuvyn.com/?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://yuvyn.com/?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://yuvyn.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Start with free BaZi and Zi Wei Dou Shu birth charts. Explore relationships and choices with an optional AI reading in English. One-time purchase.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 9
+  },
+  {
+    "company_domain": "apexhierarchy.com",
+    "company_name": "ApexHierarchy - Search anyone's power, from mayor to president",
+    "website": "https://apexhierarchy.com/?utm_source=producthunt&utm_medium=social&utm_campaign=launch&ref=producthunt",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "challenge_page",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "airay.jocoding.io",
+    "company_name": "AiRay - Mac, Developer Tools, Vibe coding",
+    "website": "https://airay.jocoding.io/en?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://airay.jocoding.io/en?ref=producthunt",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://airay.jocoding.io/en/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "AiRay is a Mac app that finds the worktrees, node_modules and agent history AI coding agents leave behind, project by project. Before you delete anything, it shows what you'd lose and flags work that exists only on this Mac first. Scanning happens entirely on your Mac.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 9
+  },
+  {
+    "company_domain": "livetrendgo.com",
+    "company_name": "Live Trend Go - Free, private financial tools & calculators for everyone",
+    "website": "https://livetrendgo.com/?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://livetrendgo.com/?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://livetrendgo.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://livetrendgo.com/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://livetrendgo.com/image-compressor/",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://livetrendgo.com/about-us/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://livetrendgo.com/contact/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Share files directly between browsers with a temporary link, QR code or connection code. No account or upload required.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 12
+  },
+  {
+    "company_domain": "platform.testardstudios.it",
+    "company_name": "Testard - All your servers and clouds, in one console",
+    "website": "https://platform.testardstudios.it?ref=producthunt",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "dns_failure",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "justbuildt.com",
+    "company_name": "JustBuildt - Websites that rank. Built in minutes.",
+    "website": "https://justbuildt.com/?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://justbuildt.com/?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://justbuildt.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://justbuildt.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://justbuildt.com/contact",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Build a professional, SEO-ready website for your local business in minutes. Search your Google profile or enter your details - then edit in plain English and publish.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 9
+  },
+  {
+    "company_domain": "beginthings.com",
+    "company_name": "BeginRooms - 3D project cubes with canvases and built-in work tools",
+    "website": "https://beginthings.com/workspace-3d.html?ref=producthunt",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "robots_disallowed",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "whisperjot.com",
+    "company_name": "WhisperJot - Voice dictation that never leaves your machine",
+    "website": "https://whisperjot.com/?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://whisperjot.com/?ref=producthunt",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "WhisperJot turns your voice into text on Mac, Windows, and Linux. Dictation that just works: fast and accurate on any machine, and it works offline. Press a hotkey, speak, and your words appear in any app.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "flottix.app",
+    "company_name": "Flottix - IT asset registry your AI agents operate through MCP",
+    "website": "https://www.flottix.app?ref=producthunt",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "challenge_page",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "takatokefactory.com",
+    "company_name": "Pubete - Professional EPUB editor designed for iPad",
+    "website": "https://takatokefactory.com/apps/Pubete/?ref=producthunt",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://takatokefactory.com/apps/Pubete/?ref=producthunt",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Crea, edita, valida y repara EPUB a tu manera: ajusta con precisi\u00f3n XHTML y CSS en el editor de c\u00f3digo o da forma al contenido visualmente con herramientas WYSIWYG, todo de forma privada en el iPad.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  }
+]
