@@ -27,4 +27,21 @@ uses those fields; the `contacts` (named decision-makers) hits are ignored.
 
 - This system NEVER sends anything. It only extracts public information.
 - Found emails are UNVERIFIED until they pass the normal verification tiers.
-- Emails are never pattern-guessed, only reported as actually found.
+- Reported emails and named contacts are only ever addresses actually
+  published on the site (or its public GitHub org profile / Wayback copy),
+  never pattern-guessed. Guessed variants for named people without a
+  published address are quarantined in `email_candidates[]`
+  (`pattern_guessed: true`, confidence `candidate`) for the separate
+  verification pipeline: they never enter `people[]`, `emails[]`, or
+  `contacts[]`, and never count as a "found" result.
+
+## Tests
+
+    pip install -r worker/requirements.txt pytest
+    python -m pytest worker/ -q
+
+The suite covers the pure extraction and parsing helpers: email extraction
+and de-obfuscation, Cloudflare `data-cfemail` decoding, challenge-page
+detection, contact-form detection, name/domain classifiers, and the
+pattern-guess quarantine. All fixtures are synthetic; no network or browser
+is required.
