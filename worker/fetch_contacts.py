@@ -224,17 +224,29 @@ CHALLENGE_TITLE_MARKERS = (
     "403 forbidden",
 )
 CHALLENGE_BODY_MARKERS = (
-    # Cloudflare interstitial phrases (specific to the block page itself).
-    "just a moment",
+    # Distinctive Cloudflare interstitial sentence; essentially never
+    # appears in legitimate page copy.
     "checking your browser before accessing",
-    "cf-challenge",
-    "cf_challenge",
-    "cdn-cgi/challenge-platform",
 )
 # Challenge artifacts that only count on pages that are both small AND carry
 # almost no readable text (real interstitials are bare; a small contact page
 # with a reCAPTCHA widget still has form labels, addresses, etc.).
+#
+# 2026-12-17: "cf-challenge", "cf_challenge", "cdn-cgi/challenge-platform"
+# and "just a moment" moved here from the always-on body markers. The
+# artifact strings appear on ORDINARY pages (Cloudflare injects
+# /cdn-cgi/challenge-platform orchestration scripts under Bot Management,
+# and inline scripts reference cf-challenge tokens), and "just a moment"
+# is ordinary English prose; flagging any page containing them misread
+# real pages as access-control challenges and recorded false
+# "website_unavailable" failures. Real Cloudflare interstitials are still
+# caught by the title marker ("Just a moment...") or by being small and
+# nearly text-free.
 SMALL_PAGE_CHALLENGE_MARKERS = (
+    "just a moment",
+    "cf-challenge",
+    "cf_challenge",
+    "cdn-cgi/challenge-platform",
     "g-recaptcha",
     "data-sitekey",
     "turnstile",
@@ -512,13 +524,107 @@ def identity_matches_content(company_name: str, text: str) -> bool:
     )
 
 
+# Final-token allowlist for the plain-word obfuscated form ("jane at
+# example dot com"). Only rewritten when the final token is a plausible
+# TLD, so prose cannot be turned into fabricated addresses and garbled
+# fragments are left alone. Missing a rare TLD fails safe (no rewrite),
+# matching the hard line that only published addresses are reported.
+OBFUSCATED_TLDS = {
+    # Generic endings seen on small-business and dev-tool sites.
+    "com", "org", "net", "edu", "gov", "mil", "int", "info", "biz",
+    "name", "pro", "io", "ai", "app", "dev", "co", "me", "xyz",
+    "online", "site", "website", "store", "shop", "tech", "cloud",
+    "agency", "studio", "design", "digital", "media", "marketing",
+    "consulting", "solutions", "services", "company", "business",
+    "software", "systems", "group", "labs", "ventures", "capital",
+    "partners", "health", "care", "finance", "law", "legal", "press",
+    "news", "blog", "gg", "tv", "fm", "cc", "so", "sh", "to", "ws",
+    # Country codes.
+    "us", "uk", "ca", "au", "nz", "ie", "de", "fr", "es", "it", "nl",
+    "se", "no", "dk", "fi", "be", "ch", "pt", "pl", "cz", "gr", "hu",
+    "ro", "bg", "hr", "sk", "si", "ee", "lv", "lt", "lu", "cy", "mt",
+    "jp", "cn", "kr", "sg", "hk", "tw", "in", "my", "th", "id", "vn",
+    "ph", "br", "mx", "ar", "cl", "pe", "za", "ng", "ke", "eg", "il",
+    "ae", "sa", "tr", "ru", "ua",
+}
+
+# English words that commonly precede " at " in ordinary prose. A run
+# whose local part is one of these is prose, not an obfuscated address,
+# and is left untouched. (2026-12-17: "send us an email at all dot com"
+# was being rewritten into the fabricated address email@all.com, and
+# "reach me at john dot smith at example dot com" into me@john.smith,
+# consuming the real address. Real local parts like info/sales/hello are
+# deliberately NOT in this list.)
+OBFUSCATED_LOCAL_STOPWORDS = {
+    "a", "an", "the", "at", "on", "in", "it", "is", "be", "we", "me",
+    "us", "you", "he", "she", "him", "her", "them", "they", "this",
+    "that", "these", "those", "there", "here", "all", "any", "no",
+    "not", "now", "email", "mail", "e-mail", "e", "reach", "call",
+    "meet", "look", "contact", "available", "online", "good", "great",
+    "back",
+}
+
+# A maximal run of tokens joined by " at " / " dot " words.
+_WORD_RUN_RE = re.compile(
+    r"[A-Za-z0-9._%+-]+(?:\s+(?:at|dot)\s+[A-Za-z0-9._%+-]+)+",
+    re.IGNORECASE,
+)
+
+
+def _rebuild_word_form(run: str) -> str | None:
+    """Rebuild one at/dot word-run into an address, or None when it is prose.
+
+    A valid obfuscated address has the shape
+    ``word [dot word]* at word [dot word]+`` ending in a plausible TLD.
+    When a run carries more than one "at" ("reach me at john dot smith at
+    example dot com"), the local side starts after the previous "at",
+    which recovers the real john.smith@example.com instead of mangling it
+    into me@john.smith (and previously smith@example.com for the dotted
+    form) the way the old single-pass regex did.
+    """
+    tokens = re.split(r"\s+(at|dot)\s+", run.strip(), flags=re.IGNORECASE)
+    words = tokens[0::2]
+    markers = [m.lower() for m in tokens[1::2]]
+    for i, marker in enumerate(markers):
+        if marker != "at":
+            continue
+        # The local side runs from after the previous "at" marker to i.
+        start = 0
+        for j in range(i - 1, -1, -1):
+            if markers[j] == "at":
+                start = j + 1
+                break
+        local_words = words[start:i + 1]
+        local_markers = markers[start:i]
+        domain_words = words[i + 1:]
+        domain_markers = markers[i + 1:]
+        if any(m != "dot" for m in local_markers):
+            continue
+        if any(m != "dot" for m in domain_markers):
+            continue
+        if len(domain_words) < 2:
+            continue
+        if domain_words[-1].lower() not in OBFUSCATED_TLDS:
+            continue
+        local = ".".join(local_words).lower()
+        if local in OBFUSCATED_LOCAL_STOPWORDS:
+            continue
+        candidate = f"{local}@{'.'.join(domain_words).lower()}"
+        if _looks_valid(candidate):
+            return candidate
+    return None
+
+
 def deobfuscate_emails(text: str) -> str:
     """Normalize obfuscated addresses before regex extraction.
 
     Handles HTML entities (&#105;), "info [at] example [dot] com",
-    "john(at)co(dot)org", "jane AT example DOT com". The plain-word form is
-    only rewritten when BOTH an at-word and a dot-word appear in the same
-    token run, so ordinary prose ("look at this photo") is left untouched.
+    "john(at)co(dot)org", and plain-word runs like "jane at example dot
+    com" (including dotted local parts, "john dot smith at example dot
+    com"). The plain-word form is only rewritten when the run parses as a
+    complete address ending in a plausible TLD with a non-prose local
+    part, so ordinary text ("look at this photo", "email at all dot
+    com") is left untouched.
     """
     text = html_module.unescape(text)
     # Bracket/paren forms are unambiguous.
@@ -526,16 +632,10 @@ def deobfuscate_emails(text: str) -> str:
     text = re.sub(r"\s*[\[\(]\s*dot\s*[\]\)]\s*", ".", text, flags=re.IGNORECASE)
 
     def fix_word(match: re.Match) -> str:
-        inner = match.group(0)
-        inner = re.sub(r"\s+at\s+", "@", inner, flags=re.IGNORECASE)
-        inner = re.sub(r"\s+dot\s+", ".", inner, flags=re.IGNORECASE)
-        return inner
+        rebuilt = _rebuild_word_form(match.group(0))
+        return rebuilt if rebuilt is not None else match.group(0)
 
-    text = re.sub(
-        r"[A-Za-z0-9._%+-]+\s+at\s+[A-Za-z0-9.-]+\s+dot\s+[A-Za-z]{2,}",
-        fix_word, text, flags=re.IGNORECASE,
-    )
-    return text
+    return _WORD_RUN_RE.sub(fix_word, text)
 
 
 def extract_exact_emails(text: str) -> list[str]:
