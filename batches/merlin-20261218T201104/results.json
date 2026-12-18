@@ -1,0 +1,1146 @@
+[
+  {
+    "company_domain": "makingmusic.org.uk",
+    "company_name": "@singupfoundation.bsky.social - Check out this new article from our very own Baz Chapman for Making Music exploring how choirs can become more welcoming and accessible for ",
+    "website": "https://www.makingmusic.org.uk/news/through-door-making-choirs-mental-health-inclusive",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "info@makingmusic.org.uk",
+        "confidence": "medium",
+        "source_url": "https://www.makingmusic.org.uk/news/through-door-making-choirs-mental-health-inclusive",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "platform@makingmusic.org.uk",
+        "confidence": "medium",
+        "source_url": "https://www.makingmusic.org.uk/contact-us",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "info@makingmusic.org.uk",
+      "platform@makingmusic.org.uk"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://www.makingmusic.org.uk/news/through-door-making-choirs-mental-health-inclusive",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.makingmusic.org.uk/info-support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.makingmusic.org.uk/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.makingmusic.org.uk/about-us/promote-your-business",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.makingmusic.org.uk/about-us/support-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.makingmusic.org.uk/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.makingmusic.org.uk/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://www.makingmusic.org.uk/contact-us",
+        "action": "/contact-us",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "I've sung in choirs for much of my life, and these days I accompany a community choir on the Black Isle in the Scottish Highlands. Over the years, when I've heard about what keeps choir members coming back, it's been about a lot more than the music, and mental health and wellbeing have nearly always",
+    "source_urls": [
+      "https://www.makingmusic.org.uk/news/through-door-making-choirs-mental-health-inclusive",
+      "https://www.makingmusic.org.uk/info-support",
+      "https://www.makingmusic.org.uk/about-us",
+      "https://www.makingmusic.org.uk/about-us/promote-your-business",
+      "https://www.makingmusic.org.uk/about-us/support-us",
+      "https://www.makingmusic.org.uk/contact-us",
+      "https://www.makingmusic.org.uk/press"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 13
+  },
+  {
+    "company_domain": "y8.com",
+    "company_name": "@jinlin898.bsky.social - Arrow Exit just went live on Y8.com \ud83c\udf89 Each arrow only slides the way it points; clear the board in the right order \u27a1\ufe0f\u2b06\ufe0f Play free, no downlo",
+    "website": "https://Y8.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "developers@y8.com",
+        "confidence": "highest",
+        "source_url": "https://Y8.com/contact/new",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "For developer support, contact us at: developers@y8.com Need help for something? Need help for some"
+      }
+    ],
+    "role_emails": [
+      "developers@y8.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://Y8.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://Y8.com/contact",
+        "page_type": "contact",
+        "source_type": "archived",
+        "snapshot_date": "2013-01-20"
+      },
+      {
+        "url": "https://Y8.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://Y8.com/categories/management",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://Y8.com/contact/new",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.y8.com/games/dress_to_impress_new_year_s_party",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://Y8.com/contact",
+        "action": "/contact/send",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://Y8.com/contact/new",
+        "action": "/contact",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://www.y8.com/games/dress_to_impress_new_year_s_party",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Y8 Games is a global online gaming platform offering one of the world\u2019s largest collections of browser-based games, including HTML5, WebGL, multiplayer titles, dress-up games with profile sharing, and a preserved Flash archive.",
+    "source_urls": [
+      "https://Y8.com/contact/new"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 10
+  },
+  {
+    "company_domain": "slowscanatlas.pages.dev",
+    "company_name": "@slowscanatlas.bsky.social - Level 6 of One Push ended more launch-day games than any other level. So it's level 19 now, and level 4 got easier. Level 7 is the first rea",
+    "website": "https://slowscanatlas.pages.dev/onepush/?level=7&src=bsky",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://slowscanatlas.pages.dev/onepush/?level=7&src=bsky",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "One Push: a chain-reaction puzzle. Turn the tiles, push once, knock them all down. 300 levels and a new daily board.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "usatrendingnews247live.blogspot.com",
+    "company_name": "@usatrending247.bsky.social - \ud83c\udfae PlayStation Wrap-Up 2026 just opened in the US Your most-played games, hours and trophies \ud83d\ude2e How to claim the free avatar Full story on our",
+    "website": "https://usatrendingnews247live.blogspot.com/2026/12/playstation-wrap-up-2026-is-live-in-us.html",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [
+      {
+        "address": "a.sahib@usatrendingnews247live.blogspot.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ali Sahib",
+        "person_title": null,
+        "source_url": "https://usatrendingnews247live.blogspot.com/2026/12/playstation-wrap-up-2026-is-live-in-us.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ali.sahib@usatrendingnews247live.blogspot.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ali Sahib",
+        "person_title": null,
+        "source_url": "https://usatrendingnews247live.blogspot.com/2026/12/playstation-wrap-up-2026-is-live-in-us.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ali@usatrendingnews247live.blogspot.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ali Sahib",
+        "person_title": null,
+        "source_url": "https://usatrendingnews247live.blogspot.com/2026/12/playstation-wrap-up-2026-is-live-in-us.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ali_sahib@usatrendingnews247live.blogspot.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ali Sahib",
+        "person_title": null,
+        "source_url": "https://usatrendingnews247live.blogspot.com/2026/12/playstation-wrap-up-2026-is-live-in-us.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "alis@usatrendingnews247live.blogspot.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ali Sahib",
+        "person_title": null,
+        "source_url": "https://usatrendingnews247live.blogspot.com/2026/12/playstation-wrap-up-2026-is-live-in-us.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "defense@usatrendingnews247live.blogspot.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Reagan National Defense",
+        "person_title": "President",
+        "source_url": "https://usatrendingnews247live.blogspot.com/2026/12/playstation-wrap-up-2026-is-live-in-us.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "r.defense@usatrendingnews247live.blogspot.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Reagan National Defense",
+        "person_title": "President",
+        "source_url": "https://usatrendingnews247live.blogspot.com/2026/12/playstation-wrap-up-2026-is-live-in-us.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "reagan.defense@usatrendingnews247live.blogspot.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Reagan National Defense",
+        "person_title": "President",
+        "source_url": "https://usatrendingnews247live.blogspot.com/2026/12/playstation-wrap-up-2026-is-live-in-us.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "reagan@usatrendingnews247live.blogspot.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Reagan National Defense",
+        "person_title": "President",
+        "source_url": "https://usatrendingnews247live.blogspot.com/2026/12/playstation-wrap-up-2026-is-live-in-us.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "reagan_defense@usatrendingnews247live.blogspot.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Reagan National Defense",
+        "person_title": "President",
+        "source_url": "https://usatrendingnews247live.blogspot.com/2026/12/playstation-wrap-up-2026-is-live-in-us.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "reagand@usatrendingnews247live.blogspot.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Reagan National Defense",
+        "person_title": "President",
+        "source_url": "https://usatrendingnews247live.blogspot.com/2026/12/playstation-wrap-up-2026-is-live-in-us.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sahib@usatrendingnews247live.blogspot.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ali Sahib",
+        "person_title": null,
+        "source_url": "https://usatrendingnews247live.blogspot.com/2026/12/playstation-wrap-up-2026-is-live-in-us.html",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://usatrendingnews247live.blogspot.com/2026/12/playstation-wrap-up-2026-is-live-in-us.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "PlayStation Wrap-Up 2026 is now live for players in the United States and the rest of the Americas, opening on December 10 at 9 a.m. Pacific...",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "thefandomentals.com",
+    "company_name": "@ragepandapajamas.bsky.social - If you aren't aware of Cast Away by now, it's one of the few live stream APs I watch (lurk). I even got to talk to Grant and Jien about the ",
+    "website": "https://www.thefandomentals.com/game-master-mondays-cast-away-a-love-child-of-actual-play-and-reality-competition-tv/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [
+      {
+        "address": "ford@thefandomentals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Holden Ford",
+        "person_title": "President",
+        "source_url": "https://www.thefandomentals.com/game-master-mondays-cast-away-a-love-child-of-actual-play-and-reality-competition-tv/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "h.ford@thefandomentals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Holden Ford",
+        "person_title": "President",
+        "source_url": "https://www.thefandomentals.com/game-master-mondays-cast-away-a-love-child-of-actual-play-and-reality-competition-tv/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "holden.ford@thefandomentals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Holden Ford",
+        "person_title": "President",
+        "source_url": "https://www.thefandomentals.com/game-master-mondays-cast-away-a-love-child-of-actual-play-and-reality-competition-tv/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "holden@thefandomentals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Holden Ford",
+        "person_title": "President",
+        "source_url": "https://www.thefandomentals.com/game-master-mondays-cast-away-a-love-child-of-actual-play-and-reality-competition-tv/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "holden_ford@thefandomentals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Holden Ford",
+        "person_title": "President",
+        "source_url": "https://www.thefandomentals.com/game-master-mondays-cast-away-a-love-child-of-actual-play-and-reality-competition-tv/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "holdenf@thefandomentals.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Holden Ford",
+        "person_title": "President",
+        "source_url": "https://www.thefandomentals.com/game-master-mondays-cast-away-a-love-child-of-actual-play-and-reality-competition-tv/team",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://www.thefandomentals.com/game-master-mondays-cast-away-a-love-child-of-actual-play-and-reality-competition-tv/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.thefandomentals.com/game-master-mondays-cast-away-a-love-child-of-actual-play-and-reality-competition-tv/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.thefandomentals.com/game-master-mondays-cast-away-a-love-child-of-actual-play-and-reality-competition-tv/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.thefandomentals.com/game-master-mondays-cast-away-a-love-child-of-actual-play-and-reality-competition-tv/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "There was a time when reality competition shows took over cable. Fascinating social experiments turned into entertainment, and the early 2000s lapped it up.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 10
+  },
+  {
+    "company_domain": "rcnamericaflorida.blogspot.com",
+    "company_name": "@rcnworldwidemedia.bsky.social - HomelyMD Lets Brands, Wellness Coaches and Wellness Entrepreneurs Launch a Telehealth Business in 1 Day rcnamericaflorida.blogspot.com/2026/",
+    "website": "https://rcnamericaflorida.blogspot.com/2026/12/homelymd-lets-brands-wellness-coaches.html",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [
+      {
+        "address": "patel@rcnamericaflorida.blogspot.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Swati Patel",
+        "person_title": "President",
+        "source_url": "https://rcnamericaflorida.blogspot.com/2026/12/homelymd-lets-brands-wellness-coaches.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.patel@rcnamericaflorida.blogspot.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Swati Patel",
+        "person_title": "President",
+        "source_url": "https://rcnamericaflorida.blogspot.com/2026/12/homelymd-lets-brands-wellness-coaches.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "swati.patel@rcnamericaflorida.blogspot.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Swati Patel",
+        "person_title": "President",
+        "source_url": "https://rcnamericaflorida.blogspot.com/2026/12/homelymd-lets-brands-wellness-coaches.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "swati@rcnamericaflorida.blogspot.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Swati Patel",
+        "person_title": "President",
+        "source_url": "https://rcnamericaflorida.blogspot.com/2026/12/homelymd-lets-brands-wellness-coaches.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "swati_patel@rcnamericaflorida.blogspot.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Swati Patel",
+        "person_title": "President",
+        "source_url": "https://rcnamericaflorida.blogspot.com/2026/12/homelymd-lets-brands-wellness-coaches.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "swatip@rcnamericaflorida.blogspot.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Swati Patel",
+        "person_title": "President",
+        "source_url": "https://rcnamericaflorida.blogspot.com/2026/12/homelymd-lets-brands-wellness-coaches.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.the@rcnamericaflorida.blogspot.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Todd Baker The",
+        "person_title": "Ceo",
+        "source_url": "https://rcnamericaflorida.blogspot.com/2026/12/homelymd-lets-brands-wellness-coaches.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the@rcnamericaflorida.blogspot.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Todd Baker The",
+        "person_title": "Ceo",
+        "source_url": "https://rcnamericaflorida.blogspot.com/2026/12/homelymd-lets-brands-wellness-coaches.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "todd.the@rcnamericaflorida.blogspot.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Todd Baker The",
+        "person_title": "Ceo",
+        "source_url": "https://rcnamericaflorida.blogspot.com/2026/12/homelymd-lets-brands-wellness-coaches.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "todd@rcnamericaflorida.blogspot.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Todd Baker The",
+        "person_title": "Ceo",
+        "source_url": "https://rcnamericaflorida.blogspot.com/2026/12/homelymd-lets-brands-wellness-coaches.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "todd_the@rcnamericaflorida.blogspot.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Todd Baker The",
+        "person_title": "Ceo",
+        "source_url": "https://rcnamericaflorida.blogspot.com/2026/12/homelymd-lets-brands-wellness-coaches.html",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "toddt@rcnamericaflorida.blogspot.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Todd Baker The",
+        "person_title": "Ceo",
+        "source_url": "https://rcnamericaflorida.blogspot.com/2026/12/homelymd-lets-brands-wellness-coaches.html",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://rcnamericaflorida.blogspot.com/2026/12/homelymd-lets-brands-wellness-coaches.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "HomelyMD gives brands, wellness coaches and entrepreneurs a ready-to-use telehealth platform with providers, pharmacies, labs and payments b...",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "gamelaunchday.com",
+    "company_name": "@gamelaunchday.bsky.social - Spotlight: The Elder Scrolls VI: Sentinel Release date (UK): TBA Platforms: Xbox Series X|S and PC Developer: Bethesda Game Studios #1 on ou",
+    "website": "https://gamelaunchday.com/games/the-elder-scrolls-vi-sentinel/?utm_source=bluesky&utm_medium=social&utm_campaign=spotlight",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "contact@gamelaunchday.com",
+        "confidence": "highest",
+        "source_url": "https://gamelaunchday.com/contact/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "or a broken store link? We'd like to hear about it. Email: contact@gamelaunchday.com For a wrong date, include the game's name and a link to whe"
+      }
+    ],
+    "role_emails": [
+      "contact@gamelaunchday.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://gamelaunchday.com/games/the-elder-scrolls-vi-sentinel/?utm_source=bluesky&utm_medium=social&utm_campaign=spotlight",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamelaunchday.com/about/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gamelaunchday.com/contact/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "The Elder Scrolls VI: Sentinel release date: not announced yet. Platforms, editions and when to expect it.",
+    "source_urls": [
+      "https://gamelaunchday.com/contact/"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 9
+  },
+  {
+    "company_domain": "gchq.gov.uk",
+    "company_name": "@upturnuel.bsky.social - Top secret no more! @gchq\u2019s Christmas card complete with code cracking puzzles for pupils to solve, has just been launched! Let\u2019s see some a",
+    "website": "https://www.gchq.gov.uk/xmas2026",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [
+      {
+        "address": "facebook@gchq.gov.uk",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Share on Facebook",
+        "person_title": "Ceo",
+        "source_url": "https://www.gchq.gov.uk/section/governance/leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "linkedin@gchq.gov.uk",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Share on LinkedIn",
+        "person_title": "Ceo",
+        "source_url": "https://www.gchq.gov.uk/section/governance/leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.facebook@gchq.gov.uk",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Share on Facebook",
+        "person_title": "Ceo",
+        "source_url": "https://www.gchq.gov.uk/section/governance/leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.linkedin@gchq.gov.uk",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Share on LinkedIn",
+        "person_title": "Ceo",
+        "source_url": "https://www.gchq.gov.uk/section/governance/leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "share.facebook@gchq.gov.uk",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Share on Facebook",
+        "person_title": "Ceo",
+        "source_url": "https://www.gchq.gov.uk/section/governance/leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "share.linkedin@gchq.gov.uk",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Share on LinkedIn",
+        "person_title": "Ceo",
+        "source_url": "https://www.gchq.gov.uk/section/governance/leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "share@gchq.gov.uk",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Share on Facebook",
+        "person_title": "Ceo",
+        "source_url": "https://www.gchq.gov.uk/section/governance/leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "share_facebook@gchq.gov.uk",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Share on Facebook",
+        "person_title": "Ceo",
+        "source_url": "https://www.gchq.gov.uk/section/governance/leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "share_linkedin@gchq.gov.uk",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Share on LinkedIn",
+        "person_title": "Ceo",
+        "source_url": "https://www.gchq.gov.uk/section/governance/leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sharef@gchq.gov.uk",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Share on Facebook",
+        "person_title": "Ceo",
+        "source_url": "https://www.gchq.gov.uk/section/governance/leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sharel@gchq.gov.uk",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Share on LinkedIn",
+        "person_title": "Ceo",
+        "source_url": "https://www.gchq.gov.uk/section/governance/leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://www.gchq.gov.uk/xmas2026",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.gchq.gov.uk/section/mission/support-to-defence",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.gchq.gov.uk/section/governance/leadership",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.gchq.gov.uk/section/locations/cheltenham",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.gchq.gov.uk/section/locations/manchester",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.gchq.gov.uk/section/locations/london",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.gchq.gov.uk/section/locations/bude",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.gchq.gov.uk/section/locations/scarborough",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Time to get puzzling, the GCHQ Christmas Challenge 2026 is here",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 16
+  },
+  {
+    "company_domain": "comic-growl.com",
+    "company_name": "@mujicaupdates.bsky.social - Chapter 2 of Miss Sakiko Struggles to Live is out now! comic-growl.com/episodes/d62... #manga",
+    "website": "https://comic-growl.com/episodes/d62378363c0b9",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "dns_failure",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "bannerless.games",
+    "company_name": "@kenlowery.bsky.social - Tonight, our DJ picks up from his previous show's last caller to dive into his mental health journey and the music that describes it best. H",
+    "website": "https://bannerless.games/void-kbfr5",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_content_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "oldstylegaming.co.uk",
+    "company_name": "@xyphoe.bsky.social - \ud83d\udd34 LIVE NOW ON TWITCH! \ud83d\udd34 with some Online Multiplayer Retro Gaming! \ud83d\udd79\ufe0f Testing oldstylegaming.co.uk \u2b50 Playing Amiga, Amstrad, Sega etc games ",
+    "website": "https://oldstylegaming.co.uk",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://oldstylegaming.co.uk",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://oldstylegaming.co.uk/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://oldstylegaming.co.uk/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://oldstylegaming.co.uk/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://oldstylegaming.co.uk/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://oldstylegaming.co.uk/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://oldstylegaming.co.uk/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Play Amstrad, Spectrum, C64, Amiga, Mega Drive, SNES and arcade games you own, on your own, online with a friend, or taking turns. Your game files never leave your computer.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 9
+  },
+  {
+    "company_domain": "aswellas.studio",
+    "company_name": "@indianpaintbrush.bsky.social - My buddy just launched a design/clothing brand. Some Blazers designs included. \ud83d\udc40\ud83d\udc40\ud83d\udc40 aswellas.studio/product/3550...",
+    "website": "https://aswellas.studio/product/35501165/yang-tee",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://aswellas.studio/product/35501165/yang-tee",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://aswellas.studio/product/35501165/yang-tee/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://aswellas.studio/product/35501165/yang-tee/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://aswellas.studio/product/35501165/yang-tee/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://aswellas.studio/product/35501165/yang-tee/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://aswellas.studio/product/35501165/yang-tee/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://aswellas.studio/product/35501165/yang-tee/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "YUNG HAND$OME.: Comfort Colors.: Relaxed fit.: Pre-shrunk 100% ring-spun US cotton",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 9
+  },
+  {
+    "company_domain": "teravalur.com",
+    "company_name": "@teravalur.bsky.social - Hi, we're Teravalur. It's an open-world RPG where you can travel through time, earn money honestly or not, and live with what you did. Every",
+    "website": "https://teravalur.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "press@teravalur.com",
+        "confidence": "high",
+        "source_url": "https://teravalur.com",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "beta@teravalur.com",
+        "confidence": "medium",
+        "source_url": "https://teravalur.com/about",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "beta@teravalur.com",
+      "press@teravalur.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://teravalur.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://teravalur.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://teravalur.com",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Teravalur is a 3D pixel-art open-world RPG across decades. Closed beta coming soon on Android and PC: we're choosing 50 testers. Applications are open now.",
+    "source_urls": [
+      "https://teravalur.com",
+      "https://teravalur.com/about"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 7
+  },
+  {
+    "company_domain": "allmylinks.com",
+    "company_name": "@gamesinreallife.bsky.social - Elmo is bringing peace to his new empire! As performed by Matty (DarknDorky) and PlainsRaider! Don't forget to check us out on our other soc",
+    "website": "https://allmylinks.com/gamesinreallife",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://allmylinks.com/gamesinreallife",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "All my links in one place.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "politico.com",
+    "company_name": "@suddenlygreg.com - In typical fashion, Democrats introduce term limits on committee chair/ranking positions, but only from now forward, not retroactively. The ",
+    "website": "https://www.politico.com/live-updates/2026/12/08/congress/senate-dems-negotiate-term-limits-plan-01200397",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "avasquez@politico.com",
+        "confidence": "high",
+        "source_url": "https://www.politico.com/press/about",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-08",
+        "context_snippet": ""
+      },
+      {
+        "address": "dbeckman@politico.com",
+        "confidence": "high",
+        "source_url": "https://www.politico.com/press/about",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-08",
+        "context_snippet": ""
+      },
+      {
+        "address": "ehollander@politico.com",
+        "confidence": "medium",
+        "source_url": "https://www.politico.com/press/about",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-08",
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "avasquez@politico.com",
+      "dbeckman@politico.com",
+      "ehollander@politico.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://www.politico.com/live-updates/2026/12/08/congress/senate-dems-negotiate-term-limits-plan-01200397",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-09"
+      },
+      {
+        "url": "https://www.politico.com/press/about",
+        "page_type": "about",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-08"
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Democratic senators have been trying to finalize a proposal ahead of a Wednesday caucus meeting.",
+    "source_urls": [
+      "https://www.politico.com/press/about"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 10
+  }
+]
