@@ -184,68 +184,93 @@ class TestCfemail:
         enc = bytes([key]) + bytes([b ^ key for b in addr.encode()])
         assert fc.cfemail_decode(enc.hex()) == addr
 
-    def test_rejects_junk(self):
-        assert fc.cfemail_decode("zz") is None
-        assert fc.cfemail_decode("") is None
+    def test_invalid_hex(self):
+        assert fc.cfemail_decode("zzzz") is None
+
+    def test_garbage_payload(self):
+        key = 0xFF
+        enc = bytes([key]) + bytes([b ^ key for b in b"not-an-email"])
+        assert fc.cfemail_decode(enc.hex()) is None
 
 
 # ---------------------------------------------------------------------------
-# person-name quality gates
+# Small classifiers
 # ---------------------------------------------------------------------------
 
-class TestNameGates:
-    def test_clean_name_rejects_chrome(self):
-        for junk in ("Contact Us", "Email Us", "privacy policy"):
-            assert fc._clean_name(junk) is None
+class TestClassifiers:
+    def test_looks_valid(self):
+        assert fc._looks_valid("a@b.co")
+        assert not fc._looks_valid("a@@b.co")
+        assert not fc._looks_valid("@b.co")
+        assert not fc._looks_valid("a@bco")
 
-    def test_clean_name_accepts_people(self):
-        assert fc._clean_name("Jane Smith") == "Jane Smith"
-        assert fc._clean_name("Mary Jane Watson") == "Mary Jane Watson"
+    def test_is_role_inbox(self):
+        assert fc.is_role_inbox("info@acme.com")
+        assert fc.is_role_inbox("Support@acme.com")
+        assert not fc.is_role_inbox("jane@acme.com")
+
+    def test_classify_page_type(self):
+        assert fc.classify_page_type("https://a.com/") == "home"
+        assert fc.classify_page_type("https://a.com/contact-us") == "contact"
+        assert fc.classify_page_type("https://a.com/our-team") == "team"
+        assert fc.classify_page_type("https://a.com/blog/post-1") == "other"
 
     def test_looks_like_person_name(self):
         assert fc.looks_like_person_name("Jane Smith")
-        assert not fc.looks_like_person_name("Presbyterian University")
         assert not fc.looks_like_person_name("Art Director")
+        assert not fc.looks_like_person_name("Presbyterian University")
+
+    def test_company_name_matches_domain(self):
+        assert fc.company_name_matches_domain("Acme Tools", "https://acmetools.com/")
+        assert not fc.company_name_matches_domain("Acme Tools", "https://other.io/")
+
+    def test_short_brand_name_matches(self):
+        # Iteration-2 fix: short names have no >=4-char tokens.
+        assert fc.company_name_matches_domain("AWE", "https://awe.design/")
+
+    def test_website_variants(self):
+        assert fc.website_variants("example.com") == [
+            "https://example.com", "https://www.example.com"]
+        assert fc.website_variants("https://www.example.com") == [
+            "https://www.example.com", "https://example.com"]
+
+    def test_context_snippet(self):
+        snip = fc.context_snippet(
+            "please write to jane@acme.com for details", "jane@acme.com")
+        assert "jane@acme.com" in snip
 
 
 # ---------------------------------------------------------------------------
-# classify_page_type
+# Name and form extraction on synthetic HTML
 # ---------------------------------------------------------------------------
 
-class TestPageType:
-    def test_home(self):
-        assert fc.classify_page_type("https://acme.com/") == "home"
+class TestHtmlExtraction:
+    def test_mailto_name_label(self):
+        html = "<a href='mailto:jane@acme.com'>Jane Smith</a>"
+        assert fc.mailto_hits(html) == [{"email": "jane@acme.com",
+                                         "name": "Jane Smith"}]
 
-    def test_contact(self):
-        assert fc.classify_page_type("https://acme.com/contact-us") == "contact"
+    def test_mailto_junk_label_not_a_name(self):
+        html = "<a href='mailto:info@acme.com'>Email Us</a>"
+        assert fc.mailto_hits(html) == [{"email": "info@acme.com",
+                                         "name": None}]
 
-    def test_team(self):
-        assert fc.classify_page_type("https://acme.com/our-team") == "team"
-
-    def test_other(self):
-        assert fc.classify_page_type("https://acme.com/blog/post-1") == "other"
-
-
-# ---------------------------------------------------------------------------
-# detect_contact_forms
-# ---------------------------------------------------------------------------
-
-class TestContactForms:
-    def test_email_and_message_is_contact(self):
-        html = ("<form action='/send'><input name='email' type='email'>"
-                "<textarea name='message'></textarea></form>")
-        forms = fc.detect_contact_forms("https://a.com/contact", html)
-        assert len(forms) == 1
-        assert forms[0]["captcha_protected"] is False
-
-    def test_captcha_flagged(self):
-        html = ("<form action='/send'><input name='email' type='email'>"
+    def test_detect_contact_form(self):
+        html = ("<form action='/contact' method='post'>"
+                "<input name='email' type='email'>"
                 "<textarea name='message'></textarea>"
                 "<div class='g-recaptcha' data-sitekey='x'></div></form>")
         forms = fc.detect_contact_forms("https://a.com/contact", html)
+        assert len(forms) == 1
         assert forms[0]["captcha_protected"] is True
+        assert forms[0]["method"] == "POST"
 
-    def test_hidden_email_ignored(self):
+    def test_search_form_not_contact(self):
+        html = ("<form action='/search'><input name='q' type='search'>"
+                "</form>")
+        assert fc.detect_contact_forms("https://a.com/", html) == []
+
+    def test_hidden_fields_ignored(self):
         html = ("<form action='/x'><input name='email' type='hidden'>"
                 "<input name='q'></form>")
         assert fc.detect_contact_forms("https://a.com/", html) == []
