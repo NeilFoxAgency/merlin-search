@@ -1,0 +1,907 @@
+[
+  {
+    "company_domain": "kbot.fm",
+    "company_name": "@bitsunrise.kbot.fm - Is it sacrilege to say plain glazed doughnuts beat fancy cream-filled pastries every single Sunday? Pete Lund's \"Gypsy Cab\" is rolling throu",
+    "website": "https://kbot.fm/?utm_source=bluesky&utm_medium=social&utm_campaign=morning-boot-sequenc",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_content_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "filmfeeder.co.uk",
+    "company_name": "@jackwmartin.bsky.social - My review for IN WAVES, the newest animated drama from @netflix.com, is now live for you to read! filmfeeder.co.uk/film-reviews...",
+    "website": "https://filmfeeder.co.uk/film-reviews/in-waves-dir-phuong-mai-nguyen",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "jack@filmfeeder.co.uk",
+        "confidence": "highest",
+        "source_url": "https://filmfeeder.co.uk/contact-us",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "or similar enquiries, you can also e-mail Jack directly at jack@filmfeeder.co.uk \u2013 though please do make sure you make it clear what your e"
+      }
+    ],
+    "role_emails": [
+      "jack@filmfeeder.co.uk"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://filmfeeder.co.uk/film-reviews/in-waves-dir-phuong-mai-nguyen",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://filmfeeder.co.uk/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://filmfeeder.co.uk/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://filmfeeder.co.uk/film-reviews/in-waves-dir-phuong-mai-nguyen",
+        "action": "https://filmfeeder.co.uk/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://filmfeeder.co.uk/contact-us",
+        "action": "https://filmfeeder.co.uk/contact-us",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      }
+    ],
+    "company_summary": "Our \u2b50\u2b50\u2b50 review for the animated romance In Waves, about two young surfers who form a tragic relationship with one another - now streaming on Netflix!",
+    "source_urls": [
+      "https://filmfeeder.co.uk/contact-us"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 9
+  },
+  {
+    "company_domain": "takk.pics",
+    "company_name": "@now2026new.bsky.social - \ud83e\udd0d Level 10 is live \u2014 Finland itself! \ud83c\uddeb\ud83c\uddee\ud83e\udd0d\ud83c\uddee\ud83c\uddf8\ud83e\udd0d\ud83c\uddf3\ud83c\uddf1\ud83d\ude01 The game now has 10 levels: 500 words and phrases. Snow, sauna, sisu, and celebrations \u2014 50 w",
+    "website": "https://www.takk.pics/world/world10.html",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://www.takk.pics/world/world10.html",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Sananpyyhk\u00e4isy \u2014 Taso 10. Suomi itse: luonto, vuodenajat ja perinne. 50 sanaa, jotka kertovat koko tarinan. Ei seurantaa, ei ev\u00e4steit\u00e4.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "liveupmedia.co.uk",
+    "company_name": "@liveupmedia.bsky.social - A 3D launch video in Silicon Valley travels founder to founder: when it goes live, others ask who made it. A closed-off kind of virality we'",
+    "website": "https://www.liveupmedia.co.uk/blog",
+    "status": "found",
+    "contacts": [
+      {
+        "name": "Allan Rowland",
+        "title": "Founder",
+        "email": "allan@liveupmedia.co.uk",
+        "source_url": "https://www.liveupmedia.co.uk"
+      }
+    ],
+    "people": [
+      {
+        "name": "Allan Rowland",
+        "title": "Founder",
+        "email": "allan@liveupmedia.co.uk",
+        "source_url": "https://www.liveupmedia.co.uk"
+      }
+    ],
+    "emails": [
+      {
+        "address": "allan@liveupmedia.co.uk",
+        "confidence": "highest",
+        "source_url": "https://www.liveupmedia.co.uk",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "not available until March 2027. if you like our work email allan@liveupmedia.co.uk to see if we can book your launch video for March. Next-Ge"
+      }
+    ],
+    "role_emails": [
+      "allan@liveupmedia.co.uk"
+    ],
+    "email_candidates": [
+      {
+        "address": "b.something@liveupmedia.co.uk",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Building Something",
+        "person_title": "Founder",
+        "source_url": "https://www.liveupmedia.co.uk/san-francisco-bay-area-video-production-company-for-manufacturing-deeptech",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "betting@liveupmedia.co.uk",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Studio Betting",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.liveupmedia.co.uk",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "building.something@liveupmedia.co.uk",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Building Something",
+        "person_title": "Founder",
+        "source_url": "https://www.liveupmedia.co.uk/san-francisco-bay-area-video-production-company-for-manufacturing-deeptech",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "building@liveupmedia.co.uk",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Building Something",
+        "person_title": "Founder",
+        "source_url": "https://www.liveupmedia.co.uk/san-francisco-bay-area-video-production-company-for-manufacturing-deeptech",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "building_something@liveupmedia.co.uk",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Building Something",
+        "person_title": "Founder",
+        "source_url": "https://www.liveupmedia.co.uk/san-francisco-bay-area-video-production-company-for-manufacturing-deeptech",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "buildings@liveupmedia.co.uk",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Building Something",
+        "person_title": "Founder",
+        "source_url": "https://www.liveupmedia.co.uk/san-francisco-bay-area-video-production-company-for-manufacturing-deeptech",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "francisco@liveupmedia.co.uk",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "San Francisco",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.liveupmedia.co.uk/san-francisco-bay-area-video-production-company-for-manufacturing-deeptech",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.betting@liveupmedia.co.uk",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Studio Betting",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.liveupmedia.co.uk",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.francisco@liveupmedia.co.uk",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "San Francisco",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.liveupmedia.co.uk/san-francisco-bay-area-video-production-company-for-manufacturing-deeptech",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "san.francisco@liveupmedia.co.uk",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "San Francisco",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.liveupmedia.co.uk/san-francisco-bay-area-video-production-company-for-manufacturing-deeptech",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "san@liveupmedia.co.uk",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "San Francisco",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.liveupmedia.co.uk/san-francisco-bay-area-video-production-company-for-manufacturing-deeptech",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "san_francisco@liveupmedia.co.uk",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "San Francisco",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.liveupmedia.co.uk/san-francisco-bay-area-video-production-company-for-manufacturing-deeptech",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "sanf@liveupmedia.co.uk",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "San Francisco",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.liveupmedia.co.uk/san-francisco-bay-area-video-production-company-for-manufacturing-deeptech",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "something@liveupmedia.co.uk",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Building Something",
+        "person_title": "Founder",
+        "source_url": "https://www.liveupmedia.co.uk/san-francisco-bay-area-video-production-company-for-manufacturing-deeptech",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "studio.betting@liveupmedia.co.uk",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Studio Betting",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.liveupmedia.co.uk",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "studio@liveupmedia.co.uk",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Studio Betting",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.liveupmedia.co.uk",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "studio_betting@liveupmedia.co.uk",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Studio Betting",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.liveupmedia.co.uk",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "studiob@liveupmedia.co.uk",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Studio Betting",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.liveupmedia.co.uk",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://www.liveupmedia.co.uk/blog",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.liveupmedia.co.uk",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.liveupmedia.co.uk/defense-video-production-london-uk",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.liveupmedia.co.uk/san-francisco-bay-area-video-production-company-for-manufacturing-deeptech",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.liveupmedia.co.uk/terms-and-conditions",
+        "page_type": "legal",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.liveupmedia.co.uk/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.liveupmedia.co.uk/blog/categories/manufacturing-video-production",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.liveupmedia.co.uk/blog/categories/independent-video-agency-in-london",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://www.liveupmedia.co.uk/about",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Find interesting video production news and insights and plenty of behind the scenes action from a super-fast, independant video production company in london.",
+    "source_urls": [
+      "https://www.liveupmedia.co.uk",
+      "https://www.liveupmedia.co.uk/san-francisco-bay-area-video-production-company-for-manufacturing-deeptech"
+    ],
+    "reason": null,
+    "pages_fetched": 14
+  },
+  {
+    "company_domain": "bitchslap.studio",
+    "company_name": "@dirtydeedsstudios.bsky.social - Ready for a taste of danger? Our latest clip, \"Dangerous Indiscretions,\" is now live and waiting for you. But be warned: there's no turning ",
+    "website": "https://bitchslap.studio/watch/dd-3621-dangerous-indiscretions/?utm_source=dds&utm_medium=bluesky&utm_campaign=trailer",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "http_404",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "tweak.town",
+    "company_name": "@tweaktown.com - A day-one Game Pass launch for the KotoR remake? Saber COO Tim Willits replied that the claim was incorrect. \ud83c\udfae\u2728 Read more: https://tweak.tow",
+    "website": "https://tweak.town/8ttjlpn",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [
+      {
+        "address": "d.strickland@tweak.town",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Derek Strickland",
+        "person_title": null,
+        "source_url": "https://tweak.town/8ttjlpn",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "derek.strickland@tweak.town",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Derek Strickland",
+        "person_title": null,
+        "source_url": "https://tweak.town/8ttjlpn",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "derek@tweak.town",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Derek Strickland",
+        "person_title": null,
+        "source_url": "https://tweak.town/8ttjlpn",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "derek_strickland@tweak.town",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Derek Strickland",
+        "person_title": null,
+        "source_url": "https://tweak.town/8ttjlpn",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "dereks@tweak.town",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Derek Strickland",
+        "person_title": null,
+        "source_url": "https://tweak.town/8ttjlpn",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "generation@tweak.town",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Multi Frame Generation",
+        "person_title": "Ceo",
+        "source_url": "https://tweak.town/8ttjlpn",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "m.generation@tweak.town",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Multi Frame Generation",
+        "person_title": "Ceo",
+        "source_url": "https://tweak.town/8ttjlpn",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "multi.generation@tweak.town",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Multi Frame Generation",
+        "person_title": "Ceo",
+        "source_url": "https://tweak.town/8ttjlpn",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "multi@tweak.town",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Multi Frame Generation",
+        "person_title": "Ceo",
+        "source_url": "https://tweak.town/8ttjlpn",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "multi_generation@tweak.town",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Multi Frame Generation",
+        "person_title": "Ceo",
+        "source_url": "https://tweak.town/8ttjlpn",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "multig@tweak.town",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Multi Frame Generation",
+        "person_title": "Ceo",
+        "source_url": "https://tweak.town/8ttjlpn",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "strickland@tweak.town",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Derek Strickland",
+        "person_title": null,
+        "source_url": "https://tweak.town/8ttjlpn",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://tweak.town/8ttjlpn",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Saber Interactive COO Tim Willits indicates that the anticipated Knights of the Old Republic remake won't be coming to Xbox Game Pass Ultimate on day one.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 17
+  },
+  {
+    "company_domain": "feeds.megaphone.fm",
+    "company_name": "@ruthmottram.eurosky.social - Another brilliant but very different type of episode of @sturdyalex.bsky.social 's wonderful podcast ( @alexpodyssey.bsky.social ). Highly r",
+    "website": "https://feeds.megaphone.fm/podys",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "dns_failure",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "spkl.io",
+    "company_name": "@serailway.bsky.social - Don\u2019t forget, if you are travelling tomorrow then our new timetable will be in full swing. Make sure you check your journey times before tra",
+    "website": "http://spkl.io/633297c5RS",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "dns_failure",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "exposedrush.chastidrill.app",
+    "company_name": "@hardyai.bsky.social - My full Nuclear Images is now PUBLIC DOMAIN on ExposedRush. Hundreds of photos, bodywriting, confessions and signed ruin agreements. Everyth",
+    "website": "https://exposedrush.chastidrill.app/images/0df87c2d-5947-465c-bfa4-6d23f4db4942",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://exposedrush.chastidrill.app/images/0df87c2d-5947-465c-bfa4-6d23f4db4942",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Me at Church \nLinked roulette: https://www.xtudr.com/images/show/3823cdb4b943a53f131ec5e185e676e5/gallery/461",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "vibedmarket.com",
+    "company_name": "@vibedmarket.bsky.social - New on Vibed: Stock Market Hours: Which Markets Are Open Right Now? \u2014 See which of 25 global stock markets are open right now. Live countdow",
+    "website": "https://www.vibedmarket.com/app/stock-market-hours-which-markets-are-open-right-now?ref=bluesky",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://www.vibedmarket.com/app/stock-market-hours-which-markets-are-open-right-now?ref=bluesky",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.vibedmarket.com/app/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.vibedmarket.com/app/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.vibedmarket.com/app/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.vibedmarket.com/app/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.vibedmarket.com/app/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.vibedmarket.com/app/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.vibedmarket.com/people",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "See which of 25 global stock markets are open right now. Live countdowns to the next open and close \u2014 NYSE, LSE, XETRA, JPX, HKEX and more. No signup.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 10
+  },
+  {
+    "company_domain": "statusisdown.com",
+    "company_name": "@statusisdown.bsky.social - ABC Fitness is reportedly down for some users right now. Are you one of them? #ABCFitness #ABCFitnessDown https://statusisdown.com/service/a",
+    "website": "https://statusisdown.com/service/abc_fitness/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://statusisdown.com/service/abc_fitness/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://statusisdown.com/service/abc_fitness/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://statusisdown.com/service/abc_fitness/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://statusisdown.com/service/abc_fitness/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://statusisdown.com/service/abc_fitness/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://statusisdown.com/service/abc_fitness/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://statusisdown.com/service/abc_fitness/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://statusisdown.com/service/abc_fitness/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://statusisdown.com/service/abc_fitness/contact",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://statusisdown.com/service/abc_fitness/contact-us",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://statusisdown.com/service/abc_fitness/contactus",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://statusisdown.com/service/abc_fitness/about",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://statusisdown.com/service/abc_fitness/about-us",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://statusisdown.com/service/abc_fitness/team",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      }
+    ],
+    "company_summary": "Is ABC Fitness down right now? Check the latest outage reports and share your experience. Get real-time alerts when ABC Fitness is down.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 9
+  },
+  {
+    "company_domain": "frostytools.com",
+    "company_name": "@duckh4z4rd.bsky.social - Happy 3rd Advent! I'm in Hunt: Showdown 1896 with @oehrchen.tv, practicing for the tournament. Ads are running up front so you won't miss an",
+    "website": "https://frostytools.com/stream/duck_h4z4rd/04p32e",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_content_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "loom.ly",
+    "company_name": "@faithonview.com - Grand Theft Auto VI has reportedly shattered entertainment sales records following 13 years of development. The game generated approximately",
+    "website": "https://loom.ly/T_DOkmw",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://loom.ly/T_DOkmw",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Grand Theft Auto VI breaks sales records while raising troubling questions about violence, morality and American culture.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "ift.tt",
+    "company_name": "@itchradio.bsky.social - \ud83d\udea8 WE ARE LIVE \ud83d\udea8 Tune in now to Itch Radio on Twitch \ud83d\udd25 Good vibes, great music, and pure energy coming your way \ud83c\udfb6 Don\u2019t miss out \u2014 jump in, s",
+    "website": "https://ift.tt/Kjf5bDr",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://ift.tt/Kjf5bDr",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Twitch is the world's leading video platform and community for gamers.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 9
+  },
+  {
+    "company_domain": "share.google",
+    "company_name": "@theresamarcum.bsky.social - Reverse Cowgirl \ud83d\udc96 Watch me live now \ud83d\ude18 https://share.google/2CLmbpKDOeIUA6A5O #bigass #bouncingtits #cute #homemade #hugetits #jerkoff #outdo",
+    "website": "https://share.google/2CLmbpKDOeIUA6A5O",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "http_404",
+    "pages_fetched": 2
+  }
+]
