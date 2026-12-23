@@ -1,0 +1,1586 @@
+[
+  {
+    "company_domain": "stackpack.app",
+    "company_name": "@stackpackapp.bsky.social - Did you know you can put a business website live without paying for hosting? Claude Code builds the site and puts it on Cloudflare's free pl",
+    "website": "https://stackpack.app",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "hello@stackpack.app",
+        "confidence": "medium",
+        "source_url": "https://stackpack.app",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "hello@stackpack.app"
+    ],
+    "email_candidates": [
+      {
+        "address": "j.stackpack@stackpack.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Join StackPack",
+        "person_title": "Founder",
+        "source_url": "https://stackpack.app",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "join.stackpack@stackpack.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Join StackPack",
+        "person_title": "Founder",
+        "source_url": "https://stackpack.app",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "join@stackpack.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Join StackPack",
+        "person_title": "Founder",
+        "source_url": "https://stackpack.app",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "join_stackpack@stackpack.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Join StackPack",
+        "person_title": "Founder",
+        "source_url": "https://stackpack.app",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "joins@stackpack.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Join StackPack",
+        "person_title": "Founder",
+        "source_url": "https://stackpack.app",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "stackpack@stackpack.app",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Join StackPack",
+        "person_title": "Founder",
+        "source_url": "https://stackpack.app",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://stackpack.app",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://stackpack.app",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "A community where marketing leads, agency owners, automation builders, and founders trade playbooks on GoHighLevel, n8n, paid ads, Claude, MCP, and the systems behind production stacks. An AI coach works the room with you and builds alongside you.",
+    "source_urls": [
+      "https://stackpack.app"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 7
+  },
+  {
+    "company_domain": "petowners.ca",
+    "company_name": "@petownerscanada.bsky.social - \ud83d\udc3e Pet Owners of Canada is officially live! 57% of Canadians own a pet\u2014but we've never had a national voice. We're fighting for affordable ve",
+    "website": "https://petowners.ca",
+    "status": "found",
+    "contacts": [
+      {
+        "name": "Media Inquiries executivedirector@petowners.ca",
+        "title": null,
+        "email": "executivedirector@petowners.ca",
+        "source_url": "https://petowners.ca/about"
+      }
+    ],
+    "people": [
+      {
+        "name": "Media Inquiries executivedirector@petowners.ca",
+        "title": null,
+        "email": "executivedirector@petowners.ca",
+        "source_url": "https://petowners.ca/about"
+      }
+    ],
+    "emails": [
+      {
+        "address": "executivedirector@petowners.ca",
+        "confidence": "highest",
+        "source_url": "https://petowners.ca/about",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "ommitment to pet owner advocacy. CONTACT US Media Inquiries executivedirector@petowners.ca General Inquiries info@petowners.ca Membership Support info"
+      },
+      {
+        "address": "info@petowners.ca",
+        "confidence": "highest",
+        "source_url": "https://petowners.ca/contact",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "age and our team will get back to you. Or email us directly info@petowners.ca Name Email How can we help? Website Send message Subscribe"
+      }
+    ],
+    "role_emails": [
+      "info@petowners.ca"
+    ],
+    "email_candidates": [
+      {
+        "address": "a.always@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Animal Welfare Always",
+        "person_title": "Owner",
+        "source_url": "https://petowners.ca/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "always@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Animal Welfare Always",
+        "person_title": "Owner",
+        "source_url": "https://petowners.ca/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "animal.always@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Animal Welfare Always",
+        "person_title": "Owner",
+        "source_url": "https://petowners.ca/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "animal@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Animal Welfare Always",
+        "person_title": "Owner",
+        "source_url": "https://petowners.ca/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "animal_always@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Animal Welfare Always",
+        "person_title": "Owner",
+        "source_url": "https://petowners.ca/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "animala@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Animal Welfare Always",
+        "person_title": "Owner",
+        "source_url": "https://petowners.ca/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "canada@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Join Canada",
+        "person_title": "Owner",
+        "source_url": "https://petowners.ca",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "coletto@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Coletto",
+        "person_title": "Founder",
+        "source_url": "https://petowners.ca/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "d.coletto@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Coletto",
+        "person_title": "Founder",
+        "source_url": "https://petowners.ca/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "david.coletto@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Coletto",
+        "person_title": "Founder",
+        "source_url": "https://petowners.ca/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "david@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Coletto",
+        "person_title": "Founder",
+        "source_url": "https://petowners.ca/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "david_coletto@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Coletto",
+        "person_title": "Founder",
+        "source_url": "https://petowners.ca/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "davidc@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Coletto",
+        "person_title": "Founder",
+        "source_url": "https://petowners.ca/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "inquiries@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Partnership Inquiries",
+        "person_title": "Owner",
+        "source_url": "https://petowners.ca/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "j.canada@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Join Canada",
+        "person_title": "Owner",
+        "source_url": "https://petowners.ca",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "join.canada@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Join Canada",
+        "person_title": "Owner",
+        "source_url": "https://petowners.ca",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "join@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Join Canada",
+        "person_title": "Owner",
+        "source_url": "https://petowners.ca",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "join_canada@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Join Canada",
+        "person_title": "Owner",
+        "source_url": "https://petowners.ca",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "joinc@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Join Canada",
+        "person_title": "Owner",
+        "source_url": "https://petowners.ca",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "owners@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Pet Owners",
+        "person_title": "Owner",
+        "source_url": "https://petowners.ca/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "p.canada@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Pet Owners Canada",
+        "person_title": "Founder",
+        "source_url": "https://petowners.ca/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "p.inquiries@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Partnership Inquiries",
+        "person_title": "Owner",
+        "source_url": "https://petowners.ca/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "p.owners@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Pet Owners",
+        "person_title": "Owner",
+        "source_url": "https://petowners.ca/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "partnership.inquiries@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Partnership Inquiries",
+        "person_title": "Owner",
+        "source_url": "https://petowners.ca/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "partnership@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Partnership Inquiries",
+        "person_title": "Owner",
+        "source_url": "https://petowners.ca/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "partnership_inquiries@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Partnership Inquiries",
+        "person_title": "Owner",
+        "source_url": "https://petowners.ca/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "partnershipi@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Partnership Inquiries",
+        "person_title": "Owner",
+        "source_url": "https://petowners.ca/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "pet.canada@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Pet Owners Canada",
+        "person_title": "Founder",
+        "source_url": "https://petowners.ca/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "pet.owners@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Pet Owners",
+        "person_title": "Owner",
+        "source_url": "https://petowners.ca/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "pet@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Pet Owners",
+        "person_title": "Owner",
+        "source_url": "https://petowners.ca/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "pet_canada@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Pet Owners Canada",
+        "person_title": "Founder",
+        "source_url": "https://petowners.ca/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "pet_owners@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Pet Owners",
+        "person_title": "Owner",
+        "source_url": "https://petowners.ca/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "petc@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Pet Owners Canada",
+        "person_title": "Founder",
+        "source_url": "https://petowners.ca/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "peto@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Pet Owners",
+        "person_title": "Owner",
+        "source_url": "https://petowners.ca/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "reality@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Pet Reality",
+        "person_title": "Owner",
+        "source_url": "https://petowners.ca",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.reality@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Pet Reality",
+        "person_title": "Owner",
+        "source_url": "https://petowners.ca",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the.reality@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Pet Reality",
+        "person_title": "Owner",
+        "source_url": "https://petowners.ca",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Pet Reality",
+        "person_title": "Owner",
+        "source_url": "https://petowners.ca",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the_reality@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Pet Reality",
+        "person_title": "Owner",
+        "source_url": "https://petowners.ca",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ther@petowners.ca",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Pet Reality",
+        "person_title": "Owner",
+        "source_url": "https://petowners.ca",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://petowners.ca",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://petowners.ca/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://petowners.ca/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://petowners.ca/news?category=press-release",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://petowners.ca/about#team",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://petowners.ca/contact",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Pet Owners of Canada advocates for affordability, access to care, and fair choice. Member-funded. Evidence-based. Distinctly Canadian.",
+    "source_urls": [
+      "https://petowners.ca/contact",
+      "https://petowners.ca/about",
+      "https://petowners.ca/about#team"
+    ],
+    "reason": null,
+    "pages_fetched": 9
+  },
+  {
+    "company_domain": "geezusgg.xyz",
+    "company_name": "@geezusgg.xyz - In case you missed this gaming news \ud83d\udd79\ud83c\udfae : PlayAcclaim Showcase: A New Era of Legacy, Community, and Creative Power #gaming #gamingnews #revie",
+    "website": "https://geezusgg.xyz/2025/09/4568/playacclaim-showcase-a-new-era-of-legacy-community-and-creative-power/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://geezusgg.xyz/2025/09/4568/playacclaim-showcase-a-new-era-of-legacy-community-and-creative-power/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://geezusgg.xyz/2025/09/4568/playacclaim-showcase-a-new-era-of-legacy-community-and-creative-power/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://geezusgg.xyz/2025/09/4568/playacclaim-showcase-a-new-era-of-legacy-community-and-creative-power/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://geezusgg.xyz/2025/09/4568/playacclaim-showcase-a-new-era-of-legacy-community-and-creative-power/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://geezusgg.xyz/2025/09/4568/playacclaim-showcase-a-new-era-of-legacy-community-and-creative-power/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://geezusgg.xyz/about-2/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://geezusgg.xyz/2025/09/4568/playacclaim-showcase-a-new-era-of-legacy-community-and-creative-power/contact",
+        "action": "/wp-admin/admin-ajax.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://geezusgg.xyz/2025/09/4568/playacclaim-showcase-a-new-era-of-legacy-community-and-creative-power/contact-us",
+        "action": "/wp-admin/admin-ajax.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "On September 10th, 2025, the #PlayAcclaim Showcase didn\u2019t just unveil games\u2014it launched a movement. Titled \u201cWelcome to a New Era,\u201d the livestream marked a bold\u2026",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 10
+  },
+  {
+    "company_domain": "shopportalgames.com",
+    "company_name": "@trzewik.bsky.social - A fan asked on BGG where he can buy Horror Dice for Robinson Crusoe. We had 244 sets in our US warehouse. The page in our store was hidden. ",
+    "website": "https://shopportalgames.com/products/robinson-crusoe-horror-dice?utm_source=bluesky&utm_medium=social&utm_campaign=2026-12-16_horror-dice",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://shopportalgames.com/products/robinson-crusoe-horror-dice?utm_source=bluesky&utm_medium=social&utm_campaign=2026-12-16_horror-dice",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopportalgames.com/pages/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://shopportalgames.com/products/printing-press-preorder",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://shopportalgames.com/pages/contact-us",
+        "action": "/contact#contact_form",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "A set of 12 custom wooden dice to be used with Mystery Tales expansion or in Horror Mode scenarios when playing Robinson Crusoe: Adventures on the Cursed Island. The beautifully thematic artwork increases your immersion in the game. A description of the icons is written in the Mystery Tales rulebook",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 11
+  },
+  {
+    "company_domain": "luma.com",
+    "company_name": "@bandcontroller.bsky.social - TODAY we demo Band Controller live at the Nexus Technology Cup finals in Baton Rouge! \ud83c\udfc6 We're second up in the Open Track at the 9:50\u201311:30 ",
+    "website": "https://luma.com/f2zhqpc3",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "support@luma.com",
+        "confidence": "highest",
+        "source_url": "https://luma.com/f2zhqpc3",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "support@luma.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "o.track@luma.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Open Track",
+        "person_title": "Founder",
+        "source_url": "https://luma.com/f2zhqpc3",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "open.track@luma.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Open Track",
+        "person_title": "Founder",
+        "source_url": "https://luma.com/f2zhqpc3",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "open@luma.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Open Track",
+        "person_title": "Founder",
+        "source_url": "https://luma.com/f2zhqpc3",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "open_track@luma.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Open Track",
+        "person_title": "Founder",
+        "source_url": "https://luma.com/f2zhqpc3",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "opent@luma.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Open Track",
+        "person_title": "Founder",
+        "source_url": "https://luma.com/f2zhqpc3",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "track@luma.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Open Track",
+        "person_title": "Founder",
+        "source_url": "https://luma.com/f2zhqpc3",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://luma.com/f2zhqpc3",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://luma.com/f2zhqpc3/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://luma.com/f2zhqpc3/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://luma.com/f2zhqpc3/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://luma.com/f2zhqpc3/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://luma.com/f2zhqpc3/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://luma.com/f2zhqpc3/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Two days of innovation. $150,000 in awards. One milestone celebration.\nJoin Nexus Louisiana for the Nexus Technology Cup Finals, a statewide technology\u2026",
+    "source_urls": [
+      "https://luma.com/f2zhqpc3",
+      "https://luma.com/f2zhqpc3/contact",
+      "https://luma.com/f2zhqpc3/contact-us",
+      "https://luma.com/f2zhqpc3/contactus",
+      "https://luma.com/f2zhqpc3/about",
+      "https://luma.com/f2zhqpc3/about-us",
+      "https://luma.com/f2zhqpc3/team"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 7
+  },
+  {
+    "company_domain": "booksirens.com",
+    "company_name": "@pethrisart.bsky.social - Hello everyone! ARC sign-ups for Misdelivered are now live. If you're looking for an adult fantasy novel with beautiful illustrations, flyin",
+    "website": "https://booksirens.com/book/IRPFBHT/PK0SFZH",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [
+      {
+        "address": "d.garg@booksirens.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Dhruv Garg",
+        "person_title": "Founder",
+        "source_url": "https://booksirens.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "dhruv.garg@booksirens.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Dhruv Garg",
+        "person_title": "Founder",
+        "source_url": "https://booksirens.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "dhruv@booksirens.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Dhruv Garg",
+        "person_title": "Founder",
+        "source_url": "https://booksirens.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "dhruv_garg@booksirens.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Dhruv Garg",
+        "person_title": "Founder",
+        "source_url": "https://booksirens.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "dhruvg@booksirens.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Dhruv Garg",
+        "person_title": "Founder",
+        "source_url": "https://booksirens.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "garg@booksirens.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Dhruv Garg",
+        "person_title": "Founder",
+        "source_url": "https://booksirens.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://booksirens.com/book/IRPFBHT/PK0SFZH",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://booksirens.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Join the review team for Misdelivered. Read it for free before the rest of the       world does. Share your honest review. Discover hundreds of other books in your favorite genres.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 10
+  },
+  {
+    "company_domain": "theoasisbbs.com",
+    "company_name": "@theoasisbbs.bsky.social - AGS for THEA1200 Expands Gaming Beyond the Built-In Classics #Amiga #THEA1200 #AmigaGameSelector #AGS #Retro32 #RetroGamesLtd #Amiberry #Com",
+    "website": "https://theoasisbbs.com/ags-for-thea1200-expands-gaming-beyond-the-built-in-classics/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [
+      {
+        "address": "oasis@theoasisbbs.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Oasis",
+        "person_title": "Founder",
+        "source_url": "https://theoasisbbs.com/ags-for-thea1200-expands-gaming-beyond-the-built-in-classics/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.oasis@theoasisbbs.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Oasis",
+        "person_title": "Founder",
+        "source_url": "https://theoasisbbs.com/ags-for-thea1200-expands-gaming-beyond-the-built-in-classics/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the.oasis@theoasisbbs.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Oasis",
+        "person_title": "Founder",
+        "source_url": "https://theoasisbbs.com/ags-for-thea1200-expands-gaming-beyond-the-built-in-classics/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the@theoasisbbs.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Oasis",
+        "person_title": "Founder",
+        "source_url": "https://theoasisbbs.com/ags-for-thea1200-expands-gaming-beyond-the-built-in-classics/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "the_oasis@theoasisbbs.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Oasis",
+        "person_title": "Founder",
+        "source_url": "https://theoasisbbs.com/ags-for-thea1200-expands-gaming-beyond-the-built-in-classics/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "theo@theoasisbbs.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "The Oasis",
+        "person_title": "Founder",
+        "source_url": "https://theoasisbbs.com/ags-for-thea1200-expands-gaming-beyond-the-built-in-classics/about",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://theoasisbbs.com/ags-for-thea1200-expands-gaming-beyond-the-built-in-classics/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://theoasisbbs.com/ags-for-thea1200-expands-gaming-beyond-the-built-in-classics/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://theoasisbbs.com/ags-for-thea1200-expands-gaming-beyond-the-built-in-classics/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://theoasisbbs.com/ags-for-thea1200-expands-gaming-beyond-the-built-in-classics/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://theoasisbbs.com/about/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://theoasisbbs.com/contact-us/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://theoasisbbs.com/ags-for-thea1200-expands-gaming-beyond-the-built-in-classics/contact",
+        "action": "/contact-us/#wpcf7-f31523-p31520-o1",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://theoasisbbs.com/ags-for-thea1200-expands-gaming-beyond-the-built-in-classics/contact-us",
+        "action": "/contact-us/#wpcf7-f31523-p31520-o1",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://theoasisbbs.com/contact-us/",
+        "action": "/contact-us/#wpcf7-f31523-p31520-o1",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      }
+    ],
+    "company_summary": "AGS for THEA1200 expands the new Amiga recreation\u2019s gaming library, with USB loading instructions and an important launch-day limitation.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 11
+  },
+  {
+    "company_domain": "myhockeyrankings.com",
+    "company_name": "@myhockeyrankings.bsky.social - Week 12 Rankings are live! This week we added 23,622 (!) new results. We now have more than 244,000 scores in the system, and 22,376 teams h",
+    "website": "https://myhockeyrankings.com/news?b=4519",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://myhockeyrankings.com/news?b=4519",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myhockeyrankings.com/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://myhockeyrankings.com/about",
+        "page_type": "about",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-28"
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Your browser is not supported.  Please use a newer browser for the full MHR experience.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 9
+  },
+  {
+    "company_domain": "baal2027.com",
+    "company_name": "@livunienglish.bsky.social - The annual British Association for Applied Linguistics (BAAL) conference is coming to the Department of English, University of Liverpool, 1-",
+    "website": "https://www.baal2027.com/home",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://www.baal2027.com/home",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.baal2027.com/about/baal",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.baal2027.com/about/committees",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.baal2027.com/about/venue",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Important dates",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 12
+  },
+  {
+    "company_domain": "psychicscience.org",
+    "company_name": "@psychicscience.bsky.social - Today our featured Psychic Science page is a brand new interactive web app and something I have sought to achieve for many years. Unlike oth",
+    "website": "https://psychicscience.org/astrochart",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://psychicscience.org/astrochart",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://psychicscience.org/About",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://psychicscience.org/Contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Get your detailed instant astrological analysis, personalized birth chart interpretation, and live daily transit forecasts.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 11
+  },
+  {
+    "company_domain": "caee.org.uk",
+    "company_name": "@caepsomewell.bsky.social - Introducing ROOTS: Connected Support \ud83c\udf31 Nine local organisations are working together so advice & support with money worries is easier to fin",
+    "website": "https://caee.org.uk/get-advice/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://caee.org.uk/get-advice/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://caee.org.uk/get-advice/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://caee.org.uk/get-advice/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://caee.org.uk/get-advice/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://caee.org.uk/get-advice/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://caee.org.uk/about-us/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://caee.org.uk/about-us/where-to-find-us/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://caee.org.uk/about-us/mental-health/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://caee.org.uk/get-advice/contact",
+        "action": "/contact-us/",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://caee.org.uk/get-advice/contact-us",
+        "action": "/contact-us/",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": true
+      }
+    ],
+    "company_summary": "Get advice from Citizens Advice Epsom & Ewell. Free & Confidential. By Phone, Online, or Visit Us at the Old Town Hall, The Parade, Epsom.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 12
+  },
+  {
+    "company_domain": "builtbybit.com",
+    "company_name": "@cubrixstudio.bsky.social - \ud83c\udfe0 HUGE UPDATE for Houses Pack \u2013 3,200 Assets! Build better Minecraft homes, villages and worlds with thousands of detailed assets. The updat",
+    "website": "https://builtbybit.com/resources/houses-pack-3-200-assets.82145/",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "http_403",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "hastings.gov.uk",
+    "company_name": "@hastingsbc.bsky.social - To see what you can put in your food waste caddy and how food waste recycling works, visit our website - https://www.hastings.gov.uk/waste_r",
+    "website": "https://www.hastings.gov.uk/waste_recycling/food-waste",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://www.hastings.gov.uk/waste_recycling/food-waste",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Every council in England now has to carry out weekly food waste collections from households. This is a new legal requirement by the Government.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "perfectly-nintendo.com",
+    "company_name": "@perfectly-nintendo.com - Dead by Daylight: Live Balance Update now live; brings game balance adjustments www.perfectly-nintendo.com/dead-by-dayl...",
+    "website": "https://www.perfectly-nintendo.com/dead-by-daylight-switch-software-updates/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [
+      {
+        "address": "action@perfectly-nintendo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Corrective Action",
+        "person_title": "Owner",
+        "source_url": "https://www.perfectly-nintendo.com/dead-by-daylight-switch-software-updates/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "c.action@perfectly-nintendo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Corrective Action",
+        "person_title": "Owner",
+        "source_url": "https://www.perfectly-nintendo.com/dead-by-daylight-switch-software-updates/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "corrective.action@perfectly-nintendo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Corrective Action",
+        "person_title": "Owner",
+        "source_url": "https://www.perfectly-nintendo.com/dead-by-daylight-switch-software-updates/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "corrective@perfectly-nintendo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Corrective Action",
+        "person_title": "Owner",
+        "source_url": "https://www.perfectly-nintendo.com/dead-by-daylight-switch-software-updates/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "corrective_action@perfectly-nintendo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Corrective Action",
+        "person_title": "Owner",
+        "source_url": "https://www.perfectly-nintendo.com/dead-by-daylight-switch-software-updates/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "correctivea@perfectly-nintendo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Corrective Action",
+        "person_title": "Owner",
+        "source_url": "https://www.perfectly-nintendo.com/dead-by-daylight-switch-software-updates/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "nintendo@perfectly-nintendo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Perfectly Nintendo",
+        "person_title": "Founder",
+        "source_url": "https://www.perfectly-nintendo.com/dead-by-daylight-switch-software-updates/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "p.nintendo@perfectly-nintendo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Perfectly Nintendo",
+        "person_title": "Founder",
+        "source_url": "https://www.perfectly-nintendo.com/dead-by-daylight-switch-software-updates/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "perfectly.nintendo@perfectly-nintendo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Perfectly Nintendo",
+        "person_title": "Founder",
+        "source_url": "https://www.perfectly-nintendo.com/dead-by-daylight-switch-software-updates/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "perfectly@perfectly-nintendo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Perfectly Nintendo",
+        "person_title": "Founder",
+        "source_url": "https://www.perfectly-nintendo.com/dead-by-daylight-switch-software-updates/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "perfectly_nintendo@perfectly-nintendo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Perfectly Nintendo",
+        "person_title": "Founder",
+        "source_url": "https://www.perfectly-nintendo.com/dead-by-daylight-switch-software-updates/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "perfectlyn@perfectly-nintendo.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Perfectly Nintendo",
+        "person_title": "Founder",
+        "source_url": "https://www.perfectly-nintendo.com/dead-by-daylight-switch-software-updates/team",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://www.perfectly-nintendo.com/dead-by-daylight-switch-software-updates/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.perfectly-nintendo.com/dead-by-daylight-switch-software-updates/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.perfectly-nintendo.com/dead-by-daylight-switch-software-updates/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.perfectly-nintendo.com/japanese-sales-media-create-famitsu-dengeki/",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.perfectly-nintendo.com/we-need-your-support/",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.perfectly-nintendo.com/contact/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Check out all the updates for Dead by Daylight on Nintendo Switch!",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 12
+  },
+  {
+    "company_domain": "starbriefnews.com",
+    "company_name": "@starbrief.bsky.social - Cameron Diaz's Bad Day debuted at No. 1 on Netflix's English film list with 23.5M views in its first three days, which What's on Netflix cal",
+    "website": "https://starbriefnews.com/cameron-diaz-bad-day",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://starbriefnews.com/cameron-diaz-bad-day",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://starbriefnews.com/about/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://starbriefnews.com/stranger-things-filming-locations-georgia",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://starbriefnews.com/contact/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://starbriefnews.com/contact/",
+        "action": "/api/contact",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Cameron Diaz Bad Day opened at No. 1 on Netflix with 23.5M views. The cast, the plot, where it was filmed, how its debut compares and what Diaz has next.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 12
+  }
+]
