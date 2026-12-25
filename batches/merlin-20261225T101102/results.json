@@ -1,0 +1,1267 @@
+[
+  {
+    "company_domain": "tsboi.ai",
+    "company_name": "@tsboi.ai - Asana Health is now live on tsboi.ai. The Kingston practice offers physiotherapy, sports therapy and rehabilitation, for people of all ages ",
+    "website": "https://tsboi.ai/hub/asana-health",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_content_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "chch.com",
+    "company_name": "@morninglive.bsky.social - 'Twas the Night Before' Christmas and the acrobats were stirring! Cirque Du Soleil's new festive production is on now in Toronto. WATCH FULL",
+    "website": "https://www.chch.com/morning-live/twas-the-night-before-the-circus-with-cirque-du-soleil/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "contact@support.chch.com",
+        "confidence": "highest",
+        "source_url": "https://www.chch.com/contact-us/",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-15",
+        "context_snippet": "For general inquiries, please contact us at: contact@support.chch.com . For news tips, story requests, and press releases, pleas"
+      },
+      {
+        "address": "greg.obrien@chch.com",
+        "confidence": "highest",
+        "source_url": "https://www.chch.com/about-us/chch-news-ethics-and-editorial-practices/",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-06",
+        "context_snippet": "ips@chch.com ; 905-522-1101 Greg O\u2019Brien, news director: greg.obrien@chch.com Make us a preferred source on Google Share"
+      },
+      {
+        "address": "tips@chch.com",
+        "confidence": "highest",
+        "source_url": "https://www.chch.com/contact-us/",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-15",
+        "context_snippet": "s, story requests, and press releases, please email us at: tips@chch.com . Please provide your name, email address, phone number and"
+      }
+    ],
+    "role_emails": [
+      "contact@support.chch.com",
+      "greg.obrien@chch.com",
+      "tips@chch.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "n.paulo@chch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Nadine Paulo",
+        "person_title": "Founder",
+        "source_url": "https://www.chch.com/morning-live-categories/out-and-about/",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-24"
+      },
+      {
+        "address": "nadine.paulo@chch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Nadine Paulo",
+        "person_title": "Founder",
+        "source_url": "https://www.chch.com/morning-live-categories/out-and-about/",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-24"
+      },
+      {
+        "address": "nadine@chch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Nadine Paulo",
+        "person_title": "Founder",
+        "source_url": "https://www.chch.com/morning-live-categories/out-and-about/",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-24"
+      },
+      {
+        "address": "nadine_paulo@chch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Nadine Paulo",
+        "person_title": "Founder",
+        "source_url": "https://www.chch.com/morning-live-categories/out-and-about/",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-24"
+      },
+      {
+        "address": "nadinep@chch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Nadine Paulo",
+        "person_title": "Founder",
+        "source_url": "https://www.chch.com/morning-live-categories/out-and-about/",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-24"
+      },
+      {
+        "address": "paulo@chch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Nadine Paulo",
+        "person_title": "Founder",
+        "source_url": "https://www.chch.com/morning-live-categories/out-and-about/",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-24"
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://www.chch.com/morning-live/twas-the-night-before-the-circus-with-cirque-du-soleil/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-19"
+      },
+      {
+        "url": "https://www.chch.com/morning-live-categories/out-and-about/",
+        "page_type": "about",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-24"
+      },
+      {
+        "url": "https://www.chch.com/about-us/",
+        "page_type": "about",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-06"
+      },
+      {
+        "url": "https://www.chch.com/contact-us/",
+        "page_type": "contact",
+        "source_type": "archived",
+        "snapshot_date": "2026-10-15"
+      },
+      {
+        "url": "https://www.chch.com/author/newsstaff/",
+        "page_type": "team",
+        "source_type": "archived",
+        "snapshot_date": "2026-05-18"
+      },
+      {
+        "url": "https://www.chch.com/morning-live/discover-pet-country-markets-new-location-in-burlington/",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-16"
+      },
+      {
+        "url": "https://www.chch.com/about-us/chch-news-ethics-and-editorial-practices/",
+        "page_type": "about",
+        "source_type": "archived",
+        "snapshot_date": "2026-12-06"
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "'Twas the Night Before is Cirque Du Soleil's first Christmas show. Emily Vukovic headed to Toronto's Meridian Hall for a preview of the acrobatic filled show. 'Twas the Night Before' is on now through January 2nd so get your tickets now!",
+    "source_urls": [
+      "https://www.chch.com/contact-us/",
+      "https://www.chch.com/about-us/chch-news-ethics-and-editorial-practices/"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 13
+  },
+  {
+    "company_domain": "michaelstipe.com",
+    "company_name": "@teko.bsky.social - Michael Stipe (from R.E.M.) just launched his own website, and gloriously, it looks like he coded it himself. A thing of beauty. michaelstip",
+    "website": "https://michaelstipe.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://michaelstipe.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "delta.chat",
+    "company_name": "@delta.chat - @leanderlindahl oh sure, and thanks a loooot for all your promotion and care work, much appreciated \u2763\ufe0f We are in the middle of new-releases ",
+    "website": "https://delta.chat/en/2026-11-11-fosdem27-and-community-days",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://delta.chat/en/2026-11-11-fosdem27-and-community-days",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Calling chatmail, Delta Chat and webxdc hackers and communities! FOSDEM happens in Brussels on 30 and 31 January 2027, and together with our friends from XMPP and Matrix we are co-organizing the De...",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "radiosparx.com",
+    "company_name": "@musicamag.bsky.social - Our KIDZ-ZONE Xmas track \"Santa Got Ops\" by JAY STACK BEATS is MEGA. Listen here:- www.radiosparx.com/music/archiv... & it's on our last XMA",
+    "website": "https://www.radiosparx.com/music/archive/Hip-Hop/Trap/Santa-Got-Ops/1371325",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [
+      {
+        "address": "airport@radiosparx.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Barajas Airport",
+        "person_title": "Owner",
+        "source_url": "https://www.radiosparx.com/music/about/clients/default.cfm",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "b.airport@radiosparx.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Barajas Airport",
+        "person_title": "Owner",
+        "source_url": "https://www.radiosparx.com/music/about/clients/default.cfm",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "barajas.airport@radiosparx.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Barajas Airport",
+        "person_title": "Owner",
+        "source_url": "https://www.radiosparx.com/music/about/clients/default.cfm",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "barajas@radiosparx.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Barajas Airport",
+        "person_title": "Owner",
+        "source_url": "https://www.radiosparx.com/music/about/clients/default.cfm",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "barajas_airport@radiosparx.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Barajas Airport",
+        "person_title": "Owner",
+        "source_url": "https://www.radiosparx.com/music/about/clients/default.cfm",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "barajasa@radiosparx.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Barajas Airport",
+        "person_title": "Owner",
+        "source_url": "https://www.radiosparx.com/music/about/clients/default.cfm",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "duncan@radiosparx.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Joe Duncan",
+        "person_title": "Founder",
+        "source_url": "https://www.radiosparx.com/music/about/clients/default.cfm",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "j.duncan@radiosparx.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Joe Duncan",
+        "person_title": "Founder",
+        "source_url": "https://www.radiosparx.com/music/about/clients/default.cfm",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "joe.duncan@radiosparx.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Joe Duncan",
+        "person_title": "Founder",
+        "source_url": "https://www.radiosparx.com/music/about/clients/default.cfm",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "joe@radiosparx.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Joe Duncan",
+        "person_title": "Founder",
+        "source_url": "https://www.radiosparx.com/music/about/clients/default.cfm",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "joe_duncan@radiosparx.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Joe Duncan",
+        "person_title": "Founder",
+        "source_url": "https://www.radiosparx.com/music/about/clients/default.cfm",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "joed@radiosparx.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Joe Duncan",
+        "person_title": "Founder",
+        "source_url": "https://www.radiosparx.com/music/about/clients/default.cfm",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://www.radiosparx.com/music/archive/Hip-Hop/Trap/Santa-Got-Ops/1371325",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.radiosparx.com/music/about/default.cfm",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.radiosparx.com/music/about/clients/default.cfm",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.radiosparx.com/music/module/socialmedia/blog/article/list.cfm/startrow.1",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Santa Got Ops, Hip Hop Music, Trap, Music for shops, restaurants, lounges, stores, chains, hotels, airlines, on-hold phone systems, and more.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 12
+  },
+  {
+    "company_domain": "pantaloon.io",
+    "company_name": "@pantaloon.io - Our final Bold & Bizarre Games Bulletin of 2026 is now live, featuring notable interactive oddities from @wenapclub.bsky.social @strangescaf",
+    "website": "https://www.pantaloon.io/news/bold-and-bizarre-games-bulletin-december-2026/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "hello@pantaloon.io",
+        "confidence": "highest",
+        "source_url": "https://www.pantaloon.io/news/bold-and-bizarre-games-bulletin-december-2026/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "press@pantaloon.io",
+        "confidence": "highest",
+        "source_url": "https://www.pantaloon.io/press-portal/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "cy Policy This form needs JavaScript. You can also email press@pantaloon.io with the same details. Rejoice! Pending a quick ap"
+      }
+    ],
+    "role_emails": [
+      "hello@pantaloon.io",
+      "press@pantaloon.io"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://www.pantaloon.io/news/bold-and-bizarre-games-bulletin-december-2026/",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.pantaloon.io/press-portal/",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://www.pantaloon.io/press-portal/",
+        "action": "mailto:press@pantaloon.io",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Five bold and bizarre indie games for December 2026, including Quest Quest, Don't Fret and Something is Wrong with the Library, plus a Christmas giveaway.",
+    "source_urls": [
+      "https://www.pantaloon.io/news/bold-and-bizarre-games-bulletin-december-2026/",
+      "https://www.pantaloon.io/press-portal/"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "madrinas.com",
+    "company_name": "@dontfightducks.bsky.social - I'm excited to finally announce that Madrinas is collabing with Tomb Raider for a limited edition collectors box featuring Orange Mocha Prot",
+    "website": "https://madrinas.com/products/tomb-raider-collectors-box",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "support@madrinas.com",
+        "confidence": "highest",
+        "source_url": "https://madrinas.com/products/tomb-raider-collectors-box",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "support@madrinas.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://madrinas.com/products/tomb-raider-collectors-box",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://madrinas.com/products/tomb-raider-collectors-box/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://madrinas.com/products/tomb-raider-collectors-box/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://madrinas.com/products/tomb-raider-collectors-box/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://madrinas.com/products/tomb-raider-collectors-box/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://madrinas.com/products/tomb-raider-collectors-box/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://madrinas.com/products/tomb-raider-collectors-box/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://madrinas.com/pages/about-madrinas",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Venture into the world of Tomb Raider with the MADRINAS Limited Edition Collector\u2019s Box. Inspired by Lara Croft\u2019s legendary expeditions and relentless pursuit of ancient secrets, this limited-run drop pairs a bold Chocolate Orange Cold Brew + Protein with an exclusive Tomb Raider shaker built for yo",
+    "source_urls": [
+      "https://madrinas.com/products/tomb-raider-collectors-box",
+      "https://madrinas.com/products/tomb-raider-collectors-box/contact",
+      "https://madrinas.com/products/tomb-raider-collectors-box/contact-us",
+      "https://madrinas.com/products/tomb-raider-collectors-box/contactus",
+      "https://madrinas.com/products/tomb-raider-collectors-box/about",
+      "https://madrinas.com/products/tomb-raider-collectors-box/about-us",
+      "https://madrinas.com/products/tomb-raider-collectors-box/team",
+      "https://madrinas.com/pages/about-madrinas"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "talkingclimate.ca",
+    "company_name": "@katharinehayhoe.com - Global warming describes what's happening to our planet. But \"global weirding\" often better describes what we're experiencing in our own bac",
+    "website": "https://talkingclimate.ca/p/live-with-katharine-hayhoe-and-sammy",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "identity_content_mismatch",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "thecockpit.org.uk",
+    "company_name": "@claresummerskill.bsky.social - I am BEYOND EXCITED to announce the next 'These are the Days!' show on March 14th, 2027 at The Cockpit, London - celebrating International W",
+    "website": "https://www.thecockpit.org.uk/.../these_are_the_days..",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "http_403",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "anicatalog.com",
+    "company_name": "@anicatalog.com - AniCatalog v0.6 is live! Browse free, legal anime on YouTube (Muse, Ani-One & more). Now with a 15-language UI switcher, new channels, and f",
+    "website": "https://anicatalog.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://anicatalog.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Discover officially licensed free anime series, movies, and OVAs watchable on YouTube in your region, ranked by score.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "gamesradar.com",
+    "company_name": "@feed.igeek.gamer-geek-news.com.ap.brid.gy - \ud83c\udfae **Where to buy PS5 and PS5 Pro this holiday season, last-minute restocks across the US and UK** PS5 and PS5 Pro restocks are in short supp",
+    "website": "https://www.gamesradar.com/live/news/ps5-and-ps5-pro-restock-live-tracker-dec-week-3/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "contactus@gamesradar.com",
+        "confidence": "high",
+        "source_url": "https://www.gamesradar.com/about-gamesradar/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "ontact us For general enquiries, please send an email to contactus@gamesradar.com . For all sales enquiries, please contact Tom Parkinson (to"
+      }
+    ],
+    "role_emails": [
+      "contactus@gamesradar.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "baker@gamesradar.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tabitha Baker",
+        "person_title": null,
+        "source_url": "https://www.gamesradar.com/live/news/ps5-and-ps5-pro-restock-live-tracker-dec-week-3/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "daly@gamesradar.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "James Daly",
+        "person_title": null,
+        "source_url": "https://www.gamesradar.com/games/fighting/invincible-vs-developer-isnt-worried-about-all-the-great-tag-team-fighting-games-out-there-i-love-fighting-games-so-the-more-the-merrier/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "j.daly@gamesradar.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "James Daly",
+        "person_title": null,
+        "source_url": "https://www.gamesradar.com/games/fighting/invincible-vs-developer-isnt-worried-about-all-the-great-tag-team-fighting-games-out-there-i-love-fighting-games-so-the-more-the-merrier/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "james.daly@gamesradar.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "James Daly",
+        "person_title": null,
+        "source_url": "https://www.gamesradar.com/games/fighting/invincible-vs-developer-isnt-worried-about-all-the-great-tag-team-fighting-games-out-there-i-love-fighting-games-so-the-more-the-merrier/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "james@gamesradar.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "James Daly",
+        "person_title": null,
+        "source_url": "https://www.gamesradar.com/games/fighting/invincible-vs-developer-isnt-worried-about-all-the-great-tag-team-fighting-games-out-there-i-love-fighting-games-so-the-more-the-merrier/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "james_daly@gamesradar.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "James Daly",
+        "person_title": null,
+        "source_url": "https://www.gamesradar.com/games/fighting/invincible-vs-developer-isnt-worried-about-all-the-great-tag-team-fighting-games-out-there-i-love-fighting-games-so-the-more-the-merrier/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "jamesd@gamesradar.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "James Daly",
+        "person_title": null,
+        "source_url": "https://www.gamesradar.com/games/fighting/invincible-vs-developer-isnt-worried-about-all-the-great-tag-team-fighting-games-out-there-i-love-fighting-games-so-the-more-the-merrier/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.wars@gamesradar.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Star Wars",
+        "person_title": "Ceo",
+        "source_url": "https://www.gamesradar.com/games/fighting/invincible-vs-developer-isnt-worried-about-all-the-great-tag-team-fighting-games-out-there-i-love-fighting-games-so-the-more-the-merrier/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "star.wars@gamesradar.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Star Wars",
+        "person_title": "Ceo",
+        "source_url": "https://www.gamesradar.com/games/fighting/invincible-vs-developer-isnt-worried-about-all-the-great-tag-team-fighting-games-out-there-i-love-fighting-games-so-the-more-the-merrier/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "star@gamesradar.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Star Wars",
+        "person_title": "Ceo",
+        "source_url": "https://www.gamesradar.com/games/fighting/invincible-vs-developer-isnt-worried-about-all-the-great-tag-team-fighting-games-out-there-i-love-fighting-games-so-the-more-the-merrier/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "star_wars@gamesradar.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Star Wars",
+        "person_title": "Ceo",
+        "source_url": "https://www.gamesradar.com/games/fighting/invincible-vs-developer-isnt-worried-about-all-the-great-tag-team-fighting-games-out-there-i-love-fighting-games-so-the-more-the-merrier/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "starw@gamesradar.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Star Wars",
+        "person_title": "Ceo",
+        "source_url": "https://www.gamesradar.com/games/fighting/invincible-vs-developer-isnt-worried-about-all-the-great-tag-team-fighting-games-out-there-i-love-fighting-games-so-the-more-the-merrier/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.baker@gamesradar.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tabitha Baker",
+        "person_title": null,
+        "source_url": "https://www.gamesradar.com/live/news/ps5-and-ps5-pro-restock-live-tracker-dec-week-3/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tabitha.baker@gamesradar.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tabitha Baker",
+        "person_title": null,
+        "source_url": "https://www.gamesradar.com/live/news/ps5-and-ps5-pro-restock-live-tracker-dec-week-3/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tabitha@gamesradar.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tabitha Baker",
+        "person_title": null,
+        "source_url": "https://www.gamesradar.com/live/news/ps5-and-ps5-pro-restock-live-tracker-dec-week-3/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tabitha_baker@gamesradar.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tabitha Baker",
+        "person_title": null,
+        "source_url": "https://www.gamesradar.com/live/news/ps5-and-ps5-pro-restock-live-tracker-dec-week-3/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tabithab@gamesradar.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tabitha Baker",
+        "person_title": null,
+        "source_url": "https://www.gamesradar.com/live/news/ps5-and-ps5-pro-restock-live-tracker-dec-week-3/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "wars@gamesradar.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Star Wars",
+        "person_title": "Ceo",
+        "source_url": "https://www.gamesradar.com/games/fighting/invincible-vs-developer-isnt-worried-about-all-the-great-tag-team-fighting-games-out-there-i-love-fighting-games-so-the-more-the-merrier/",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://www.gamesradar.com/live/news/ps5-and-ps5-pro-restock-live-tracker-dec-week-3/",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.gamesradar.com/about-gamesradar/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.gamesradar.com/about-gamesradar/#section-affiliate-advertising-disclosure",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.gamesradar.com/games/fighting/invincible-vs-developer-isnt-worried-about-all-the-great-tag-team-fighting-games-out-there-i-love-fighting-games-so-the-more-the-merrier/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "PS5 and PS5 Pro restocks are in short supply this holiday season, we're tracking all the latest drops live.",
+    "source_urls": [
+      "https://www.gamesradar.com/about-gamesradar/",
+      "https://www.gamesradar.com/about-gamesradar/#section-affiliate-advertising-disclosure"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 10
+  },
+  {
+    "company_domain": "ms.now",
+    "company_name": "@ms.now - LIVE NOW: Commerce Secretary Howard Lutnick testifies before the Senate on Nvidia chip exports. READ MORE HERE: www.ms.now/liveblog/how... W",
+    "website": "https://www.ms.now/liveblog/howard-lutnick-senate-hearing-nvidia-china-live-updates",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "msnowinfo@ms.now",
+        "confidence": "highest",
+        "source_url": "https://www.ms.now/liveblog/howard-lutnick-senate-hearing-nvidia-china-live-updates/contact-us",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "rt an error To share feedback or a comment, please email msnowinfo@ms.now . More articles Oklahoma man charged with mail"
+      },
+      {
+        "address": "msnowpress@ms.now",
+        "confidence": "highest",
+        "source_url": "https://www.ms.now/liveblog/howard-lutnick-senate-hearing-nvidia-china-live-updates/contact-us",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "Press inquiries For press inquiries, please e-mail msnowpress@ms.now . All legal notices should be sent by mail to: If you"
+      }
+    ],
+    "role_emails": [
+      "msnowinfo@ms.now",
+      "msnowpress@ms.now"
+    ],
+    "email_candidates": [
+      {
+        "address": "a.huang@ms.now",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Alice Huang",
+        "person_title": "Ceo",
+        "source_url": "https://www.ms.now/liveblog/howard-lutnick-senate-hearing-nvidia-china-live-updates",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "alice.huang@ms.now",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Alice Huang",
+        "person_title": "Ceo",
+        "source_url": "https://www.ms.now/liveblog/howard-lutnick-senate-hearing-nvidia-china-live-updates",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "alice@ms.now",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Alice Huang",
+        "person_title": "Ceo",
+        "source_url": "https://www.ms.now/liveblog/howard-lutnick-senate-hearing-nvidia-china-live-updates",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "alice_huang@ms.now",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Alice Huang",
+        "person_title": "Ceo",
+        "source_url": "https://www.ms.now/liveblog/howard-lutnick-senate-hearing-nvidia-china-live-updates",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "aliceh@ms.now",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Alice Huang",
+        "person_title": "Ceo",
+        "source_url": "https://www.ms.now/liveblog/howard-lutnick-senate-hearing-nvidia-china-live-updates",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "d.trump@ms.now",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Donald Trump",
+        "person_title": "Ceo",
+        "source_url": "https://www.ms.now/liveblog/howard-lutnick-senate-hearing-nvidia-china-live-updates",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "donald.trump@ms.now",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Donald Trump",
+        "person_title": "Ceo",
+        "source_url": "https://www.ms.now/liveblog/howard-lutnick-senate-hearing-nvidia-china-live-updates",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "donald@ms.now",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Donald Trump",
+        "person_title": "Ceo",
+        "source_url": "https://www.ms.now/liveblog/howard-lutnick-senate-hearing-nvidia-china-live-updates",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "donald_trump@ms.now",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Donald Trump",
+        "person_title": "Ceo",
+        "source_url": "https://www.ms.now/liveblog/howard-lutnick-senate-hearing-nvidia-china-live-updates",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "donaldt@ms.now",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Donald Trump",
+        "person_title": "Ceo",
+        "source_url": "https://www.ms.now/liveblog/howard-lutnick-senate-hearing-nvidia-china-live-updates",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "huang@ms.now",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Alice Huang",
+        "person_title": "Ceo",
+        "source_url": "https://www.ms.now/liveblog/howard-lutnick-senate-hearing-nvidia-china-live-updates",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "trump@ms.now",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Donald Trump",
+        "person_title": "Ceo",
+        "source_url": "https://www.ms.now/liveblog/howard-lutnick-senate-hearing-nvidia-china-live-updates",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://www.ms.now/liveblog/howard-lutnick-senate-hearing-nvidia-china-live-updates",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.ms.now/liveblog/howard-lutnick-senate-hearing-nvidia-china-live-updates/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.ms.now/liveblog/howard-lutnick-senate-hearing-nvidia-china-live-updates/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.ms.now/liveblog/howard-lutnick-senate-hearing-nvidia-china-live-updates/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.ms.now/msnow/msnbccom-digital-contacts-rcna53317",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "http://ms.now/contact-us-n1301857",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Follow live updates and reaction to Howard Lutnick\u2019s Senate testimony on the Nvidia scandal, including anticipated indictments and calls for his resignation.",
+    "source_urls": [
+      "https://www.ms.now/liveblog/howard-lutnick-senate-hearing-nvidia-china-live-updates/contact-us",
+      "http://ms.now/contact-us-n1301857"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 9
+  },
+  {
+    "company_domain": "appstorestatistics.com",
+    "company_name": "@allphotobangkok.bsky.social - iOS dev is easy; organic growth isn't. I built an AI agent using real App Store data for keyword research, competitor analysis, ASO & growth",
+    "website": "https://appstorestatistics.com/aso-tools/aso-ai-agent",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "office@appstorestatistics.com",
+        "confidence": "high",
+        "source_url": "https://appstorestatistics.com/press",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "support@appstorestatistics.com",
+        "confidence": "high",
+        "source_url": "https://appstorestatistics.com/aso-tools/aso-ai-agent",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "office@appstorestatistics.com",
+      "support@appstorestatistics.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://appstorestatistics.com/aso-tools/aso-ai-agent",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://appstorestatistics.com/aso-tools/aso-ai-agent/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://appstorestatistics.com/aso-tools/aso-ai-agent/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://appstorestatistics.com/aso-tools/aso-ai-agent/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://appstorestatistics.com/aso-tools/aso-ai-agent/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://appstorestatistics.com/aso-tools/aso-ai-agent/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://appstorestatistics.com/aso-tools/aso-ai-agent/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://appstorestatistics.com/press",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Grow your iOS app with an AI ASO agent. Automate keyword research, optimize App Store metadata, analyze competitors and build organic app marketing strategies.",
+    "source_urls": [
+      "https://appstorestatistics.com/aso-tools/aso-ai-agent",
+      "https://appstorestatistics.com/press"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "muz.lc",
+    "company_name": "@owlscreamrecords.bsky.social - \ud83d\udc7d The new indie dance banger \"Alien Sex\" by Focus 29 is out now! Analog drum machines, hardware synths, and live guitars tell the story of a",
+    "website": "https://muz.lc/focus29aliensex",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://muz.lc/focus29aliensex",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Listen, download or stream Alien Sex now!",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "medsci.ox.ac.uk",
+    "company_name": "@medsci.ox.ac.uk - \u2728 Day 1 of our 5 Days of Christmas research highlights! We are celebrating the vital contribution of the Million Women Study, which has help",
+    "website": "https://www.medsci.ox.ac.uk/news/worlds-largest-study-of-womens-30-years",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [
+      {
+        "address": "division@medsci.ox.ac.uk",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Medical Sciences Division",
+        "person_title": "Business Development",
+        "source_url": "https://www.medsci.ox.ac.uk/about-us/partnerships-industry",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-14"
+      },
+      {
+        "address": "m.division@medsci.ox.ac.uk",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Medical Sciences Division",
+        "person_title": "Business Development",
+        "source_url": "https://www.medsci.ox.ac.uk/about-us/partnerships-industry",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-14"
+      },
+      {
+        "address": "medical.division@medsci.ox.ac.uk",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Medical Sciences Division",
+        "person_title": "Business Development",
+        "source_url": "https://www.medsci.ox.ac.uk/about-us/partnerships-industry",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-14"
+      },
+      {
+        "address": "medical@medsci.ox.ac.uk",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Medical Sciences Division",
+        "person_title": "Business Development",
+        "source_url": "https://www.medsci.ox.ac.uk/about-us/partnerships-industry",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-14"
+      },
+      {
+        "address": "medical_division@medsci.ox.ac.uk",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Medical Sciences Division",
+        "person_title": "Business Development",
+        "source_url": "https://www.medsci.ox.ac.uk/about-us/partnerships-industry",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-14"
+      },
+      {
+        "address": "medicald@medsci.ox.ac.uk",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Medical Sciences Division",
+        "person_title": "Business Development",
+        "source_url": "https://www.medsci.ox.ac.uk/about-us/partnerships-industry",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-14"
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://www.medsci.ox.ac.uk/news/worlds-largest-study-of-womens-30-years",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.medsci.ox.ac.uk/about-us",
+        "page_type": "about",
+        "source_type": "archived",
+        "snapshot_date": "2026-08-18"
+      },
+      {
+        "url": "https://www.medsci.ox.ac.uk/about-us/who-we-are",
+        "page_type": "about",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-13"
+      },
+      {
+        "url": "https://www.medsci.ox.ac.uk/about-us/partnerships-industry",
+        "page_type": "about",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-14"
+      },
+      {
+        "url": "https://www.medsci.ox.ac.uk/about-us/equality-diversity-and-inclusion",
+        "page_type": "about",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-15"
+      },
+      {
+        "url": "https://www.medsci.ox.ac.uk/about-us/history-of-medical-sciences",
+        "page_type": "about",
+        "source_type": "archived",
+        "snapshot_date": "2026-06-08"
+      },
+      {
+        "url": "https://www.medsci.ox.ac.uk/for-staff",
+        "page_type": "team",
+        "source_type": "archived",
+        "snapshot_date": "2026-07-16"
+      },
+      {
+        "url": "https://www.medsci.ox.ac.uk/for-staff/resources",
+        "page_type": "team",
+        "source_type": "archived",
+        "snapshot_date": "2026-08-13"
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "The Million Women Study celebrates 30 years of Oxford research shaping evidence on HRT, breast cancer, and women\u2019s long-term health.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 17
+  }
+]
