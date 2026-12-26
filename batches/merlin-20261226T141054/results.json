@@ -1,0 +1,1319 @@
+[
+  {
+    "company_domain": "chordyes.com",
+    "company_name": "@chordyes.bsky.social - Chords are live now. Following with Waiting For Me by Arlo Parks. See the chorus guide. Breakdown: https://chordyes.com/chord/arlo-parks-wai",
+    "website": "https://chordyes.com/chord/arlo-parks-waiting-for-me",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://chordyes.com/chord/arlo-parks-waiting-for-me",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://chordyes.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://chordyes.com/contact",
+        "action": "/contact",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      }
+    ],
+    "company_summary": "Guitar Chords for Waiting For Me - Arlo Parks Plus Lyrics \"Went To The Cuban Spot. I Smoked And Texted James. To Try And Clear ...\" Easy Version With Transpose.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 10
+  },
+  {
+    "company_domain": "moshville.co.uk",
+    "company_name": "@moshville.co.uk - Astral Sleep unveil bleak new single \"Winter\" ahead of fifth album Stream the song and check out more about the band on our site now. moshvi",
+    "website": "https://moshville.co.uk/news/2026/12/astral-sleep-unveil-bleak-new-single-winter-ahead-of-fifth-album/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://moshville.co.uk/news/2026/12/astral-sleep-unveil-bleak-new-single-winter-ahead-of-fifth-album/",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://moshville.co.uk/news/2026/12/astral-sleep-unveil-bleak-new-single-winter-ahead-of-fifth-album/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://moshville.co.uk/news/2026/12/astral-sleep-unveil-bleak-new-single-winter-ahead-of-fifth-album/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://moshville.co.uk/news/2026/12/astral-sleep-unveil-bleak-new-single-winter-ahead-of-fifth-album/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.moshville.co.uk/contact/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://moshville.co.uk/news/2026/12/astral-sleep-unveil-bleak-new-single-winter-ahead-of-fifth-album/",
+        "action": "https://moshville.co.uk/wordpress/wp-admin/admin-ajax.php?action=wpdAddSubscription",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://moshville.co.uk/news/2026/12/astral-sleep-unveil-bleak-new-single-winter-ahead-of-fifth-album/",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://moshville.co.uk/news/2026/12/astral-sleep-unveil-bleak-new-single-winter-ahead-of-fifth-album/contact",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://moshville.co.uk/news/2026/12/astral-sleep-unveil-bleak-new-single-winter-ahead-of-fifth-album/about",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://moshville.co.uk/news/2026/12/astral-sleep-unveil-bleak-new-single-winter-ahead-of-fifth-album/team",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://www.moshville.co.uk/contact/",
+        "action": "",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Finnish doom fusion outfit Astral Sleep have released a brand-new single, \"Winter\", offering a first glimpse of their forthcoming fifth full-length album due out in 2027 via Saarni Records (we reviewed previous release We Are Already Living at the End of Times). Available via Bandcamp and streaming ",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 10
+  },
+  {
+    "company_domain": "chrisjonesgaming.com",
+    "company_name": "@chrisjonesgaming.bsky.social - Dead Drop Studios just launched Outbreak Vengeance on #Steam, PS5, and #Xbox Series X|S, mixing fixed-camera arcade zombie brawling with an ",
+    "website": "https://chrisjonesgaming.com/outbreak-vengeance-brings-arcade-zombie-brawling-to-pc-and-consoles/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [
+      {
+        "address": "f.punti@chrisjonesgaming.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ferran Punti",
+        "person_title": "Ceo",
+        "source_url": "https://chrisjonesgaming.com/outbreak-vengeance-brings-arcade-zombie-brawling-to-pc-and-consoles/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ferran.punti@chrisjonesgaming.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ferran Punti",
+        "person_title": "Ceo",
+        "source_url": "https://chrisjonesgaming.com/outbreak-vengeance-brings-arcade-zombie-brawling-to-pc-and-consoles/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ferran@chrisjonesgaming.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ferran Punti",
+        "person_title": "Ceo",
+        "source_url": "https://chrisjonesgaming.com/outbreak-vengeance-brings-arcade-zombie-brawling-to-pc-and-consoles/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ferran_punti@chrisjonesgaming.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ferran Punti",
+        "person_title": "Ceo",
+        "source_url": "https://chrisjonesgaming.com/outbreak-vengeance-brings-arcade-zombie-brawling-to-pc-and-consoles/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ferranp@chrisjonesgaming.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ferran Punti",
+        "person_title": "Ceo",
+        "source_url": "https://chrisjonesgaming.com/outbreak-vengeance-brings-arcade-zombie-brawling-to-pc-and-consoles/team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "punti@chrisjonesgaming.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ferran Punti",
+        "person_title": "Ceo",
+        "source_url": "https://chrisjonesgaming.com/outbreak-vengeance-brings-arcade-zombie-brawling-to-pc-and-consoles/team",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://chrisjonesgaming.com/outbreak-vengeance-brings-arcade-zombie-brawling-to-pc-and-consoles/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://chrisjonesgaming.com/outbreak-vengeance-brings-arcade-zombie-brawling-to-pc-and-consoles/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://chrisjonesgaming.com/outbreak-vengeance-brings-arcade-zombie-brawling-to-pc-and-consoles/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://chrisjonesgaming.com/category/steam/",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://chrisjonesgaming.com/contact/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://chrisjonesgaming.com/outbreak-vengeance-brings-arcade-zombie-brawling-to-pc-and-consoles/",
+        "action": "https://chrisjonesgaming.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://chrisjonesgaming.com/outbreak-vengeance-brings-arcade-zombie-brawling-to-pc-and-consoles/contact",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://chrisjonesgaming.com/outbreak-vengeance-brings-arcade-zombie-brawling-to-pc-and-consoles/team",
+        "action": "https://chrisjonesgaming.com/wp-comments-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Outbreak Vengeance launches on Steam, PS5, and Xbox Series X|S with a nine-act zombie brawler campaign and twin-stick Magnum Opus mode.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 11
+  },
+  {
+    "company_domain": "nichenest.app",
+    "company_name": "@nichenest.app - Breakout newcomer: Warpath: Ace Shooter. 33,018.6 ratings a day since launch, 14 days in. New apps can still break through. https://nichenes",
+    "website": "https://nichenest.app/apps/warpath-ace-shooter-google-play?utm_source=bluesky&utm_medium=social&utm_campaign=rotation_breakout",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "support@nichenest.app",
+        "confidence": "high",
+        "source_url": "https://nichenest.app/apps/warpath-ace-shooter-google-play?utm_source=bluesky&utm_medium=social&utm_campaign=rotation_breakout",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "support@nichenest.app"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://nichenest.app/apps/warpath-ace-shooter-google-play?utm_source=bluesky&utm_medium=social&utm_campaign=rotation_breakout",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://nichenest.app/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Warpath: Ace Shooter (Google Play \u00b7 Strategy game): revenue and download ranges with confidence, ratings from 478,646 reviews, complaints and similar apps.",
+    "source_urls": [
+      "https://nichenest.app/apps/warpath-ace-shooter-google-play?utm_source=bluesky&utm_medium=social&utm_campaign=rotation_breakout",
+      "https://nichenest.app/about"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "sharemy.cam",
+    "company_name": "@sharemycam.bsky.social - \ud83d\udea8 sophiecutie14 is on cam now \u2014 interactive room open! Watch direct: https://sharemy.cam/sophiecutie14 #nodrinking #toys #tease",
+    "website": "https://sharemy.cam/sophiecutie14",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://sharemy.cam/sophiecutie14",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Watch Beauty Cutie (Sophiecutie14) live in her free nude cam chat room on Camsoda. Join now for live sex shows and the best real-time adult experience in HD.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "joinfambase.com",
+    "company_name": "@thickbelladope85.bsky.social - \ud83d\udea8 WE\u2019RE ALMOST LIVE! \ud83d\udea8 Thick Bella goes LIVE in ONE HOUR! \u2764\ufe0f\ud83d\udd25 11:30 PM EST \u2014 Christmas Night vibes on Fambase! Grab your snacks, get comfort",
+    "website": "https://www.joinfambase.com/invite?c=745WyPNE",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "robots_disallowed",
+    "pages_fetched": 1
+  },
+  {
+    "company_domain": "pilled.net",
+    "company_name": "@pilledteam.bsky.social - Live on Pilled right now: Foxhole Squares Holiday Edition, a hangout game with the chat open. Pilled team here: pilled.net/foxhole/Coff...",
+    "website": "https://pilled.net/foxhole/CoffeeTalkWIthSandra?utm_source=jacob&utm_medium=bluesky&utm_campaign=coffeetalk",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "support@pilled.net",
+        "confidence": "highest",
+        "source_url": "https://pilled.net/foxhole/CoffeeTalkWIthSandra?utm_source=jacob&utm_medium=bluesky&utm_campaign=coffeetalk",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "us a screenshot of this message, so that we can help you: support@pilled.net To see which browsers we support currently go"
+      }
+    ],
+    "role_emails": [
+      "support@pilled.net"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://pilled.net/foxhole/CoffeeTalkWIthSandra?utm_source=jacob&utm_medium=bluesky&utm_campaign=coffeetalk",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pilled.net/foxhole/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pilled.net/foxhole/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pilled.net/foxhole/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pilled.net/foxhole/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pilled.net/foxhole/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://pilled.net/foxhole/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Pilled is a new & growing social media network focused on giving the freedom of choice, speech, and expression\u2014regardless of political viewpoints. Live stream, post articles, content, videos, pictures, create public/private groups, send encrypted direct messages, and support your favorite content cr",
+    "source_urls": [
+      "https://pilled.net/foxhole/CoffeeTalkWIthSandra?utm_source=jacob&utm_medium=bluesky&utm_campaign=coffeetalk",
+      "https://pilled.net/foxhole/contact",
+      "https://pilled.net/foxhole/contact-us",
+      "https://pilled.net/foxhole/contactus",
+      "https://pilled.net/foxhole/about",
+      "https://pilled.net/foxhole/about-us",
+      "https://pilled.net/foxhole/team"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 7
+  },
+  {
+    "company_domain": "twitch.tvlevisparksofficial",
+    "company_name": "@levisparksofficial.bsky.social - Watch live right now!! \ud83d\udc47\ud83c\udfce\ud83d\udd25 \ud83d\udc49 www.twitch.tvlevisparksofficial",
+    "website": "https://www.twitch.tvlevisparksofficial",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "dns_failure",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "loudersound.com",
+    "company_name": "@radrockaintdead.bsky.social - Cancer Bats once played six London clubs in one day to launch an album. Which record would you recommend to a new fan? www.loudersound.com/b",
+    "website": "https://www.loudersound.com/bands-artists/biographies/how-cancer-bats-survived-over-20-years",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [
+      {
+        "address": "crimson@loudersound.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "King Crimson",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.loudersound.com/bands-artists/biographies/how-cancer-bats-survived-over-20-years",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "j.peters@loudersound.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "John Paul Peters",
+        "person_title": "Owner",
+        "source_url": "https://www.loudersound.com/bands-artists/biographies/how-cancer-bats-survived-over-20-years",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "john.peters@loudersound.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "John Paul Peters",
+        "person_title": "Owner",
+        "source_url": "https://www.loudersound.com/bands-artists/biographies/how-cancer-bats-survived-over-20-years",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "john@loudersound.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "John Paul Peters",
+        "person_title": "Owner",
+        "source_url": "https://www.loudersound.com/bands-artists/biographies/how-cancer-bats-survived-over-20-years",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "john_peters@loudersound.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "John Paul Peters",
+        "person_title": "Owner",
+        "source_url": "https://www.loudersound.com/bands-artists/biographies/how-cancer-bats-survived-over-20-years",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "johnp@loudersound.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "John Paul Peters",
+        "person_title": "Owner",
+        "source_url": "https://www.loudersound.com/bands-artists/biographies/how-cancer-bats-survived-over-20-years",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "k.crimson@loudersound.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "King Crimson",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.loudersound.com/bands-artists/biographies/how-cancer-bats-survived-over-20-years",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "king.crimson@loudersound.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "King Crimson",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.loudersound.com/bands-artists/biographies/how-cancer-bats-survived-over-20-years",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "king@loudersound.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "King Crimson",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.loudersound.com/bands-artists/biographies/how-cancer-bats-survived-over-20-years",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "king_crimson@loudersound.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "King Crimson",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.loudersound.com/bands-artists/biographies/how-cancer-bats-survived-over-20-years",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kingc@loudersound.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "King Crimson",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.loudersound.com/bands-artists/biographies/how-cancer-bats-survived-over-20-years",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "peters@loudersound.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "John Paul Peters",
+        "person_title": "Owner",
+        "source_url": "https://www.loudersound.com/bands-artists/biographies/how-cancer-bats-survived-over-20-years",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.young@loudersound.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Simon Young",
+        "person_title": null,
+        "source_url": "https://www.loudersound.com/bands-artists/biographies/how-cancer-bats-survived-over-20-years",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "simon.young@loudersound.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Simon Young",
+        "person_title": null,
+        "source_url": "https://www.loudersound.com/bands-artists/biographies/how-cancer-bats-survived-over-20-years",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "simon@loudersound.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Simon Young",
+        "person_title": null,
+        "source_url": "https://www.loudersound.com/bands-artists/biographies/how-cancer-bats-survived-over-20-years",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "simon_young@loudersound.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Simon Young",
+        "person_title": null,
+        "source_url": "https://www.loudersound.com/bands-artists/biographies/how-cancer-bats-survived-over-20-years",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "simony@loudersound.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Simon Young",
+        "person_title": null,
+        "source_url": "https://www.loudersound.com/bands-artists/biographies/how-cancer-bats-survived-over-20-years",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "young@loudersound.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Simon Young",
+        "person_title": null,
+        "source_url": "https://www.loudersound.com/bands-artists/biographies/how-cancer-bats-survived-over-20-years",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://www.loudersound.com/bands-artists/biographies/how-cancer-bats-survived-over-20-years",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.loudersound.com/features/louder-about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "They didn't have parents bankrolling them, they hadn't got hidden connections and they worked their way up, but Cancer Bats have emerged as one of Canada's greatest bands",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 10
+  },
+  {
+    "company_domain": "gc97tech.com",
+    "company_name": "@gc97tech.bsky.social - GhostCast v1.1 is out: local-network screen mirroring (video + audio to your TV over your own Wi-Fi, no cloud) with instant QR code pairing.",
+    "website": "https://gc97tech.com/apps/ghostcast/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "support@gc97tech.com",
+        "confidence": "highest",
+        "source_url": "https://gc97tech.com/apps/ghostcast/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "Contact Questions, support, or anything else. support@gc97tech.com \u00a9 2026 GC97 TECH LLC Close \u2039 \u203a"
+      }
+    ],
+    "role_emails": [
+      "support@gc97tech.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://gc97tech.com/apps/ghostcast/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://gc97tech.com/ghostcast/support/",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Send a device's screen and sound to an Apple TV, Fire TV, or Android TV with QR code pairing. GhostCast v1.1, released December 25, 2026.",
+    "source_urls": [
+      "https://gc97tech.com/apps/ghostcast/",
+      "https://gc97tech.com/ghostcast/support/"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "new.theairtraffic.com",
+    "company_name": "@theairtraffic.com - We tracked Santa. SANTA1: 27 hours, 214 cities, about 130,000 miles, top speed Mach 9.9. Now parked at home in Finland. Retrace the whole fl",
+    "website": "https://new.theairtraffic.com/?icao=1122501",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "dns_failure",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "vrchat.com",
+    "company_name": "@realvincentcat.bsky.social - The worlds showcased in this video are: Cloud Loft - vrchat.com/home/launch?... A Snowy Day - vrchat.com/home/launch?... Event Ballroom - vr",
+    "website": "https://vrchat.com/home/launch?worldId=wrld_3641292e-c412-45db-be53-6a89cc893012",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://vrchat.com/home/launch?worldId=wrld_3641292e-c412-45db-be53-6a89cc893012",
+        "page_type": "other",
+        "source_type": "archived",
+        "snapshot_date": "2024-05-26"
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Cloud Loft by Kireya - a virtual reality world on VRChat",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "mindbodysole.uk",
+    "company_name": "@mindbodysoleuk.bsky.social - Support the MBS movement by purchasing our bundle and sharing a T-shirt with someone who might benefit from open conversations about mental ",
+    "website": "https://www.mindbodysole.uk/product/mind-body-sole-t-shirt-bundle",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "help@mindbodysole.uk",
+        "confidence": "medium",
+        "source_url": "https://www.mindbodysole.uk/product/mind-body-sole-t-shirt-bundle",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "help@mindbodysole.uk"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://www.mindbodysole.uk/product/mind-body-sole-t-shirt-bundle",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.mindbodysole.uk/contact",
+        "page_type": "contact",
+        "source_type": "archived",
+        "snapshot_date": "2026-06-11"
+      },
+      {
+        "url": "https://www.mindbodysole.uk/about-mind-body-sole",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.mindbodysole.uk/mental-health-support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://www.mindbodysole.uk/contact",
+        "action": "/contact",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      }
+    ],
+    "company_summary": "MBS Black / White & White / Black Tshirt Bundle Introducing Our Brand New Bundle: Starting Conversations about Mental Health, One T-Shirt at a Time! This unique package includes two high-quality T-shirts that you can pass on to a loved one, friend, neighbor, or colleague, creating an opportunity to ",
+    "source_urls": [
+      "https://www.mindbodysole.uk/product/mind-body-sole-t-shirt-bundle",
+      "https://www.mindbodysole.uk/contact",
+      "https://www.mindbodysole.uk/about-mind-body-sole",
+      "https://www.mindbodysole.uk/mental-health-support"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 10
+  },
+  {
+    "company_domain": "nonesuch.com",
+    "company_name": "@mazianni.carterhaugh.net - Chris Thile, who was in Nickel Creek and later the Punch Brothers. Some time after \"Live From Here\" was abruptly cancelled, he was involved ",
+    "website": "https://www.nonesuch.com/journal/chris-thile-punch-brothers-hosted-variety-show-energy-curfew-music-hour-out-now-2024-10-14",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "info@nonesuch.com",
+        "confidence": "highest",
+        "source_url": "https://www.nonesuch.com/contact-us",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "missions. For other questions and comments, please contact info@nonesuch.com . European Enquiries For questions and comments on Nonesuch"
+      },
+      {
+        "address": "publicity@nonesuch.com",
+        "confidence": "highest",
+        "source_url": "https://www.nonesuch.com/contact-us",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ". Press For all press-related inquiries , please contact publicity@nonesuch.com . Radio For all radio requests , please contact info@none"
+      }
+    ],
+    "role_emails": [
+      "info@nonesuch.com",
+      "publicity@nonesuch.com"
+    ],
+    "email_candidates": [
+      {
+        "address": "anthem@nonesuch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "International Anthem",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.nonesuch.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "bither@nonesuch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Bither",
+        "person_title": "President",
+        "source_url": "https://www.nonesuch.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "chapman@nonesuch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tracy Chapman",
+        "person_title": "President",
+        "source_url": "https://www.nonesuch.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "d.bither@nonesuch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Bither",
+        "person_title": "President",
+        "source_url": "https://www.nonesuch.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "david.bither@nonesuch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Bither",
+        "person_title": "President",
+        "source_url": "https://www.nonesuch.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "david@nonesuch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Bither",
+        "person_title": "President",
+        "source_url": "https://www.nonesuch.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "david_bither@nonesuch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Bither",
+        "person_title": "President",
+        "source_url": "https://www.nonesuch.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "davidb@nonesuch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "David Bither",
+        "person_title": "President",
+        "source_url": "https://www.nonesuch.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "f.lorca@nonesuch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Federico Garcia Lorca",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.nonesuch.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "federico.lorca@nonesuch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Federico Garcia Lorca",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.nonesuch.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "federico@nonesuch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Federico Garcia Lorca",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.nonesuch.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "federico_lorca@nonesuch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Federico Garcia Lorca",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.nonesuch.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "federicol@nonesuch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Federico Garcia Lorca",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.nonesuch.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "holzman@nonesuch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jac Holzman",
+        "person_title": "President",
+        "source_url": "https://www.nonesuch.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "i.anthem@nonesuch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "International Anthem",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.nonesuch.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "international.anthem@nonesuch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "International Anthem",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.nonesuch.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "international@nonesuch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "International Anthem",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.nonesuch.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "international_anthem@nonesuch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "International Anthem",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.nonesuch.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "internationala@nonesuch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "International Anthem",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.nonesuch.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "j.holzman@nonesuch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jac Holzman",
+        "person_title": "President",
+        "source_url": "https://www.nonesuch.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "jac.holzman@nonesuch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jac Holzman",
+        "person_title": "President",
+        "source_url": "https://www.nonesuch.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "jac@nonesuch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jac Holzman",
+        "person_title": "President",
+        "source_url": "https://www.nonesuch.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "jac_holzman@nonesuch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jac Holzman",
+        "person_title": "President",
+        "source_url": "https://www.nonesuch.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "jach@nonesuch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Jac Holzman",
+        "person_title": "President",
+        "source_url": "https://www.nonesuch.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "lorca@nonesuch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Federico Garcia Lorca",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.nonesuch.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ross@nonesuch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Steve Ross",
+        "person_title": "President",
+        "source_url": "https://www.nonesuch.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.ross@nonesuch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Steve Ross",
+        "person_title": "President",
+        "source_url": "https://www.nonesuch.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "steve.ross@nonesuch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Steve Ross",
+        "person_title": "President",
+        "source_url": "https://www.nonesuch.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "steve@nonesuch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Steve Ross",
+        "person_title": "President",
+        "source_url": "https://www.nonesuch.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "steve_ross@nonesuch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Steve Ross",
+        "person_title": "President",
+        "source_url": "https://www.nonesuch.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "stever@nonesuch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Steve Ross",
+        "person_title": "President",
+        "source_url": "https://www.nonesuch.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "t.chapman@nonesuch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tracy Chapman",
+        "person_title": "President",
+        "source_url": "https://www.nonesuch.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tracy.chapman@nonesuch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tracy Chapman",
+        "person_title": "President",
+        "source_url": "https://www.nonesuch.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tracy@nonesuch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tracy Chapman",
+        "person_title": "President",
+        "source_url": "https://www.nonesuch.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tracy_chapman@nonesuch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tracy Chapman",
+        "person_title": "President",
+        "source_url": "https://www.nonesuch.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "tracyc@nonesuch.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Tracy Chapman",
+        "person_title": "President",
+        "source_url": "https://www.nonesuch.com/about",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://www.nonesuch.com/journal/chris-thile-punch-brothers-hosted-variety-show-energy-curfew-music-hour-out-now-2024-10-14",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.nonesuch.com/media",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.nonesuch.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.nonesuch.com/artists/rajasthan-express",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.nonesuch.com/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "The official site of Nonesuch Records",
+    "source_urls": [
+      "https://www.nonesuch.com/contact-us"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 11
+  },
+  {
+    "company_domain": "prodromus.app",
+    "company_name": "@takeandread.bsky.social - Merry Christmas. From The Art of Divine Contentment: Watson urges the discontented to compare their lot with Christ\u2019s on earth, quoting 2 Co",
+    "website": "https://prodromus.app/take-and-read/p/watson-manger-and-cobwebs",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "support@prodromus.app",
+        "confidence": "highest",
+        "source_url": "https://prodromus.app/take-and-read/support",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "ons, problems and misprints are all welcome. Write to support@prodromus.app It helps to say which iPhone, iPad or Android device you"
+      }
+    ],
+    "role_emails": [
+      "support@prodromus.app"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://prodromus.app/take-and-read/p/watson-manger-and-cobwebs",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://prodromus.app/take-and-read/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "He could have brought down an house from heaven with him, or challenged the high places of the earth, but he was contented to be in the wine-press, that we\u2026",
+    "source_urls": [
+      "https://prodromus.app/take-and-read/support"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  }
+]
