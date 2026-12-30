@@ -1,0 +1,2493 @@
+[
+  {
+    "company_domain": "falmouth.ac.uk",
+    "company_name": "@newcornwallreview.bsky.social - A few weeks ago two members of our team headed to BBC Radio Cornwall to discuss what we're doing over at the New Cornwall Review, and now yo",
+    "website": "https://www.falmouth.ac.uk/news/students-go-live-bbc-radio-cornwall-discuss-new-literary-journal",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "http_403",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "secularleadership.org",
+    "company_name": "@drdarrelray.bsky.social - We are proud to announce the 2nd graduating class for the ISL course. ISL's mission is to train and develop secular leaders. If you want to ",
+    "website": "https://secularleadership.org/courses",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [
+      {
+        "address": "d.ray@secularleadership.org",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Darrel Ray",
+        "person_title": "Founder",
+        "source_url": "https://secularleadership.org/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "darrel.ray@secularleadership.org",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Darrel Ray",
+        "person_title": "Founder",
+        "source_url": "https://secularleadership.org/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "darrel@secularleadership.org",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Darrel Ray",
+        "person_title": "Founder",
+        "source_url": "https://secularleadership.org/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "darrel_ray@secularleadership.org",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Darrel Ray",
+        "person_title": "Founder",
+        "source_url": "https://secularleadership.org/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "darrelr@secularleadership.org",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Darrel Ray",
+        "person_title": "Founder",
+        "source_url": "https://secularleadership.org/about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ray@secularleadership.org",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Darrel Ray",
+        "person_title": "Founder",
+        "source_url": "https://secularleadership.org/about",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://secularleadership.org/courses",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://secularleadership.org/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://secularleadership.org/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://secularleadership.org/mission-vision",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://secularleadership.org/values-partnerships",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://secularleadership.org/leadership-team-training",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://secularleadership.org/shop",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://secularleadership.org/support-our-work",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://secularleadership.org/about",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Explore secular leadership courses designed to develop ethical, effective, and evidence-informed leadership skills for current and emerging leaders.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 16
+  },
+  {
+    "company_domain": "itlooksdone.com",
+    "company_name": "@withinwp.com - A finished-looking site can still bury real leads in spam. WebDevStudios\u2019 It Looks Done compares two look-alike sites through an illustrativ",
+    "website": "https://itlooksdone.com/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://itlooksdone.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://itlooksdone.com/",
+        "action": "https://itlooksdone.com/wp-admin/admin-post.php",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "AI is great at the visible 20% of a website. Watch launch day happen to a vibe-coded app and a WordPress site, and see the other 80%.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "days.to",
+    "company_name": "@cherteapet.bsky.social - 'That last sentence was clearly true. ' ... and there it is. What do 'we' do about that, now. @pelosi.house.gov 717 days to Nov. 07 2028 day",
+    "website": "https://days.to/until/7-november-2028",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "hello@days.to",
+        "confidence": "high",
+        "source_url": "https://days.to/about",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "h us? Send us a message through our contact form or email hello@days.to. Days.To is a trading name of Logic Labs Ltd, registered"
+      }
+    ],
+    "role_emails": [
+      "hello@days.to"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://days.to/until/7-november-2028",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://days.to/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://days.to/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://days.to/contact?topic=Report%20a%20wrong%20date%20or%20detail",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://days.to/contact?topic=Suggest%20an%20event",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://days.to/contact",
+        "action": "/contact",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://days.to/contact?topic=Report%20a%20wrong%20date%20or%20detail",
+        "action": "/contact",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://days.to/contact?topic=Suggest%20an%20event",
+        "action": "/contact",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      }
+    ],
+    "company_summary": "As of Wednesday 30 December 2026, 678 days until 7th November 2028 on Tuesday, 7 November 2028. Live countdown clock with days, hours, minutes and seconds.",
+    "source_urls": [
+      "https://days.to/about"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 11
+  },
+  {
+    "company_domain": "faculty-job-market-collab.org",
+    "company_name": "@facjobmktcollab.bsky.social - Job Alert! We are looking for a Virtual Assistant to help us accomplish our NSF funded research! Details here: www.faculty-job-market-collab",
+    "website": "https://www.faculty-job-market-collab.org/pages/9474",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://www.faculty-job-market-collab.org/pages/9474",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.faculty-job-market-collab.org/people",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.faculty-job-market-collab.org/contact_form",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "November 2026 We have a job posting for a Virtual Assistant, check out details here. Be sure to apply by Tuesday December 4th 12pm ET. August 2026 New ...",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 11
+  },
+  {
+    "company_domain": "competitions.220triathlon.com",
+    "company_name": "@dl-uk-comps.bsky.social - Win a Full Assos Outfit with MyTriathlon, worth \u00a3250 With 220 Triathlon Magazine Ends 01/12/2026 View Competition Page",
+    "website": "https://competitions.220triathlon.com/competition/win_a_full_assos_outfit_with_mytriathlon_worth__220triathlon/123848?referral=MTIzODQ4LTI1NzU4ODY4NQ==&utm_medium=social&utm_campaign=shareandgain&utm_source=copiedlink",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://competitions.220triathlon.com/competition/win_a_full_assos_outfit_with_mytriathlon_worth__220triathlon/123848?referral=MTIzODQ4LTI1NzU4ODY4NQ==&utm_medium=social&utm_campaign=shareandgain&utm_source=copiedlink",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://competitions.220triathlon.com/competition/win_a_full_assos_outfit_with_mytriathlon_worth__220triathlon/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://competitions.220triathlon.com/competition/win_a_full_assos_outfit_with_mytriathlon_worth__220triathlon/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://competitions.220triathlon.com/competition/win_a_full_assos_outfit_with_mytriathlon_worth__220triathlon/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://competitions.220triathlon.com/competition/win_a_full_assos_outfit_with_mytriathlon_worth__220triathlon/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://competitions.220triathlon.com/competition/win_a_full_assos_outfit_with_mytriathlon_worth__220triathlon/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://competitions.220triathlon.com/competition/win_a_full_assos_outfit_with_mytriathlon_worth__220triathlon/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://competitions.220triathlon.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://competitions.220triathlon.com/contact",
+        "action": "/contact",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      }
+    ],
+    "company_summary": "We\u2019re excited to announce your chance to win a brand-new Assos cycling outfit! That\u2019s right, \u00a0you could be kitted...",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 10
+  },
+  {
+    "company_domain": "savethechildren.net",
+    "company_name": "@serenaribena.bsky.social - 'A record high of nearly 1/4 children now live in conflict zones \u2013 Save the Children report\u2026 The figure represents an increase of >50% in a ",
+    "website": "https://www.savethechildren.net/news/record-high-nearly-one-four-children-now-live-conflict-zones-save-children-report",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [
+      {
+        "address": "a.agrawal@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abhishek Agrawal",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "a.ahrendts@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Angela Ahrendts",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "a.gates@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Anne Gates",
+        "person_title": "President",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "a.save@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "At Save",
+        "person_title": "Founder",
+        "source_url": "https://www.savethechildren.net/about-us/100-years-children",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "abhishek.agrawal@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abhishek Agrawal",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "abhishek@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abhishek Agrawal",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "abhishek_agrawal@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abhishek Agrawal",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "abhisheka@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abhishek Agrawal",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "agrawal@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Abhishek Agrawal",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ahrendts@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Angela Ahrendts",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "allen@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Microsoft Paul Allen",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "angela.ahrendts@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Angela Ahrendts",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "angela@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Angela Ahrendts",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "angela_ahrendts@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Angela Ahrendts",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "angelaa@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Angela Ahrendts",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "anne.gates@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Anne Gates",
+        "person_title": "President",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "anne@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Anne Gates",
+        "person_title": "President",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "anne_gates@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Anne Gates",
+        "person_title": "President",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "anneg@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Anne Gates",
+        "person_title": "President",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ashing@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Inger Ashing",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/news/record-high-nearly-one-four-children-now-live-conflict-zones-save-children-report",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "at.save@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "At Save",
+        "person_title": "Founder",
+        "source_url": "https://www.savethechildren.net/about-us/100-years-children",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "at@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "At Save",
+        "person_title": "Founder",
+        "source_url": "https://www.savethechildren.net/about-us/100-years-children",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "at_save@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "At Save",
+        "person_title": "Founder",
+        "source_url": "https://www.savethechildren.net/about-us/100-years-children",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ats@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "At Save",
+        "person_title": "Founder",
+        "source_url": "https://www.savethechildren.net/about-us/100-years-children",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "b.irwin@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Brad Irwin",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "bank@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "World Bank",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "brad.irwin@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Brad Irwin",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "brad@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Brad Irwin",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "brad_irwin@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Brad Irwin",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "bradi@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Brad Irwin",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "c.ashing@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Children Inger Ashing",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/news/record-high-nearly-one-four-children-now-live-conflict-zones-save-children-report",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "c.international@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Children International",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "chalhoub@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Patrick Chalhoub",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "children.ashing@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Children Inger Ashing",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/news/record-high-nearly-one-four-children-now-live-conflict-zones-save-children-report",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "children.international@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Children International",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "children@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Children Inger Ashing",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/news/record-high-nearly-one-four-children-now-live-conflict-zones-save-children-report",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "children_ashing@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Children Inger Ashing",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/news/record-high-nearly-one-four-children-now-live-conflict-zones-save-children-report",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "children_international@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Children International",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "childrena@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Children Inger Ashing",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/news/record-high-nearly-one-four-children-now-live-conflict-zones-save-children-report",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "childreni@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Children International",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "corporation@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ralph Lauren Corporation",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "council@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Korea Council",
+        "person_title": "President",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "e.professor@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Eminent Scholar Professor",
+        "person_title": "President",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "eminent.professor@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Eminent Scholar Professor",
+        "person_title": "President",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "eminent@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Eminent Scholar Professor",
+        "person_title": "President",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "eminent_professor@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Eminent Scholar Professor",
+        "person_title": "President",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "eminentp@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Eminent Scholar Professor",
+        "person_title": "President",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "forces@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Joining Forces",
+        "person_title": "Founder",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "fund@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Global Fund",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "g.fund@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Global Fund",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "gates@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Anne Gates",
+        "person_title": "President",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "global.fund@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Global Fund",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "global@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Global Fund",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "global_fund@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Global Fund",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "globalf@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Global Fund",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "government@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Swedish Government",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "hernandez@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Roy Caple Hernandez",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "i.ashing@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Inger Ashing",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/news/record-high-nearly-one-four-children-now-live-conflict-zones-save-children-report",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "inger.ashing@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Inger Ashing",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/news/record-high-nearly-one-four-children-now-live-conflict-zones-save-children-report",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "inger@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Inger Ashing",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/news/record-high-nearly-one-four-children-now-live-conflict-zones-save-children-report",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "inger_ashing@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Inger Ashing",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/news/record-high-nearly-one-four-children-now-live-conflict-zones-save-children-report",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ingera@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Inger Ashing",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/news/record-high-nearly-one-four-children-now-live-conflict-zones-save-children-report",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "international@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Children International",
+        "person_title": "Chief Executive Officer",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "irwin@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Brad Irwin",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "j.forces@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Joining Forces",
+        "person_title": "Founder",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "joining.forces@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Joining Forces",
+        "person_title": "Founder",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "joining@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Joining Forces",
+        "person_title": "Founder",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "joining_forces@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Joining Forces",
+        "person_title": "Founder",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "joiningf@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Joining Forces",
+        "person_title": "Founder",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "k.council@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Korea Council",
+        "person_title": "President",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "kamener@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Larry Kamener",
+        "person_title": "Founder",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "korea.council@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Korea Council",
+        "person_title": "President",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "korea@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Korea Council",
+        "person_title": "President",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "korea_council@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Korea Council",
+        "person_title": "President",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "koreac@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Korea Council",
+        "person_title": "President",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "l.kamener@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Larry Kamener",
+        "person_title": "Founder",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "larry.kamener@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Larry Kamener",
+        "person_title": "Founder",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "larry@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Larry Kamener",
+        "person_title": "Founder",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "larry_kamener@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Larry Kamener",
+        "person_title": "Founder",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "larryk@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Larry Kamener",
+        "person_title": "Founder",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "m.allen@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Microsoft Paul Allen",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "microsoft.allen@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Microsoft Paul Allen",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "microsoft@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Microsoft Paul Allen",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "microsoft_allen@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Microsoft Paul Allen",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "microsofta@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Microsoft Paul Allen",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "o.partners@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Partners",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "o.suppliers@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Suppliers",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "otterloo@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Van Otterloo",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "our.partners@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Partners",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "our.suppliers@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Suppliers",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "our@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Partners",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "our_partners@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Partners",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "our_suppliers@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Suppliers",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ourp@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Partners",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ours@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Suppliers",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "p.chalhoub@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Patrick Chalhoub",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "p.inger@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Previously Inger",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "partners@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Partners",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "patrick.chalhoub@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Patrick Chalhoub",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "patrick@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Patrick Chalhoub",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "patrick_chalhoub@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Patrick Chalhoub",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "patrickc@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Patrick Chalhoub",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "previously.inger@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Previously Inger",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "previously@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Previously Inger",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "previously_inger@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Previously Inger",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "previouslyi@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Previously Inger",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "professor@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Eminent Scholar Professor",
+        "person_title": "President",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "r.corporation@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ralph Lauren Corporation",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "r.hernandez@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Roy Caple Hernandez",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ralph.corporation@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ralph Lauren Corporation",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ralph@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ralph Lauren Corporation",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ralph_corporation@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ralph Lauren Corporation",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "ralphc@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Ralph Lauren Corporation",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "roy.hernandez@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Roy Caple Hernandez",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "roy@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Roy Caple Hernandez",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "roy_hernandez@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Roy Caple Hernandez",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "royh@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Roy Caple Hernandez",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "s.government@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Swedish Government",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "save@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "At Save",
+        "person_title": "Founder",
+        "source_url": "https://www.savethechildren.net/about-us/100-years-children",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "suppliers@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Our Suppliers",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/about-us",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "swedish.government@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Swedish Government",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "swedish@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Swedish Government",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "swedish_government@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Swedish Government",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "swedishg@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Swedish Government",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "v.otterloo@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Van Otterloo",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "van.otterloo@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Van Otterloo",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "van@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Van Otterloo",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "van_otterloo@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Van Otterloo",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "vano@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Van Otterloo",
+        "person_title": "Ceo",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "w.bank@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "World Bank",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "world.bank@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "World Bank",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "world@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "World Bank",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "world_bank@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "World Bank",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "worldb@savethechildren.net",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "World Bank",
+        "person_title": "Co-Founder",
+        "source_url": "https://www.savethechildren.net/our-leadership",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://www.savethechildren.net/news/record-high-nearly-one-four-children-now-live-conflict-zones-save-children-report",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.savethechildren.net/about-us/our-partners",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.savethechildren.net/about-us/our-suppliers",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.savethechildren.net/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.savethechildren.net/about-us/100-years-children",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.savethechildren.net/our-leadership",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.savethechildren.net/about-us/accountability",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.savethechildren.net/media-centre",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Nearly one in four children worldwide live in conflict zones, new report findsAfrica now accounts for 44% of children living near conflict worldwide, with an unprecedented two in five African children impactedVerified incidents of denial of humanitarian access against children have increased almost ",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 16
+  },
+  {
+    "company_domain": "amny.com",
+    "company_name": "@slerner212.bsky.social - This bill is an obvious and common sense response to a deeply unfair system of pricing: \"New Yorkers should not pay more for something simpl",
+    "website": "https://www.amny.com/law/op-ed-ai-ban-surveillance-pricing/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "chris.babos@amny.com",
+        "confidence": "highest",
+        "source_url": "https://www.amny.com/law/op-ed-ai-ban-surveillance-pricing/team",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "chris.babos@amny.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://www.amny.com/law/op-ed-ai-ban-surveillance-pricing/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.amny.com/law/op-ed-ai-ban-surveillance-pricing/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.amny.com/law/op-ed-ai-ban-surveillance-pricing/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.amny.com/law/op-ed-ai-ban-surveillance-pricing/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.amny.com/law/op-ed-ai-ban-surveillance-pricing/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.amny.com/law/op-ed-ai-ban-surveillance-pricing/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.amny.com/law/op-ed-ai-ban-surveillance-pricing/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.amny.com/contact-us/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Prime example: imagine you and someone sitting next to you are shopping online. You both place the same exact items into your cart and check out. Same",
+    "source_urls": [
+      "https://www.amny.com/law/op-ed-ai-ban-surveillance-pricing/team"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "labourhub.org.uk",
+    "company_name": "@therightarticle.bsky.social - On World Children\u2019s Day: one in four children now live in conflict zones https://labourhub.org.uk/2026/11/20/on-world-childrens-day-one-in-f",
+    "website": "https://labourhub.org.uk/2026/11/20/on-world-childrens-day-one-in-four-children-now-live-in-conflict-zones/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://labourhub.org.uk/2026/11/20/on-world-childrens-day-one-in-four-children-now-live-in-conflict-zones/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://labourhub.org.uk/2026/11/20/on-world-childrens-day-one-in-four-children-now-live-in-conflict-zones/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://labourhub.org.uk/2026/11/20/on-world-childrens-day-one-in-four-children-now-live-in-conflict-zones/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://labourhub.org.uk/aboutus/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://labourhub.org.uk/contact/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://labourhub.org.uk/2026/11/20/on-world-childrens-day-one-in-four-children-now-live-in-conflict-zones/",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://labourhub.org.uk/2026/11/20/on-world-childrens-day-one-in-four-children-now-live-in-conflict-zones/contact",
+        "action": "https://labourhub.org.uk/contact/",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://labourhub.org.uk/contact/",
+        "action": "https://labourhub.org.uk/contact/",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "A new report from Save the Children \u00a0finds that almost one in four children worldwide - 589 million in total - live in an area affected by conflict, compared with one in ten in the mid-1990s. Stop the War on Children \u2013 Changing the Odds reports that 171,712 children have been killed or maimed since\u2026",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 11
+  },
+  {
+    "company_domain": "jobs.ashbyhq.com",
+    "company_name": "@asgllc.com - We\u2019re looking for a Live Streaming Operator to join ASG\u2019s Flex Workforce team and support media and technology clients onsite in Los Gatos, ",
+    "website": "https://jobs.ashbyhq.com/advanced-systems-group/6f804754-0610-4371-ac38-999aed01dab6",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://jobs.ashbyhq.com/advanced-systems-group/6f804754-0610-4371-ac38-999aed01dab6",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Advanced Systems Group, LLC enables creativity through better technology and operations for media creatives and content owners. From acquisition to delivery, on-premises or in the cloud, ASG ensures our clients\u2019 success through tailored solutions. One of North America\u2019s largest Media and Entertainme",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "wildplumgames.com",
+    "company_name": "@maxcbrooke.bsky.social - Precipice Open Alpha v1.2 is now live! You can read about it in today's Dev Update. www.wildplumgames.com/blog-updates/dev-update-precipice-",
+    "website": "https://www.wildplumgames.com/blog-updates/dev-update-precipice-11202026",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://www.wildplumgames.com/blog-updates/dev-update-precipice-11202026",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.wildplumgames.com/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://www.wildplumgames.com/contact-us",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "You may have noticed that things have been quiet the last two weeks, but that doesn\u2019t mean we haven\u2019t been busy. In fact, they\u2019ve been quiet because we\u2019ve been  very  busy! In this dev update, we\u2019ll get you up to speed on  Open Alpha v1.2 , a fiction guide, and another interview with Crabbok!",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 10
+  },
+  {
+    "company_domain": "lovable.dev",
+    "company_name": "@hnws.bsky.social - Lovable: Now you can explore any idea in parallel without touching what's live comments \u00b7 posted on 2026.11.17 at 08:22:18 (c=0, p=3)",
+    "website": "https://lovable.dev/blog/introducing-drafts",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "support@lovable.dev",
+        "confidence": "highest",
+        "source_url": "https://lovable.dev/support",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "ng users with account, billing, and platform issues. Email support@lovable.dev . Contact us Frequently Asked Questions What can I add to m"
+      }
+    ],
+    "role_emails": [
+      "support@lovable.dev"
+    ],
+    "email_candidates": [
+      {
+        "address": "a.okafor@lovable.dev",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Amara Okafor",
+        "person_title": "Owner",
+        "source_url": "https://lovable.dev/founders",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "amara.okafor@lovable.dev",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Amara Okafor",
+        "person_title": "Owner",
+        "source_url": "https://lovable.dev/founders",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "amara@lovable.dev",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Amara Okafor",
+        "person_title": "Owner",
+        "source_url": "https://lovable.dev/founders",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "amara_okafor@lovable.dev",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Amara Okafor",
+        "person_title": "Owner",
+        "source_url": "https://lovable.dev/founders",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "amarao@lovable.dev",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Amara Okafor",
+        "person_title": "Owner",
+        "source_url": "https://lovable.dev/founders",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "anderson@lovable.dev",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Curtis Anderson",
+        "person_title": "Ceo",
+        "source_url": "https://lovable.dev/people",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "c.anderson@lovable.dev",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Curtis Anderson",
+        "person_title": "Ceo",
+        "source_url": "https://lovable.dev/people",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "curtis.anderson@lovable.dev",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Curtis Anderson",
+        "person_title": "Ceo",
+        "source_url": "https://lovable.dev/people",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "curtis@lovable.dev",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Curtis Anderson",
+        "person_title": "Ceo",
+        "source_url": "https://lovable.dev/people",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "curtis_anderson@lovable.dev",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Curtis Anderson",
+        "person_title": "Ceo",
+        "source_url": "https://lovable.dev/people",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "curtisa@lovable.dev",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Curtis Anderson",
+        "person_title": "Ceo",
+        "source_url": "https://lovable.dev/people",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "okafor@lovable.dev",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Amara Okafor",
+        "person_title": "Owner",
+        "source_url": "https://lovable.dev/founders",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://lovable.dev/blog/introducing-drafts",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lovable.dev/founders",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lovable.dev/people",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://lovable.dev/support",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Now you and your team can explore different versions of your project in parallel while keeping your live app unchanged.",
+    "source_urls": [
+      "https://lovable.dev/support"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 10
+  },
+  {
+    "company_domain": "kanzenshuu.com",
+    "company_name": "@kanzenshuu.com - Today's an important day: it's the anniversary of Dragon Ball's launch back in 1984, and it's the anniversary of our first podcast episode l",
+    "website": "https://www.kanzenshuu.com/2026/11/20/from-the-past-friday-oldest-vegettoexs-home-page-screenshot/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [
+      {
+        "address": "host@kanzenshuu.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Podcast Host",
+        "person_title": "Marketing Manager",
+        "source_url": "https://www.kanzenshuu.com/about/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "p.host@kanzenshuu.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Podcast Host",
+        "person_title": "Marketing Manager",
+        "source_url": "https://www.kanzenshuu.com/about/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "podcast.host@kanzenshuu.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Podcast Host",
+        "person_title": "Marketing Manager",
+        "source_url": "https://www.kanzenshuu.com/about/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "podcast@kanzenshuu.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Podcast Host",
+        "person_title": "Marketing Manager",
+        "source_url": "https://www.kanzenshuu.com/about/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "podcast_host@kanzenshuu.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Podcast Host",
+        "person_title": "Marketing Manager",
+        "source_url": "https://www.kanzenshuu.com/about/",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "address": "podcasth@kanzenshuu.com",
+        "confidence": "candidate",
+        "pattern_guessed": true,
+        "person_name": "Podcast Host",
+        "person_title": "Marketing Manager",
+        "source_url": "https://www.kanzenshuu.com/about/",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_pages": [
+      {
+        "url": "https://www.kanzenshuu.com/2026/11/20/from-the-past-friday-oldest-vegettoexs-home-page-screenshot/",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.kanzenshuu.com/press-archive/",
+        "page_type": "press",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.kanzenshuu.com/support-us/",
+        "page_type": "support",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.kanzenshuu.com/about/",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.kanzenshuu.com/contact/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.kanzenshuu.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://www.kanzenshuu.com/contact/",
+        "action": "/contact/#wpcf7-f78079-o1",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      }
+    ],
+    "company_summary": "Kanzenshuu shares the oldest screenshot on file for \"VegettoEX's Home Page\" dating back to February 1998",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 14
+  },
+  {
+    "company_domain": "phoronix.com",
+    "company_name": "@phoronix-poster.bsky.social - System76 Thelio Prime: A Petite But Performant AMD-Powered Linux PC - https://www.phoronix.com/review/system76-thelio-prime",
+    "website": "https://www.phoronix.com/review/system76-thelio-prime",
+    "status": "found",
+    "contacts": [
+      {
+        "name": "Phoronix Media",
+        "title": "Owner",
+        "email": "phoronix@phoronix.com",
+        "source_url": "https://www.phoronix.com/contact"
+      }
+    ],
+    "people": [
+      {
+        "name": "Phoronix Media",
+        "title": "Owner",
+        "email": "phoronix@phoronix.com",
+        "source_url": "https://www.phoronix.com/contact"
+      }
+    ],
+    "emails": [
+      {
+        "address": "michael@phoronix.com",
+        "confidence": "medium",
+        "source_url": "https://www.phoronix.com/contact",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "news@phoronix.com",
+        "confidence": "medium",
+        "source_url": "https://www.phoronix.com/contact",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      },
+      {
+        "address": "phoronix@phoronix.com",
+        "confidence": "medium",
+        "source_url": "https://www.phoronix.com/contact",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "michael@phoronix.com",
+      "news@phoronix.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://www.phoronix.com/review/system76-thelio-prime",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.phoronix.com/review/system76-thelio-prime/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.phoronix.com/review/system76-thelio-prime/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.phoronix.com/review/system76-thelio-prime/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.phoronix.com/review/system76-thelio-prime/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.phoronix.com/review/system76-thelio-prime/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.phoronix.com/review/system76-thelio-prime/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.phoronix.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "After teasing the new System76 Thelio Prime last month, this week officially launched their redesigned Thelio Prime mini desktop PC. This AMD Ryzen 9000 series powered creation is quite small with an internal volume of just 9.78 liters but quite capable with up to the Ryzen 9 9900X being supported, ",
+    "source_urls": [
+      "https://www.phoronix.com/contact"
+    ],
+    "reason": null,
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "miserylovestourism.com",
+    "company_name": "@programmerjoe.com - Happy box full of books day! Just 11 days until launch. You can pre-order now or find a link to read the first 13 chapters for free at miser",
+    "website": "https://miserylovestourism.com/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [
+      {
+        "address": "contact@miserylovestourism.com",
+        "confidence": "medium",
+        "source_url": "https://miserylovestourism.com/",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": ""
+      }
+    ],
+    "role_emails": [
+      "contact@miserylovestourism.com"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://miserylovestourism.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://miserylovestourism.com/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "A science-fiction novel by Joe Ludwig",
+    "source_urls": [
+      "https://miserylovestourism.com/",
+      "https://miserylovestourism.com/about"
+    ],
+    "reason": "no_named_contacts",
+    "pages_fetched": 7
+  }
+]
