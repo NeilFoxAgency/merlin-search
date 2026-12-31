@@ -1,0 +1,730 @@
+[
+  {
+    "company_domain": "librarybythelake.org",
+    "company_name": "@sjmaudlibrary.bsky.social - If you have any \"Saved Lists\" attached to your Library Account, please know that those lists will not be able to merge with our new catalog ",
+    "website": "https://www.librarybythelake.org/library-systems-migration",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://www.librarybythelake.org/library-systems-migration",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.librarybythelake.org/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.librarybythelake.org/staff",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://www.librarybythelake.org/contact",
+        "action": "/contact",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      }
+    ],
+    "company_summary": "The Library is closed all day on Thursday, December 31st & Friday, January 1st.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 11
+  },
+  {
+    "company_domain": "codescripts.dev",
+    "company_name": "@zovanta.bsky.social - codescripts.dev/index.php?p=...",
+    "website": "https://codescripts.dev/index.php?p=post&slug=introducing-codedirect",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://codescripts.dev/index.php?p=post&slug=introducing-codedirect",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://codescripts.dev/index.php?p=catalog&cat=wordpress",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://codescripts.dev/index.php?p=catalog&cat=wordpress-themes",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://codescripts.dev/index.php?p=catalog&cat=wordpress-plugins",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://codescripts.dev/index.php?p=catalog&cat=wordpress-snippets",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://codescripts.dev/index.php?p=page&slug=item-support",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://codescripts.dev/index.php?p=support",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://codescripts.dev/index.php?p=page&slug=about",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://codescripts.dev/index.php?p=post&slug=introducing-codedirect",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://codescripts.dev/index.php?p=catalog&cat=wordpress",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://codescripts.dev/index.php?p=catalog&cat=wordpress-themes",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://codescripts.dev/index.php?p=catalog&cat=wordpress-plugins",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://codescripts.dev/index.php?p=catalog&cat=wordpress-snippets",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://codescripts.dev/index.php?p=page&slug=item-support",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://codescripts.dev/index.php?p=support",
+        "action": "/index.php?p=support",
+        "method": "POST",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": true
+      },
+      {
+        "page_url": "https://codescripts.dev/index.php?p=support",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      },
+      {
+        "page_url": "https://codescripts.dev/index.php?p=page&slug=about",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message",
+          "name"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "Introducing CodeDirect, our dedicated author referral and marketing platform. Generate secure referral links, manage promotional campaigns, track conversions and take greater control of your software\u2026",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 15
+  },
+  {
+    "company_domain": "ffyf.org",
+    "company_name": "@firstfiveaction.bsky.social - 1\ufe0f\u20e3 out of every 5\ufe0f\u20e3 parents with young children say child care challenges frequently impact their ability to work. We need action now for m",
+    "website": "https://www.ffyf.org/2026/10/28/child-care-affordability-polling/",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "http_403",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "diegonicholas.com",
+    "company_name": "@diegonicholas.bsky.social - I just launched Put Muse to Work, a growing library of real jobs you can hand to an AI agent like Muse, with a clear prompt for each job. Le",
+    "website": "https://DiegoNicholas.com",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://DiegoNicholas.com",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Diego Nicholas (@diegonicholas) \u2013 Diego Nicholas International. We help busy leaders hand their work to AI agents, so they get their time back and get\u2026 Find their Facebook, X, Instagram, YouTube, TikTok, Snapchat, Threads and LinkedIn, links and more on Direct.me.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "noda.org",
+    "company_name": "@jason-l-newton.bsky.social - Very excited to announce the completion of a mural in Charlotte, NC that honors the labor actions of textile workers in that city from 1919 ",
+    "website": "https://www.noda.org/behind-the-mural",
+    "status": "found",
+    "contacts": [
+      {
+        "name": "Chad Maupin",
+        "title": "President",
+        "email": "chad@noda.org",
+        "source_url": "https://www.noda.org/about-us"
+      },
+      {
+        "name": "Lana Sheikha",
+        "title": "President",
+        "email": "lana.sheikha@noda.org",
+        "source_url": "https://www.noda.org/about-us"
+      }
+    ],
+    "people": [
+      {
+        "name": "Chad Maupin",
+        "title": "President",
+        "email": "chad@noda.org",
+        "source_url": "https://www.noda.org/about-us"
+      },
+      {
+        "name": "Lana Sheikha",
+        "title": "President",
+        "email": "lana.sheikha@noda.org",
+        "source_url": "https://www.noda.org/about-us"
+      }
+    ],
+    "emails": [
+      {
+        "address": "allen.strickland@noda.org",
+        "confidence": "highest",
+        "source_url": "https://www.noda.org/about-us",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "rd Member Term: 2027-2029 Committee: NoDaWeen Email: allen.strickland@NoDa.org Zach Claywell Board Member Term: 2027-2029 Committee:"
+      },
+      {
+        "address": "board@noda.org",
+        "confidence": "highest",
+        "source_url": "https://www.noda.org/behind-the-mural",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "bout the NBA Committees NoDa News Events Connect and Follow board@noda.org Newsletter Signup \u00a9 2026 by NoDa NBA. This website was pro"
+      },
+      {
+        "address": "brennon.harrison@noda.org",
+        "confidence": "highest",
+        "source_url": "https://www.noda.org/about-us",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "ard Member Term: 2026-2028 Committee: NoDaWeen Email: brennon.harrison@noda.org Evie Enderle Board Member Term: 2027-2029 Committee:"
+      },
+      {
+        "address": "chad@noda.org",
+        "confidence": "highest",
+        "source_url": "https://www.noda.org/about-us",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "nt Term: 2025-2027 Committee: BITD, NoDa News Email: chad@noda.org Brennon Harrison Board Member Term: 2026-2028 Committee:"
+      },
+      {
+        "address": "connor.klassen@noda.org",
+        "confidence": "highest",
+        "source_url": "https://www.noda.org/about-us",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "erm: 2025-2027 Committee: Public Safety, Vision Email: connor.klassen@noda.org Kristen Ford Board Member Term: 2026-2028 Committee: No"
+      },
+      {
+        "address": "evie.enderle@noda.org",
+        "confidence": "highest",
+        "source_url": "https://www.noda.org/about-us",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "erle Board Member Term: 2027-2029 Committee: Email: evie.enderle@NoDa.org Kaylin Kaun Treasurer Term: 2027-2029 Committee: Ema"
+      },
+      {
+        "address": "giorgia.correll@noda.org",
+        "confidence": "highest",
+        "source_url": "https://www.noda.org/about-us",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "Correll Secretary Term: 2027-2029 Committee: Email: giorgia.correll@noda.org Allen Strickland Board Member Term: 2027-2029 Committee"
+      },
+      {
+        "address": "kaylin.kaun@noda.org",
+        "confidence": "highest",
+        "source_url": "https://www.noda.org/about-us",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "in Kaun Treasurer Term: 2027-2029 Committee: Email: kaylin.kaun@noda.org TJ Ratliff Board Member Term: 2025-2027 Committee: Gree"
+      },
+      {
+        "address": "kristen.ford@noda.org",
+        "confidence": "highest",
+        "source_url": "https://www.noda.org/about-us",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "d Member Term: 2026-2028 Committee: NoDaRioty Email: kristen.ford@noda.org Chad Maupin Vice President Term: 2025-2027 Committee: B"
+      },
+      {
+        "address": "lana.sheikha@noda.org",
+        "confidence": "highest",
+        "source_url": "https://www.noda.org/about-us",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "President Term: 2025-2027 Committee: NoDaScene Email: lana.sheikha@noda.org Connor Klassen Board Member Term: 2025-2027 Committee:"
+      },
+      {
+        "address": "matt.kelly@noda.org",
+        "confidence": "highest",
+        "source_url": "https://www.noda.org/about-us",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "Term: 2027-2029 Committee: Business Council Email: matt.kelly@noda.org Giorgia Correll Secretary Term: 2027-2029 Committee:"
+      },
+      {
+        "address": "tj.ratliff@noda.org",
+        "confidence": "highest",
+        "source_url": "https://www.noda.org/about-us",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "ber Term: 2025-2027 Committee: Greenification Email: tj.ratliff@noda.org Matt Kelly Board Member Term: 2027-2029 Committee: Busi"
+      },
+      {
+        "address": "zach.claywell@noda.org",
+        "confidence": "highest",
+        "source_url": "https://www.noda.org/about-us",
+        "source_type": "live",
+        "snapshot_date": null,
+        "context_snippet": "well Board Member Term: 2027-2029 Committee: Email: zach.claywell@noda.org Our Committees About Us The NoDa Neighborhood and Business"
+      }
+    ],
+    "role_emails": [
+      "allen.strickland@noda.org",
+      "board@noda.org",
+      "brennon.harrison@noda.org",
+      "connor.klassen@noda.org",
+      "evie.enderle@noda.org",
+      "giorgia.correll@noda.org",
+      "kaylin.kaun@noda.org",
+      "kristen.ford@noda.org",
+      "matt.kelly@noda.org",
+      "tj.ratliff@noda.org",
+      "zach.claywell@noda.org"
+    ],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://www.noda.org/behind-the-mural",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.noda.org/behind-the-mural/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.noda.org/behind-the-mural/contact-us",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.noda.org/behind-the-mural/contactus",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.noda.org/behind-the-mural/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.noda.org/behind-the-mural/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.noda.org/behind-the-mural/team",
+        "page_type": "team",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.noda.org/about-us",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "The history behind the mural",
+    "source_urls": [
+      "https://www.noda.org/behind-the-mural",
+      "https://www.noda.org/behind-the-mural/contact",
+      "https://www.noda.org/behind-the-mural/contact-us",
+      "https://www.noda.org/behind-the-mural/contactus",
+      "https://www.noda.org/behind-the-mural/about",
+      "https://www.noda.org/behind-the-mural/about-us",
+      "https://www.noda.org/behind-the-mural/team",
+      "https://www.noda.org/about-us"
+    ],
+    "reason": null,
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "informationprivacylaw.com",
+    "company_name": "@daniel-solove.bsky.social - I'm very excited (and relieved) to announce that the new 9th edition of my casebook INFORMATION PRIVACY LAW with @paulschwartz.bsky.social w",
+    "website": "https://www.informationprivacylaw.com/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://www.informationprivacylaw.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.informationprivacylaw.com/contact",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.informationprivacylaw.com/contact/",
+        "page_type": "contact",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "INFORMATION\u00a0PRIVACY LAW\r\nAMAZON | ASPEN  \r\n\r\nINFORMATION\u00a0PRIVACY LAW\r\nNEW 9th Edition, Aspen 2027\r\n(publication date 12/09/2026, ebook available 12/11/2026)\r\n\r\nDaniel J. Solove\r\nBernard Professor of Intellectual Property and Technology Law\r\nGeorge Washington University\u00a0Law School\r\n\r\nPaul M. Schwartz",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 10
+  },
+  {
+    "company_domain": "noai.search.brave.com",
+    "company_name": "@pogue.omg.lol - privacy focused Brave search just launched a no ai version of their search engine, which is what i've been using in place of google for the ",
+    "website": "https://noai.search.brave.com/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://noai.search.brave.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Search the Web. Privately. Truly useful results, AI-powered answers, & more. All from an independent index. No profiling, no bias, no Big Tech.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "tipranks.com",
+    "company_name": "@investing-yieldnot.bsky.social - https://www.tipranks.com/news/vanguard-just-launched-a-new-etf-why-investors-could-see-market-beating-returns",
+    "website": "https://www.tipranks.com/news/vanguard-just-launched-a-new-etf-why-investors-could-see-market-beating-returns",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "http_403",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "jessy.live",
+    "company_name": "@jessy-unknown.bsky.social - Join my livestream on my member site on Dec 12, 2026 at 8:00 AM EST. Add to your calendar now so you don\u2019t miss out! https://Jessy.Live http",
+    "website": "https://Jessy.Live",
+    "status": "error",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [],
+    "contact_forms": [],
+    "company_summary": null,
+    "source_urls": [],
+    "reason": "http_403",
+    "pages_fetched": 2
+  },
+  {
+    "company_domain": "erlang.org",
+    "company_name": "@fhunleth.bsky.social - I'm going to have to stop spelunking through old EEPs for now. There's a wealth of knowledge buried in these. This last one from 2011 about ",
+    "website": "https://www.erlang.org/eeps/eep-0039",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://www.erlang.org/eeps/eep-0039",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      },
+      {
+        "url": "https://www.erlang.org/about",
+        "page_type": "about",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "The official home of the Erlang Programming Language",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 10
+  },
+  {
+    "company_domain": "rehuman.now",
+    "company_name": "@adnz.bsky.social - REHUMAN now... www.rehuman.now/fr",
+    "website": "https://www.rehuman.now/fr",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://www.rehuman.now/fr",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "L\u2019IA pourrait changer la place du travail dans nos vies. Quarante le\u00e7ons pour s\u2019y pr\u00e9parer, acqu\u00e9rir des savoir-faire et choisir comment vivre.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "power.scoritz.com",
+    "company_name": "@eamonngriffin.bsky.social - Live UK electricity generation and usage data power.scoritz.com",
+    "website": "https://power.scoritz.com/",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://power.scoritz.com/",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "A free live map of every power cut in Great Britain, from all the electricity network operators, with homes affected and when power is due back; plus every wind farm and power station's output, wind farms told to switch off, undersea links and grid frequency. Updated every minute.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "fetch.ai",
+    "company_name": "@z-text-zk-snarks.bsky.social - I Am Wallet: Shielded BitcoinZ Wallets for AI Agents Now live on Fetch.ai Agentverse \ud83e\udd16 Agents get their own shielded BitcoinZ wallet over MC",
+    "website": "https://Fetch.ai",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://Fetch.ai",
+        "page_type": "home",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [
+      {
+        "page_url": "https://Fetch.ai",
+        "action": "",
+        "method": "GET",
+        "fields": [
+          "email",
+          "message"
+        ],
+        "captcha_protected": false
+      }
+    ],
+    "company_summary": "The Complete Ecosystem for the Agentic Economy.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "thecurrent.org",
+    "company_name": "@matoswk.bsky.social - I wrote about the 3121 expansions for The Current. www.thecurrent.org/feature/2026...",
+    "website": "https://www.thecurrent.org/feature/2026/12/10/review-prince-3121-expanded",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://www.thecurrent.org/feature/2026/12/10/review-prince-3121-expanded",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Now 20 years on from the original album\u2019s release, 3121 Expanded Edition and 3121 Las Vegas Live broaden the picture of a time of creative abundance.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 8
+  },
+  {
+    "company_domain": "cricketsociety.org.uk",
+    "company_name": "@cricketacademic.bsky.social - \ud83c\udfcf Our conference programme is now LIVE! See below for what promises to be a fantastic day at Old Trafford in February. \ud83c\udfcf Registration now op",
+    "website": "https://www.cricketsociety.org.uk/events/copy-of-cricket-research-network-annual-conference-cambridge-thu-26-feb-9-30am-",
+    "status": "not_found",
+    "contacts": [],
+    "people": [],
+    "emails": [],
+    "role_emails": [],
+    "email_candidates": [],
+    "contact_pages": [
+      {
+        "url": "https://www.cricketsociety.org.uk/events/copy-of-cricket-research-network-annual-conference-cambridge-thu-26-feb-9-30am-",
+        "page_type": "other",
+        "source_type": "live",
+        "snapshot_date": null
+      }
+    ],
+    "contact_forms": [],
+    "company_summary": "Old Trafford, Manchester, 9.00am to 5.00pm.",
+    "source_urls": [],
+    "reason": "no_named_contacts",
+    "pages_fetched": 9
+  }
+]
